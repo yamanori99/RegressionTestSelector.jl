@@ -1,0 +1,13 @@
+Julia Version 1.15.0-DEV.1083
+Build Info:
+  Official https://julialang.org release
+  Commit 2f52d9d0d22 (2026-12-01 05:00 UTC)
+  GC: Built with stock GC
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  CPU: 8 × Apple M1 (apple-m1)
+  WORD_SIZE: 64
+  LLVM: libLLVM-23.1.4 (ORCJIT, apple-m1)
+Threads: 1 default, 1 interactive, 1 GC (on 8 virtual cores)
+
+commit: 211d6555372cae9df30e7c0ae58250962243cffa

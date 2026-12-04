@@ -1,0 +1,25 @@
+# Background
+
+Facts checked on 2026-12-04 by reading julia's branches. Nothing here was verified by running Julia.
+
+## Runtime lowering by Julia version
+
+| Version (branch) | Default lowering | Evidence |
+| --- | --- | --- |
+| 1.15 (master) | JuliaLowering, bundled in Base | `base/Base.jl`: `JuliaLowering.activate!(true; freeze_world_age=false)` |
+| 1.14 (release-1.14) | JuliaLowering, bundled in Base | Same as 1.15; `base/syntax.jl` defines `Base.Syntax` etc. |
+| 1.13 (release-1.13) | flisp | `base/Base_compiler.jl`: `Core._setlowerer!(fl_lower)`; `base/boot.jl` has a `Core._lower` hook |
+
+1.14 and 1.15 share the lowering design, so differences are expected in internal API details.
+
+## Internal APIs RTS uses
+
+- Lowering: `Base.JuliaLowering` (`rebase_layers`, `expand_forms_1`, `expand_forms_2`, `resolve_scopes`, `get_binding`, `eval_closure_type`), `Base.expr_to_syntax`, `Base.Syntax`, `Base.SyntaxContext`, `Base.ScopeLayer`. Main uses: `src/core/special/names.jl`, `src/core/sources.jl`, `src/core/texts.jl`.
+- Compiler: `Base.Compiler`; `CodeInstance` edges decoded the way `Compiler.verify_method` does (`src/core/edges.jl`).
+- Runtime: binding partitions (`lookup_binding_partition`, `binding_kind`, `partition_restriction`, `is_some_explicit_imported`, `is_some_implicit`); `ccall`s such as `jl_module_usings`, `jl_module_names`, `jl_gf_invoke_lookup_worlds`, `jl_matching_methods`.
+
+## How JETLS.jl handles versions (aviatesk/JETLS.jl)
+
+- Compiler: per-version snapshots of julia's `Compiler/` in `Compiler/snapshots/`, defined by `Compiler/snapshots.toml` (base commit, patches, half-open runtime range). `Compiler/src/Compiler.jl` picks one with `@static if` and falls back to `Base.Compiler`.
+- Lowering: does not use `Base.JuliaLowering`; pins JuliaLowering and JuliaSyntax from a julia commit via `[sources]`.
+- Small differences: inline `@static if VERSION < v"1.13.0-DEV.5"` with the upstream PR in a comment.
