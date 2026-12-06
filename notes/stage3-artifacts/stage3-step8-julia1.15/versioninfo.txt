@@ -1,0 +1,11 @@
+Julia Version 1.15.0-DEV.1108
+Build Info:
+  Official https://julialang.org release
+  Commit 71b65b3a0ae (2026-12-02 07:40 UTC)
+  GC: Built with stock GC
+Platform Info:
+  OS: Linux (x86_64-unknown-linux-gnu)
+  CPU: 4 × Intel(R) Xeon(R) 6973P-C (graniterapids)
+  WORD_SIZE: 64
+  LLVM: libLLVM-23.1.4 (ORCJIT, graniterapids)
+Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)

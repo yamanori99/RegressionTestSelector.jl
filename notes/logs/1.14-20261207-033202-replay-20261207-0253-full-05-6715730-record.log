@@ -1,0 +1,77 @@
+     Testing RegressionTestSelector
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_5fLHgc/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/full-1.14/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/full-1.14/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_5fLHgc/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/full-1.14/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/full-1.14/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+     Testing Running tests...
+
+[40505] signal 15: Terminated
+in expression starting at /private/tmp/claude-501/s/059909451347/scratchpad/replay/full-1.14/test/unfollowed.jl:0
+__psynch_cvwait at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+_pthread_cond_wait at /usr/lib/system/libsystem_pthread.dylib (unknown line)
+uv_cond_wait at /workspace/srcdir/libuv/src/unix/thread.c:806:7
+ijl_task_get_next at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/macos-honeycrisp-XG3Q6T6R70.1/019ebd63-635e-4155-b60a-9d2815900786/protected/build/macos-honeycrisp-XG3Q6T6R70-1/julialang/julia-ci/src/scheduler.c:634:21
+wait at task.jl (unknown line)
+#wait#425 at condition.jl:144:0 (pc: 13)
+wait at condition.jl:139:0 (pc: 2) [inlined]
+_trywait at asyncevent.jl:356:0 (pc: 55)
+profile_printing_listener at Base.jl:377:0 (pc: 5)
+#start_profile_listener##0 at Base.jl:397:0 (pc: 3)
+jfptr_YY.start_profile_listenerYY.YY.0_0.1 at /Users/dlab/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/lib/julia/sys.dylib (unknown line)
+start_task at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/macos-honeycrisp-XG3Q6T6R70.1/019ebd63-635e-4155-b60a-9d2815900786/protected/build/macos-honeycrisp-XG3Q6T6R70-1/julialang/julia-ci/src/task.c:1257:23
+unknown function (ip: 0x0) at (unknown file)
+kevent at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+uv__io_poll at /workspace/srcdir/libuv/src/unix/kqueue.c:225:12
+uv_run at /workspace/srcdir/libuv/src/unix/core.c:430:5
+ijl_task_get_next at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/macos-honeycrisp-XG3Q6T6R70.1/019ebd63-635e-4155-b60a-9d2815900786/protected/build/macos-honeycrisp-XG3Q6T6R70-1/julialang/julia-ci/src/scheduler.c:546:34
+wait at task.jl (unknown line)
+#wait#425 at condition.jl:144:0 (pc: 13)
+wait at condition.jl:139:0 (pc: 2) [inlined]
+wait_readnb at stream.jl:427:0 (pc: 119)
+eof at stream.jl:106:0 (pc: 9) [inlined]
+write at io.jl:926:0 (pc: 4)
+#setup_stdio##0 at process.jl:321:0 (pc: 7)
+jfptr_YY.setup_stdioYY.YY.0_1.1 at /Users/dlab/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/lib/julia/sys.dylib (unknown line)
+start_task at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/macos-honeycrisp-XG3Q6T6R70.1/019ebd63-635e-4155-b60a-9d2815900786/protected/build/macos-honeycrisp-XG3Q6T6R70-1/julialang/julia-ci/src/task.c:1257:23
+unknown function (ip: 0x0) at (unknown file)
+Allocations: 79704348 (Pool: 79698842; Big: 5506); GC: 57
+ERROR: Package RegressionTestSelector errored during testing (received signal: TERM)
+Stacktrace:
+ [1] pkgerror(msg::String)
+   @ Pkg.Types ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/Types.jl:79:28
+ [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+   @ Pkg.Operations ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/Operations.jl:4284:13
+ [3] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:733:5
+ [4] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:173:19
+ [5] test(pkgs::Vector{PackageSpec})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:161:9
+ [6] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:191:17
+ [7] test()
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:180:9
+ [8] top-level scope
+   @ none:1

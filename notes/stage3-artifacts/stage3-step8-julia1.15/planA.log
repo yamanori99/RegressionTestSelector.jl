@@ -1,0 +1,73 @@
+     Testing RegressionTestSelector
+      Status `/tmp/jl_n034G8/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/tmp/jl_n034G8/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   1.0 s  ✓ RegressionTestSelector
+   0.3 s  ✓ RegressionTestSelectorCLI
+  2 dependencies successfully precompiled in 1 seconds. 16 already precompiled.
+     Testing Running tests...
+┌ Error: RegressionTestSelector: the test items could not run
+│   exception =
+│    /home/runner/work/RegressionTestSelector.jl/RegressionTestSelector.jl/.rts/trace.tsv is a recording of version 12, not 13
+│    Stacktrace:
+│     [1] error(s::String)
+│       @ Base error.jl:56
+│     [2] macro expansion
+│       @ ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/trace.jl:194 [inlined]
+│     [3] read_trace(path::String)
+│       @ RegressionTestSelector ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/trace.jl:179:1
+│     [4] macro expansion
+│       @ ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/runner.jl:150 [inlined]
+│     [5] run_declared()
+│       @ RegressionTestSelector ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/runner.jl:98:1
+│     [6] macro expansion
+│       @ ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/runner.jl:203 [inlined]
+│     [7] run_at_exit(code::Int32)
+│       @ RegressionTestSelector ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/runner.jl:189:1
+│     [8] _run_atexit_hooks(exitcode::Int32)
+│       @ Base initdefs.jl:578
+│     [9] _atexit(exitcode::Int32)
+│       @ Base initdefs.jl:553
+└ @ RegressionTestSelector ~/work/RegressionTestSelector.jl/RegressionTestSelector.jl/src/core/runner.jl:205
+ERROR: Package RegressionTestSelector errored during testing
+Stacktrace:
+ [1] pkgerror(msg::String)
+   @ Pkg.Types ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/Types.jl:68:28
+ [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+   @ Pkg.Operations ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/Operations.jl:4284:13
+ [3] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+   @ Pkg.API ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/API.jl:733:5
+ [4] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+   @ Pkg.API ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/API.jl:173:19
+ [5] test(pkgs::Vector{PackageSpec})
+   @ Pkg.API ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/API.jl:161:9
+ [6] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+   @ Pkg.API ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/API.jl:191:17
+ [7] test()
+   @ Pkg.API ~/work/_temp/julia/share/julia/stdlib/v1.15/Pkg/src/API.jl:180:9
+ [8] top-level scope
+   @ none:1

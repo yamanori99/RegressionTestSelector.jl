@@ -1,0 +1,13 @@
+step	13
+child	33f901daaec1fa2cd41bfd21c21fc90ec47fdca2
+parent	3c280185cb400948b4978ab7efa94adbddc32c1c
+top	87f3895aabb35b24ae8295aa4dcd8eb70ac2acf3
+julia	1.15.0-DEV.1108 71b65b3a0ae
+record_exit	0
+record_seconds	958
+record_summary	RegressionTestSelector | 1116 1116 15m35.1s
+trace_written	yes
+trace_julia	1.15.0-DEV.1108 71b65b3a0ae
+planA_exit	0
+planB_exit	0
+plan_AB	EQUAL scope all / all ran 145 / 145 of 145 why_equal true

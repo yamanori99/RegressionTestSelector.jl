@@ -43,6 +43,7 @@ Report format: what was done, results, open questions, proposed next step. Keep 
 - Rebase on upstream `main` regularly.
 - `AGENTS.md`, `CLAUDE.md`, and `notes/` are untracked on `julia-1.14` (listed in `.git/info/exclude`). Never commit them there. Their shared copy lives on the orphan branch `fork-notes`; when asked to sync, update it via a separate worktree, not by switching branches.
 - `julia-1.14` holds only commits meant for upstream. CI runs the action from the repository itself (`uses: ./`), so no fork-specific CI change is needed.
+- `stage3` (branched from `julia-1.14`) and its workflow `.github/workflows/stage3.yml` with `.github/stage3/` are fork-only: they run the stage 3 replay on GitHub Actions of the fork and are never offered upstream. Do not rebase them into `julia-1.14`, and do not open a PR from `stage3` to upstream.
 - Ask before any `git push --force`.
 
 ## Environment
@@ -51,3 +52,4 @@ Report format: what was done, results, open questions, proposed next step. Keep 
 - `nightly` may move past 1.15. Check `VERSION` before relying on it.
 - Run tests: `julia +<channel> --project -e 'using Pkg; Pkg.test()'`
 - Write each test log to a new file named with the Julia channel and a timestamp (e.g. notes/logs/1.14-20261207-0230.log). Never overwrite or reuse an existing log.
+- Write helper scripts (comparison, aggregation, probes) in Julia, using only the standard library. Do not use Python. Use the shell only for short commands, and edit notes with the file editing tools.

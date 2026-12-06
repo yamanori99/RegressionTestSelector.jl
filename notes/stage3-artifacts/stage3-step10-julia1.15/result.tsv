@@ -1,0 +1,14 @@
+step	10
+child	a46b451a1bb095d05863e72a74258f8eb21d3317
+parent	a7e7c1ddd987cf9b12a95fa4fd52b3a494ac9ab1
+top	87f3895aabb35b24ae8295aa4dcd8eb70ac2acf3
+julia	1.15.0-DEV.1108 71b65b3a0ae
+record_exit	0
+record_seconds	916
+record_summary	RegressionTestSelector | 1097 1097 14m52.8s
+trace_written	yes
+trace_julia	1.15.0-DEV.1108 71b65b3a0ae
+planA_exit	1
+planA_report	missing
+planB_exit	1
+planB_report	missing

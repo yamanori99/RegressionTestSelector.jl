@@ -1,0 +1,11 @@
+Julia Version 1.14.0-beta2
+Build Info:
+  Official https://julialang.org release
+  Commit ae67d51790a (2026-11-30 12:30 UTC)
+  GC: Built with stock GC
+Platform Info:
+  OS: Linux (x86_64-unknown-linux-gnu)
+  CPU: 4 × AMD EPYC 9V74 80-Core Processor (znver4)
+  WORD_SIZE: 64
+  LLVM: libLLVM-23.1.4 (ORCJIT, znver4)
+Threads: 1 default, 1 interactive, 1 GC (on 4 virtual cores)

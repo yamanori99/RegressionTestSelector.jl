@@ -1,0 +1,65 @@
+    Updating registry at `~/.julia/registries/General.toml`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/Project.toml`
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/Manifest.toml`
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+     Testing RegressionTestSelector
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_f8svIn/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_f8svIn/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.9 s  ✓ RegressionTestSelector
+   0.6 s  ✓ RegressionTestSelectorCLI
+  2 dependencies successfully precompiled in 2 seconds. 16 already precompiled.
+     Testing Running tests...
+┌ Warning: RegressionTestSelector: some test items may depend on others, which the selection takes them not to do:
+│   test item "a test item runs in a module of its own, after its snippets" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "two test items or snippets of one name are errors" writes
+│   test item "the outcome counts passes, failures, errors and broken tests" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "two test items or snippets of one name are errors" writes
+│   test item "the outcome counts passes, failures, errors and broken tests" reads RegressionTestSelector.ITEM_MODULES, which test item "a test item runs in a module of its own, after its snippets" writes
+│   test item "an error in a snippet is an error of the test item" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "two test items or snippets of one name are errors" writes
+│   test item "an error in a snippet is an error of the test item" reads RegressionTestSelector.ITEM_MODULES, which test item "the outcome counts passes, failures, errors and broken tests" writes
+│   test item "a test item draws the same random numbers, whichever test items ran before" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "two test items or snippets of one name are errors" writes
+│   test item "a test item draws the same random numbers, whichever test items ran before" reads RegressionTestSelector.ITEM_MODULES, which test item "an error in a snippet is an error of the test item" writes
+│   test item "the module of a test item names it" reads RegressionTestSelector.ITEM_MODULES, which test item "a test item draws the same random numbers, whichever test items ran before" writes
+│   test item "the globals that lowered code reads and writes" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "two test items or snippets of one name are errors" writes
+│   test item "the globals that lowered code reads and writes" reads RegressionTestSelector.ITEM_MODULES, which test item "the module of a test item names it" writes
+│   test item "the flows between test items, from what they reached, read, wrote and left" was given a value of type Unit, which test item "a" defined
+│   test item "the flows between test items, from what they reached, read, wrote and left" reads RegressionTestSelector.DECLARED_SNIPPETS, which test item "the globals that lowered code reads and writes" writes
+└ @ RegressionTestSelector /private/tmp/claude-501/s/059909451347/scratchpad/replay/ctl-nightly/src/runner.jl:124
+Test Summary:          | Pass  Total     Time
+RegressionTestSelector | 1120   1120  8m34.6s
+     Testing RegressionTestSelector tests passed 

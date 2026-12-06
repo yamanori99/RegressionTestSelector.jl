@@ -1,0 +1,145 @@
+scope	some		2.2098419666290283
+item	the text of code leaves out where it is	skip	
+item	the kinds of definitions	skip	
+item	method definitions are not definitions	skip	
+item	a statement defines only methods when its lowered code says so	skip	
+item	a statement in a module of the package is lowered in that module	skip	
+item	the names that a statement uses are those it is written with and those of its lowered code	skip	
+item	the shape of a type leaves out its inner constructors and field docstrings	skip	
+item	a string before the last statement of a block is left out as a docstring	skip	
+item	docstrings are left out, also inside a definition	skip	
+item	the modules that hold a definition are kept with it	skip	
+item	the conditions of the if blocks of imports are code that runs	skip	
+item	export and public are kept apart, by module	skip	
+item	the names that top-level code and the code that methods build use	skip	
+item	supertypes are compared with their parameters	skip	
+item	the files of a precompiled package come from its cache file, with their modules	skip	
+item	a selection in a process that loaded the package without a cache file selects as with one	run	@noskip
+item	without a cache file, the files are those of src and ext, in sorted order	skip	
+item	without a cache file, a file is in the module that its literal include names	skip	
+item	a syntax tree in code is its nodes, not where it is	skip	
+item	a syntax tree in code is its hygiene: its contexts and scope layers	skip	
+item	a generated function has a digest	skip	
+item	the text of a type qualifies every name, also of a function in it	skip	
+item	a type reads back from its text as itself	skip	
+item	a value of an immutable type that a macro left in code is in the digest by its fields	skip	
+item	the names that the code of a test item means	skip	
+item	the names that a type names	skip	
+item	a qualified name is its module's path and its name	skip	
+item	the constant that top-level code defines	skip	
+item	a type definition names the types of its modules	skip	
+item	a constant computed from a changed name is found by the names that its code uses	skip	
+item	the names whose export changed	skip	
+item	a supertype that moves is one that the type leaves and one that it joins	skip	
+item	a definition whose printed text is no syntax changes as code that runs	skip	
+item	fields and lists keep tabs, newlines, spaces and backslashes	skip	
+item	a recording reads back as it was written	skip	
+item	a recording of another version is refused	skip	
+item	the code of a test item is its snippets, then its body	skip	
+item	@testitem declares a name, the snippets and a body	skip	
+item	@noskip marks a test item that runs every time	skip	
+item	@testsnippet declares named setup code	skip	
+item	wrong declarations are errors that say what is wrong	skip	
+item	two test items or snippets of one name are errors	skip	
+item	a test item runs in a module of its own, after its snippets	skip	
+item	the outcome counts passes, failures, errors and broken tests	skip	
+item	an error in a snippet is an error of the test item	skip	
+item	a test item draws the same random numbers, whichever test items ran before	skip	
+item	a test item runs where the package or a snippet makes Test mean another module	run	@noskip
+item	the variables of the test process are read into what they ask for	skip	
+item	a variable of the test process that asks for nothing says what it may be	skip	
+item	the order of the test items, with the seed of a random one	skip	
+item	the variables that ask another process for the same	skip	
+item	the assumptions of a recording, each once, and what they may be	skip	
+item	what GitHub Actions tells a step	skip	
+item	a seed shuffles the test items, the same way every time	skip	
+item	the test items run in the order of the seed, and a selection in the same order	run	@noskip
+item	the definitions that every test item depends on	skip	
+item	why a test item runs, in order	skip	
+item	a selection that runs everything says why for every test item	skip	
+item	the report of a selection	skip	
+item	no method of the package takes a call of a function of the code of the tests	skip	
+item	a recorded method of an extension is known by its file, else by the names in its signature	skip	
+item	a method of a function or type of the package is known from its signature	skip	
+item	a changed type touches the methods and calls whose signatures name it	skip	
+item	a signature written as a call	skip	
+item	paths are written relative to the directory of every recorded file	skip	
+item	the outcome of a test item in words	skip	
+item	a recording shows what each test item used	skip	
+item	the methods of a test item are a tree over the edges	skip	
+item	an explanation marks the way from the run to what a change reaches	skip	
+item	an explanation marks what a change reaches	skip	
+item	a changed method is gone, or its code changed, or its code cannot be compared	skip	
+item	an explanation of a change that runs every test item says why	skip	
+item	an explanation says what changed in the code of a test item	skip	
+item	the module of a test item names it	skip	
+item	the globals that hold state	skip	
+item	the globals that lowered code reads and writes	skip	
+item	flows read back as they were written, and read as a person reads them	skip	
+item	the flows between test items, from what they reached, read, wrote and left	skip	
+item	a recording finds and writes the flows between the test items	run	@noskip
+item	the patterns of ignored files	skip	
+item	the files that the test process follows	skip	
+item	the code of a test file besides its declarations	skip	
+item	the files of a package, as paths relative to it	skip	
+item	the digests of the files that the test process does not follow	skip	
+item	the test files that hold only declarations	skip	
+item	an include of a file of helpers is compared, also when it is removed	skip	
+item	the first file that differs	skip	
+item	the digests of files read back as they were written	skip	
+item	the options of a job	skip	
+item	a wrong command line says what is wrong	skip	
+item	a job records on the default branch and in scheduled runs	skip	
+item	why a job records	skip	
+item	the report of a selection, read by the job	skip	
+item	a recording of another version of the selector is warned of	skip	
+item	the key under which a job keeps its recordings	skip	
+item	what a job tells GitHub Actions and prints	skip	
+item	the module that the GitHub Action runs is the app, with an entry point	skip	
+item	a change of each kind runs the test items that it can affect	run	@noskip
+item	a recording keeps how the edges reached each method, and an explanation draws it	run	@noskip
+item	the test items run when the process exits, in the mode of its variables	run	@noskip
+item	the example package Shapes	run	@noskip
+item	a changed type reaches constants through other constants	run	@noskip
+item	types of one name in two modules stay apart	run	@noskip
+item	export changed to public changes what using brings in	run	@noskip
+item	a submodule's export does not hide a removed export	run	@noskip
+item	a changed parameter of a supertype changes its subtypes	run	@noskip
+item	the condition of an import can change a global	run	@noskip
+item	the module that the GitHub Action runs loads	run	@noskip
+item	a generator of another package counts for every test item that uses it	run	@noskip
+item	a package that is no longer loaded changes the environment	run	@noskip
+item	an array in the code of a method is compared with its shape	run	@noskip
+item	a macro of another module is not known by its name alone	run	@noskip
+item	a macro of the package with a known name is code that runs	run	@noskip
+item	a test item that uses its line runs when it moves	run	@noskip
+item	a constant that a macro computes from a type changes with the type	run	@noskip
+item	what an import makes the name of a macro mean is recorded	run	@noskip
+item	what a macro of the package does while it expands is followed	run	@noskip
+item	reading the code does not expand a macro of the package again	run	@noskip
+item	a file of src that the package includes while it runs is read	run	@noskip
+item	the code of a package of the environment changes with the same version	run	@noskip
+item	a method added for a call that ran when the package loaded runs every test item	run	@noskip
+item	a method added for a call of __init__ runs every test item	run	@noskip
+item	a changed method that ran when the package loaded runs every test item	run	@noskip
+item	assuming workloads leave nothing behind, a method that only a workload ran is followed as any other	run	@noskip
+item	assuming workloads, what the code of the tests called outside the test items still ran when the package loaded	run	@noskip
+item	without the assumption, a method that a workload ran runs every test item when it changes	run	@noskip
+item	top-level code beside a workload still runs every test item when it changes	run	@noskip
+item	a change of a method runs every test item when the tests load a package that depends on the package	run	@noskip
+item	a change of a method that can be called without a type of the package runs every test item	run	@noskip
+item	the removal of a method that can be called without a type of the package runs every test item	run	@noskip
+item	a test item that calls a method of the package with invoke uses it	run	@noskip
+item	a test item that asks what the methods are runs when a method is added or gone	run	@noskip
+item	a test of the ambiguities of the package runs when a method is added	run	@noskip
+item	a test item that lists the names of the package through other code runs when an export changes	run	@noskip
+item	a recording names the types of a package that a test item loaded	run	@noskip
+item	a function of an extension that is not loaded when the selection is made is no type piracy	run	@noskip
+item	a change of the package runs what uses an extension whose code ran when it was precompiled	run	@noskip
+item	a changed constant that a macro or a type of the package reads runs every test item	run	@noskip
+item	a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else	run	@noskip
+item	code that holds a cache that the test items fill is the code as the package loaded	run	@noskip
+item	an import that renames another function changes the methods that call it	run	@noskip
+item	printing a type asks whether its name is visible, which an export of another name does not change	run	@noskip
+item	an include that was added runs its file, whose definitions are followed; one that is gone runs every test item	run	@noskip
+item	a job of CI records, selects, and records again when a file that it does not follow changes	run	@noskip

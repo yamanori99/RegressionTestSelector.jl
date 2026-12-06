@@ -1,6 +1,6 @@
 # Stage 3 plan: replay upstream history on 1.14 and 1.15
 
-Status: **plan only; nothing has been run.** Written 2026-12-07.
+Status: runs on GitHub Actions of the fork (branch `stage3`, workflow `.github/workflows/stage3.yml`; both fork-only). The first plan was a local run (see "History of this plan").
 
 ## Question
 
@@ -8,9 +8,9 @@ For each of the last 20 commits of upstream `main`, does RTS select the same set
 
 ## What is replayed
 
-The package under test is this repository itself: its tests are test items run by its own selector, as in `.github/workflows/CI.yml`. Upstream `main` at `87f3895` (fetched 2026-12-07) is linear: no merge among the last 20 commits. The range is fixed by hash, so a later push to upstream does not change it.
+The package under test is this repository itself: its tests are test items run by its own selector, as in `.github/workflows/CI.yml`. Upstream `main` at `87f3895` (fetched 2026-12-07) is linear: no merge among the last 20 commits. The range is fixed by hash (`TOP` in the workflow), so a later push to upstream does not change it.
 
-20 steps, each a pair (parent → commit). The 21 states are `S0` = `dc4551c` (the parent of step 1) and `S1..S20` = the commits of the table, in order.
+20 steps, each a pair (parent → commit); the commit of step 20 is `TOP`.
 
 | Step | Commit | Parent | Subject |
 | --- | --- | --- | --- |
@@ -35,53 +35,57 @@ The package under test is this repository itself: its tests are test items run b
 | 19 | 52975e1 | c4ed240 | Split Recorder and runner |
 | 20 | 87f3895 | 52975e1 | Simplify graph traversals |
 
-(The list is `git rev-list --parents -n 20 87f3895`, oldest first. Recheck it with that command before the run.)
+The job takes step `n` from `git rev-list --reverse --parents -n 20 87f3895` (line `n`: commit, parent), so the table is checked by the job itself; `result.tsv` of each artifact has the `child` and `parent` it used.
 
-## How one version runs the replay
+## How the replay runs on Actions
 
-One clone of the repository per Julia version, in its own directory (`replay-1.14`, `replay-1.15`, next to each other, not inside the working repo). A recording is tied to the package directory and to the Julia build, so each clone is used by one version only, and the clones do not share `.rts`. The two versions run in parallel.
+One job per (step, Julia): `step` 1..20 × `julia` 1.14, 1.15, on `ubuntu-latest`, `fail-fast: false`. Linux only. A push to `stage3` (and nothing else) starts it.
 
-| Version | Julia |
-| --- | --- |
-| 1.14 | `julia +1.14` = 1.14.0-beta2 (`ae67d51790a`) |
-| 1.15 | `julia +nightly` = 1.15.0-DEV.1083 (`2f52d9d0d22`); check `VERSION` first, since `nightly` may move. The CI pin is 1.15.0-DEV.1108 (`71b65b3a0a`), which differs from the local build |
+- **Which steps run** is the `STEPS` variable in the `env:` of the workflow (`"20"`, `"1-20"`, `"3,5,20"`). A small `matrix` job expands it into the matrix.
+- **Julia** is downloaded from the nightlies bucket by commit, as `.github/actions/julia` does for 1.15 (which is 1.15-only, so it is not used): 1.14 = `ae67d51790` (`1.14.0-beta2`, `bin/linux/x86_64/1.14/…`), 1.15 = `71b65b3a0a` (the pin of CI, 1.15.0-DEV.1108, `bin/linux/x86_64/1.15/…`). The job checks that the build's commit starts with the pin. The local builds of the first, abandoned local run (1.15.0-DEV.1083) are not the ones used.
+- **The job** (`.github/stage3/run.jl`, Julia, standard library only; run from a copy in `$RUNNER_TEMP` because the checkouts replace the working tree):
+  1. `git checkout --force <parent>`; relax the compat (`julia = "1.15"` → `"1.14, 1.15"` in `Project.toml` and `RegressionTestSelectorCLI/Project.toml`; the same edit for both Julia versions, none of the 20 commits touches either file; never committed).
+  2. **Record** every test item: `RTS_MODE=record Pkg.test()` (writes `.rts/trace.tsv`). Its exit status, the summary line and the Julia named in the trace are kept.
+  3. `git checkout --force <commit>`; relax again.
+  4. **Plan**, twice (A and B): `RTS_MODE=plan RTS_EXPLAIN=on Pkg.test()`. Plan mode selects as `MODE_SELECT` does and runs nothing (`select_items` in `src/runner.jl`); it writes `.rts/report.tsv` (`scope`, then `item <name> run|skip <why>`). Both reports and both logs are kept.
+- **Artifact** `stage3-step<N>-julia<V>`: `result.tsv` (step, commits, Julia, record exit/seconds/summary, whether a trace was written and the Julia it names, plan exits, and the A-vs-B comparison), `record.log`, `planA.log`, `planB.log`, `planA.report.tsv`, `planB.report.tsv`, `versioninfo.txt`, `selftest.log`.
+- `rts ci` is not used: it needs the GitHub event and a base branch. Plan and record through the environment variables are what `ci` calls underneath (`run_tests` with `EnvVars`). The digests of files that the tests do not follow (`files.tsv`, written by `ci`) are therefore not used; both versions miss them equally.
 
-Per clone, for the states `S0 .. S20`:
+Helper scripts are Julia (AGENTS.md): `compare.jl`, `compare_selftest.jl` (in `notes/scripts/`, copied to `.github/stage3/` on the branch), `run.jl`, `limited.jl` (the time limit of a test run, in Julia, not the `timeout` command), and `aggregate.jl` (after the run).
 
-1. `git checkout --force <S_k>` (a clean checkout; `.rts/` is untracked and survives).
-2. Relax the compat: in `Project.toml` and `RegressionTestSelectorCLI/Project.toml`, `julia = "1.15"` → `julia = "1.14, 1.15"`. **Both versions get the same edit**, so the files that RTS reads are identical on both sides. Neither the edit nor `Manifest.toml` is committed (the working tree is a throwaway clone). None of the 20 commits touches either `Project.toml`, so the edit is a constant.
-3. If `k > 0`: **plan** with the recording of `S_(k-1)`:
-   `RTS_MODE=plan RTS_EXPLAIN=on julia +<channel> --project -e 'using Pkg; Pkg.test()'`
-   Plan mode selects as `MODE_SELECT` does and runs nothing (`select_items` in `src/runner.jl`). It writes `.rts/report.tsv` (`scope`, then `item <name> run|skip <why>` per test item). Keep a copy of the report and the stdout (the explanation), named by step.
-4. **Record** the state: `RTS_MODE=record julia +<channel> --project -e 'using Pkg; Pkg.test()'`. This runs every test item (about 10 minutes) and writes `.rts/trace.tsv` for the next step. Keep the exit status and the summary line: it is also a full run of the suite on this commit, so a failure on one version only shows up here.
-5. Do not run `rts ci`: it needs the GitHub event and a base branch. Plan and record through the environment variables are what `ci` calls underneath (`run_tests` with `EnvVars`). The digests of files that the tests do not follow (`files.tsv`, written by `ci`) are therefore not used; both versions miss them equally.
+## Comparison (after the run, locally)
 
-Each test run writes its log to a new file named with the channel and a timestamp, as AGENTS.md asks: `notes/logs/<channel>-<YYYYmmdd-HHMM>-replay-<sha>-<plan|record>.log`. The copies of `report.tsv` go to `notes/logs/replay-<channel>-<sha>.report.tsv` (new files; a rerun uses a new timestamp in the name instead of overwriting). Cost: 21 records and 20 plans per version, about 4 hours with both versions in parallel (an earlier parallel pair of full runs took 11 minutes each).
+`gh run download` collects the artifacts; for each step, `julia notes/scripts/compare.jl <1.14>/planA.report.tsv <1.15>/planA.report.tsv`:
 
-## Comparison
-
-For each step `k` (commit `S_k`), from the two `report.tsv`:
-
-- **Equal** when the set of test items with `run` is the same on 1.14 and 1.15. This is the criterion.
+- **EQUAL** when the set of test items with `run` is the same on 1.14 and 1.15. This is the criterion.
 - Also reported, not part of the criterion: the `scope` line, and whether the `why` texts are identical.
-- Also: the list of test items must be the same on both sides (same names), else the step is reported as not comparable.
+- The lists of test items must be the same on both sides (same names), else the step is NOT_COMPARABLE.
 
-A difference is explained with the `RTS_EXPLAIN=on` output of both versions and the two recordings, and is written up in `notes/`. A difference is **not** assumed to be a bug: the direction matters. One side selecting more items is the safe direction (AGENTS.md: running too many is acceptable); one side skipping an item that the other runs needs to be explained.
+A difference is explained with the `RTS_EXPLAIN=on` output (`planA.log`) of both versions, and is written up in `notes/`. A difference is **not** assumed to be a bug: the direction matters. One side selecting more items is the safe direction (AGENTS.md: running too many is acceptable); one side skipping an item that the other runs needs to be explained.
 
 ## Controls, before the 20 steps
 
-1. **Determinism**: on one pair (step 20), plan twice on the same version and compare the two reports. If they differ, the comparison across versions is meaningless until that is understood.
-2. **The comparison can fail**: run the comparison script once on a report and a copy of it with one `run` changed to `skip`, and check that it reports a difference.
-3. **No recording crosses versions**: a plan reads the recording that the same clone wrote, so a 1.14 plan never reads a 1.15 recording. The clone per version enforces this; the plan of step 1 in each clone is checked for an error about the recording's version (`TRACE_VERSION`).
+Step 20 and the controls run first (`STEPS: "20"`); if they come out as expected, `STEPS` is set to `"1-20"`.
+
+1. **Determinism**: every job plans twice (A and B) on the same version; `result.tsv` has their comparison (`plan_AB`). If they differ, the comparison across versions is meaningless until that is understood.
+2. **The comparison can fail**: every job first runs `compare_selftest.jl` (synthetic reports: identical, only the seconds changed, one decision changed, one item missing) and keeps `selftest.log`; the job fails if the comparison does not behave as expected.
+3. **No recording crosses versions**: each job runs one Julia and records in its own fresh checkout, so a plan reads only a recording of the same job. Checked from `result.tsv`: `trace_julia` is the Julia of the job (`julia`). (An error "recording of version N, not M" in a plan log was first meant as a sign of a recording from another build, but it also appears when a commit raises `TRACE_VERSION`, as steps 8, 10 and 17 do; it is not used as a check. See `notes/stage3-result.md`.)
+
+Also expected from step 20 (not a control): the record at the parent passes every test item on both versions on Linux (1120/1120 on macOS with the local builds).
 
 ## How to read the result
 
-- Many of the 20 commits are refactorings ("Split large source files", "Simplify …"). A refactoring may make a selection that is **everything** (`scope` = all) on both versions; then equality is trivially true. The write-up lists, per step, the `scope` and the number of items that run, and counts how many steps were not trivial. If most of them select everything, the replay is weak evidence and the notes say so.
-- Equal selections show that 1.14 and 1.15 agree on these commits. They do not show that the selection is sound (not compared with the failures of a full run here). The records give the full-run result of every state on each version for free; they are kept and reported, but not the aim.
+- Many of the 20 commits are refactorings ("Split large source files", "Simplify …"). A refactoring may make a selection that is **everything** (`scope` = all) on both versions; then equality is trivially true. The write-up lists, per step, the `scope` and the number of items that run, and counts how many steps were not trivial. If most of them select everything, the replay is weak evidence and the notes say so. (In the local controls, step 20 selected everything: "a method that may have run when the package loaded changed or reads a changed type".)
+- Equal selections show that 1.14 and 1.15 agree on these commits. They do not show that the selection is sound (not compared with the failures of a full run here). The record at each parent gives a full-run result per version; it is reported, but it is not the aim.
 - The `_topmod` difference of `notes/1.14-survey.md` (a `baremodule` with its own top module) is not exercised by this repository's code. It is not covered by this replay.
+- Each state is recorded once per step, because the jobs are independent (the parent of step `n+1` is the commit of step `n`, recorded again in its own job). This costs 20 records per version, in parallel.
 
 ## Open
 
-- Whether a state of the last 20 commits fails to load or to pass on one version: then there is no recording for the next step, and that step is reported as not comparable instead of skipped silently. Decide when it happens.
-- Whether to repeat with the CI-pinned builds (1.15.0-DEV.1108, and the pinned 1.14 of the stage 4 plan) once they are chosen.
-- Which number of commits is enough if the cost matters: the plan keeps 20, as agreed.
+- Whether a state fails to load or to pass on one version: then the plan of that job has no recording (or one of a failing run), and the step is reported as such instead of skipped silently.
+- Platform: the first local run was on macOS/arm64, this one on Linux/x86_64.
+
+## History of this plan
+
+1. Local run (macOS), one clone per version, a sequential replay of 21 states. Controls passed; steps 1-5 were compared (all select everything and agree: `notes/stage3-local-partial.md`, `notes/stage3-controls.md`, `notes/scripts/replay.sh`). Stopped by instruction after step 5's plan.
+2. This version: GitHub Actions, one job per step and version.

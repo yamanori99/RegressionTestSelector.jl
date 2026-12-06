@@ -1,0 +1,11 @@
+k	sha	kind	exit	seconds	trace	summary	files
+0	dc4551c	record	0	478	yes	RegressionTestSelector | 1082 1082 7m44.1s	nightly-20261207-025334-replay-20261207-0253-full-00-dc4551c-record.log|-
+1	a635d8a	plan	0	5	yes	-	nightly-20261207-030132-replay-20261207-0253-full-01-a635d8a-plan.log|replay-20261207-0253-full-nightly-01-a635d8a-plan.report.tsv
+1	a635d8a	record	0	449	yes	RegressionTestSelector | 1082 1082 7m20.7s	nightly-20261207-030137-replay-20261207-0253-full-01-a635d8a-record.log|-
+2	363d169	plan	0	6	yes	-	nightly-20261207-030906-replay-20261207-0253-full-02-363d169-plan.log|replay-20261207-0253-full-nightly-02-363d169-plan.report.tsv
+2	363d169	record	0	462	yes	RegressionTestSelector | 1083 1083 7m32.4s	nightly-20261207-030912-replay-20261207-0253-full-02-363d169-record.log|-
+3	43f9885	plan	0	6	yes	-	nightly-20261207-031654-replay-20261207-0253-full-03-43f9885-plan.log|replay-20261207-0253-full-nightly-03-43f9885-plan.report.tsv
+3	43f9885	record	0	448	yes	RegressionTestSelector | 1083 1083 7m21.5s	nightly-20261207-031700-replay-20261207-0253-full-03-43f9885-record.log|-
+4	58d3a7f	plan	0	6	yes	-	nightly-20261207-032428-replay-20261207-0253-full-04-58d3a7f-plan.log|replay-20261207-0253-full-nightly-04-58d3a7f-plan.report.tsv
+4	58d3a7f	record	0	459	yes	RegressionTestSelector | 1084 1084 7m30.6s	nightly-20261207-032434-replay-20261207-0253-full-04-58d3a7f-record.log|-
+5	6715730	plan	0	7	yes	-	nightly-20261207-033213-replay-20261207-0253-full-05-6715730-plan.log|replay-20261207-0253-full-nightly-05-6715730-plan.report.tsv

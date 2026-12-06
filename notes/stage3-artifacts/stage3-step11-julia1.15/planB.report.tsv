@@ -1,0 +1,146 @@
+scope	all	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed	0.9804129600524902
+item	the text of code leaves out where it is	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the kinds of definitions	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	method definitions are not definitions	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a statement defines only methods when its lowered code says so	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a statement in a module of the package is lowered in that module	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names that a statement uses are those it is written with and those of its lowered code	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the shape of a type leaves out its inner constructors and field docstrings	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a string before the last statement of a block is left out as a docstring	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	docstrings are left out, also inside a definition	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the modules that hold a definition are kept with it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the conditions of the if blocks of imports are code that runs	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names that top-level code and the code that methods build use	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	supertypes are compared with their parameters	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the files of a precompiled package come from its cache file, with their modules	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a selection in a process that loaded the package without a cache file selects as with one	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	without a cache file, the files are those of src and ext, in sorted order	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	without a cache file, a file is in the module that its literal include names	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a syntax tree in code is its nodes, not where it is	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a syntax tree in code is its hygiene: its contexts and scope layers	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a generated function has a digest	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the text of a type qualifies every name, also of a function in it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a type reads back from its text as itself	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a value of an immutable type that a macro left in code is in the digest by its fields	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names that the code of a test item means	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names that a type names	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a qualified name is its module's path and its name	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the constant that top-level code defines	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a type definition names the types of its modules	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a constant computed from a changed name is found by the names that its code uses	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names whose export changed	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the names that the modules of the package declare public are read from their bindings	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a supertype that moves is one that the type leaves and one that it joins	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a definition whose printed text is no syntax changes as code that runs	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	fields and lists keep tabs, newlines, spaces and backslashes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording reads back as it was written	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording of another version is refused	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the code of a test item is its snippets, then its body	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	@testitem declares a name, the snippets and a body	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	@noskip marks a test item that runs every time	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	@testsnippet declares named setup code	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	wrong declarations are errors that say what is wrong	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	two test items or snippets of one name are errors	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item runs in a module of its own, after its snippets	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the outcome counts passes, failures, errors and broken tests	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an error in a snippet is an error of the test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item draws the same random numbers, whichever test items ran before	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item runs where the package or a snippet makes Test mean another module	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the variables of the test process are read into what they ask for	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a variable of the test process that asks for nothing says what it may be	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the order of the test items, with the seed of a random one	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the variables that ask another process for the same	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the assumptions of a recording, each once, and what they may be	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a seed shuffles the test items, the same way every time	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the test items run in the order of the seed, and a selection in the same order	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the definitions that every test item depends on	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	why a test item runs, in order	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a selection that runs everything says why for every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the report of a selection	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	no method of the package takes a call of a function of the code of the tests	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recorded method of an extension is known by its file, else by the names in its signature	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a method of a function or type of the package is known from its signature	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed type touches the methods and calls whose signatures name it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a signature written as a call	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	paths are written relative to the directory of every recorded file	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the outcome of a test item in words	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording shows what each test item used	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the methods of a test item are a tree over the edges	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an explanation marks the way from the run to what a change reaches	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an explanation marks what a change reaches	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed method is gone, or its code changed, or its code cannot be compared	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an explanation of a change that runs every test item says why	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an explanation says what changed in the code of a test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the module of a test item names it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the globals that hold state	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the globals that lowered code reads and writes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	flows read back as they were written, and read as a person reads them	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the flows between test items, from what they reached, read, wrote and left	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording finds and writes the flows between the test items	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the patterns of ignored files	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the files that the test process follows	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the code of a test file besides its declarations	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the files of a package, as paths relative to it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the digests of the files that the test process does not follow	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the test files that hold only declarations	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an include of a file of helpers is compared, also when it is removed	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the first file that differs	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the digests of files read back as they were written	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the options of a job	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a wrong command line says what is wrong	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a job records on the default branch and in scheduled runs	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	why a job records	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the report of a selection, read by the job	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording of another version of the selector is warned of	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the key under which a job keeps its recordings	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	what a job tells GitHub Actions and prints	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the module that the GitHub Action runs is the app, with an entry point	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	what GitHub Actions tells a step	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a change of each kind runs the test items that it can affect	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording keeps how the edges reached each method, and an explanation draws it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the test items run when the process exits, in the mode of its variables	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the example package Shapes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed type reaches constants through other constants	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	types of one name in two modules stay apart	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	export changed to public changes what using brings in	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a submodule's export does not hide a removed export	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an export runs the test items whose modules use its module	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed parameter of a supertype changes its subtypes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the condition of an import can change a global	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the module that the GitHub Action runs loads	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a generator of another package counts for every test item that uses it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a package that is no longer loaded changes the environment	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an array in the code of a method is compared with its shape	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a macro of another module is not known by its name alone	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a macro of the package with a known name is code that runs	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item that uses its line runs when it moves	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a constant that a macro computes from a type changes with the type	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	what an import makes the name of a macro mean is recorded	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	what a macro of the package does while it expands is followed	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	reading the code does not expand a macro of the package again	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a file of src that the package includes while it runs is read	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the code of a package of the environment changes with the same version	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a method added for a call that ran when the package loaded runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a method added for a call of __init__ runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed method that ran when the package loaded runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	assuming workloads leave nothing behind, a method that only a workload ran is followed as any other	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	assuming workloads, what the code of the tests called outside the test items still ran when the package loaded	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	without the assumption, a method that a workload ran runs every test item when it changes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	top-level code beside a workload still runs every test item when it changes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a change of a method runs every test item when the tests load a package that depends on the package	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a change of a method that can be called without a type of the package runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	the removal of a method that can be called without a type of the package runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item that calls a method of the package with invoke uses it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item that asks what the methods are runs when a method is added or gone	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test of the ambiguities of the package runs when a method is added	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a test item that lists the names of the package through other code runs when an export changes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a recording names the types of a package that a test item loaded	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a function of an extension that is not loaded when the selection is made is no type piracy	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a change of the package runs what uses an extension whose code ran when it was precompiled	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a changed constant that a macro or a type of the package reads runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	code that holds a cache that the test items fill is the code as the package loaded	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an import that renames another function changes the methods that call it	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	printing a type asks whether its name is visible, which an export of another name does not change	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	an include that was added runs its file, whose definitions are followed; one that is gone runs every test item	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed
+item	a job of CI records, selects, and records again when a file that it does not follow changes	run	another environment: the code of RegressionTestSelectorCLI 0.1.0-DEV changed

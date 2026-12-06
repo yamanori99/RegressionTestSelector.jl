@@ -1,0 +1,4 @@
+k	sha	kind	exit	seconds	trace	summary	files
+19	52975e1	record	0	520	yes	RegressionTestSelector | 1120 1120 8m25.2s	1.14-20261207-024354-replay-20261207-0243-ctl-19-52975e1-record.log|-
+20	87f3895	planA	0	12	yes	-	1.14-20261207-025234-replay-20261207-0243-ctl-20-87f3895-planA.log|replay-20261207-0243-ctl-1.14-20-87f3895-planA.report.tsv
+20	87f3895	planB	0	4	yes	-	1.14-20261207-025246-replay-20261207-0243-ctl-20-87f3895-planB.log|replay-20261207-0243-ctl-1.14-20-87f3895-planB.report.tsv

@@ -1,0 +1,4 @@
+a vs a.tsv: EQUAL scope all / all ran 2 / 2 of 3 why_equal true  (expected EQUAL)
+a vs c.tsv: EQUAL scope all / all ran 2 / 2 of 3 why_equal true  (expected EQUAL)
+a vs b.tsv: DIFFERENT scope all / all ran 2 / 3 of 3 why_equal true only_run_a=String[] only_run_b=["b"]  (expected DIFFERENT)
+a vs d.tsv: NOT_COMPARABLE scope all / all items 3 / 2 only_a=["c"] only_b=String[]  (expected NOT_COMPARABLE)
