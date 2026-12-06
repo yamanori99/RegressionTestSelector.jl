@@ -1,0 +1,73 @@
+# Stage 3 replay. FORK-ONLY: this workflow, the branch `stage3` and .github/stage3/ are never offered upstream.
+#
+# For each step of the last 20 commits of upstream main (the range below `TOP`, oldest first), on Julia 1.14 and
+# 1.15: record every test item at the parent of the step's commit, then plan at the commit (twice), and keep the
+# reports, the logs and the outcome of the full record as an artifact. The reports are compared afterwards (the
+# method is in notes/stage3-plan.md of the branch fork-notes). Linux only.
+name: Stage 3
+on:
+  push:
+    branches: [stage3]
+env:
+  # Which steps run (the only place to change it): "20", "1-20", "3,5,20".
+  STEPS: "20"
+  # The top of the replayed range.
+  TOP: 87f3895
+  # The builds of Julia, pinned by commit in the nightlies bucket (the same place that .github/actions/julia uses).
+  PIN_114: ae67d51790
+  PIN_115: 71b65b3a0a
+permissions:
+  contents: read
+jobs:
+  matrix:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.expand.outputs.matrix }}
+    steps:
+      - id: expand
+        run: |
+          steps=()
+          IFS=',' read -ra parts <<< "$STEPS"
+          for p in "${parts[@]}"; do
+            if [[ $p == *-* ]]; then for ((i = ${p%-*}; i <= ${p#*-}; i++)); do steps+=("$i"); done; else steps+=("$p"); fi
+          done
+          list=$(printf '%s\n' "${steps[@]}" | jq -cs .)
+          echo "matrix=$(jq -cn --argjson s "$list" '{step: $s, julia: ["1.14", "1.15"]}')" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+  replay:
+    needs: matrix
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.matrix.outputs.matrix) }}
+    env:
+      JULIA: ${{ matrix.julia }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Julia ${{ matrix.julia }}
+        run: |
+          case "$JULIA" in 1.14) commit=$PIN_114 ;; 1.15) commit=$PIN_115 ;; esac
+          root="$RUNNER_TEMP/julia"
+          mkdir -p "$root"
+          curl -fsSL "https://julialangnightlies-s3.julialang.org/bin/linux/x86_64/$JULIA/julia-$commit-linux-x86_64.tar.gz" |
+            tar -xz -C "$root" --strip-components=1
+          echo "$root/bin" >> "$GITHUB_PATH"
+          "$root/bin/julia" --startup-file=no -e 'println("Julia ", VERSION, " ", Base.GIT_VERSION_INFO.commit_short)'
+          test "$("$root/bin/julia" --startup-file=no -e 'print(Base.GIT_VERSION_INFO.commit_short)' | cut -c1-10)" = "$commit"
+      # The checkouts of the replay replace the working tree: run the tools from a copy.
+      - run: cp -r .github/stage3 "$RUNNER_TEMP/stage3"
+      - name: Control 2, the comparison can fail
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          julia --startup-file=no "$RUNNER_TEMP/stage3/compare_selftest.jl" | tee "$RUNNER_TEMP/out/selftest.log"
+      - name: Step ${{ matrix.step }}
+        run: julia --startup-file=no "$RUNNER_TEMP/stage3/run.jl" "${{ matrix.step }}" "$RUNNER_TEMP/out"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage3-step${{ matrix.step }}-julia${{ matrix.julia }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: warn
