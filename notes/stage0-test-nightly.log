@@ -1,0 +1,57 @@
+    Updating registry at `~/.julia/registries/General.toml`
+    Updating `~/GitHub/RegressionTestSelector.jl/Project.toml`
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+    Updating `~/GitHub/RegressionTestSelector.jl/Manifest.toml`
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+     Testing RegressionTestSelector
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_Xqb76B/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `~/GitHub/RegressionTestSelector.jl/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `~/GitHub/RegressionTestSelector.jl/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_Xqb76B/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `~/GitHub/RegressionTestSelector.jl/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `~/GitHub/RegressionTestSelector.jl/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.2 s  ✓ TextWrap
+   0.4 s  ✓ Preferences
+   0.4 s  ✓ ArgParse
+   0.7 s  ✓ PrecompileTools
+   1.2 s  ✓ RegressionTestSelector
+   0.7 s  ✓ RegressionTestSelectorCLI
+  6 dependencies successfully precompiled in 2 seconds. 12 already precompiled.
+     Testing Running tests...
+Test Summary:          | Pass  Total     Time
+RegressionTestSelector | 1116   1116  8m48.6s
+     Testing RegressionTestSelector tests passed 
+julia +nightly --project -e 'using Pkg; Pkg.test()'  487.29s user 38.09s system 96% cpu 9:07.06 total
+exit: 0

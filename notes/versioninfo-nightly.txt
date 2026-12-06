@@ -11,3 +11,5 @@ Platform Info:
 Threads: 1 default, 1 interactive, 1 GC (on 8 virtual cores)
 
 commit: 211d6555372cae9df30e7c0ae58250962243cffa
+
+Stage 0 result (2026-12-05): Pkg.test() passed, 1116/1116, test time 8m48.6s. Log: notes/stage0-test-nightly.log

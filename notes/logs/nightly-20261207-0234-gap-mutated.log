@@ -1,0 +1,32 @@
+     Testing RegressionTestSelector
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_4bcXMR/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/gap/mutated/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/gap/mutated/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/_j/rflw6lw17ydgr_xjd0jd134r0000gn/T/jl_4bcXMR/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/gap/mutated/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/059909451347/scratchpad/gap/mutated/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+     Testing Running tests...
+Test Summary:          | Pass  Total  Time
+RegressionTestSelector |    2      2  5.3s
+     Testing RegressionTestSelector tests passed 
+exit 0

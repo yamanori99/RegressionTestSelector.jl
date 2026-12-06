@@ -14,9 +14,9 @@ Facts checked on 2026-12-04 by reading julia's branches. Nothing here was verifi
 
 ## Internal APIs RTS uses
 
-- Lowering: `Base.JuliaLowering` (`rebase_layers`, `expand_forms_1`, `expand_forms_2`, `resolve_scopes`, `get_binding`, `eval_closure_type`), `Base.expr_to_syntax`, `Base.Syntax`, `Base.SyntaxContext`, `Base.ScopeLayer`. Main uses: `src/core/special/names.jl`, `src/core/sources.jl`, `src/core/texts.jl`.
-- Compiler: `Base.Compiler`; `CodeInstance` edges decoded the way `Compiler.verify_method` does (`src/core/edges.jl`).
-- Runtime: binding partitions (`lookup_binding_partition`, `binding_kind`, `partition_restriction`, `is_some_explicit_imported`, `is_some_implicit`); `ccall`s such as `jl_module_usings`, `jl_module_names`, `jl_gf_invoke_lookup_worlds`, `jl_matching_methods`.
+- Lowering: `Base.JuliaLowering` (`rebase_layers`, `expand_forms_1`, `expand_forms_2`, `resolve_scopes`, `get_binding`, `eval_closure_type`), `Base.expr_to_syntax`, `Base.Syntax`, `Base.SyntaxContext`, `Base.ScopeLayer`. Main uses: `src/core/special/names.jl` (`resolved_syntax`, `syntax_module`), `src/core/lowered.jl` (`eval_closure_type`), `src/core/digests.jl` (`Base.Syntax` and its hygiene types). Paths as of upstream `87f3895`, after "Split large source files".
+- Compiler: `Base.Compiler`; `CodeInstance` edges decoded the way `Compiler.verify_method` does (`decode_edges!` in `src/core/edges.jl`).
+- Runtime: binding partitions (`lookup_binding_partition`, `binding_kind`, `partition_restriction`, `is_some_explicit_imported` in `src/core/meanings.jl`; `is_some_implicit` in `src/core/special/names.jl`); `ccall`s such as `jl_module_usings`, `jl_module_names`, `jl_gf_invoke_lookup_worlds`, `jl_matching_methods`.
 
 ## How JETLS.jl handles versions (aviatesk/JETLS.jl)
 

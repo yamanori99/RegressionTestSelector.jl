@@ -47,6 +47,7 @@ Report format: what was done, results, open questions, proposed next step. Keep 
 
 ## Environment
 
-- macOS, Apple M4. Switch Julia with juliaup: `julia +1.14`, `julia +nightly`.
+- macOS on Apple Silicon; the machine varies. Record `versioninfo()` with any timing you report. Switch Julia with juliaup: `julia +1.14`, `julia +nightly`.
 - `nightly` may move past 1.15. Check `VERSION` before relying on it.
 - Run tests: `julia +<channel> --project -e 'using Pkg; Pkg.test()'`
+- Write each test log to a new file named with the Julia channel and a timestamp (e.g. notes/logs/1.14-20261207-0230.log). Never overwrite or reuse an existing log.
