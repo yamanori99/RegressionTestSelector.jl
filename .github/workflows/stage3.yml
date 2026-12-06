@@ -10,7 +10,7 @@ on:
     branches: [stage3]
 env:
   # Which steps run (the only place to change it): "20", "1-20", "3,5,20".
-  STEPS: "20"
+  STEPS: "1-20"
   # The top of the replayed range.
   TOP: 87f3895
   # The builds of Julia, pinned by commit in the nightlies bucket (the same place that .github/actions/julia uses).
