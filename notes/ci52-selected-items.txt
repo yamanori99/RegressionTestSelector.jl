@@ -1,0 +1,52 @@
+a change of a method runs every test item when the tests load a package that depends on the package
+a change of a method that can be called without a type of the package runs every test item
+a change of each kind runs the test items that it can affect
+a change of the package runs what uses an extension whose code ran when it was precompiled
+a changed constant that a macro or a type of the package reads runs every test item
+a changed method that ran when the package loaded runs every test item
+a changed parameter of a supertype changes its subtypes
+a changed type reaches constants through other constants
+a constant that a macro computes from a type changes with the type
+a file of src that the package includes while it runs is read
+a function of an extension that is not loaded when the selection is made is no type piracy
+a generator of another package counts for every test item that uses it
+a job of CI records, selects, and records again when a file that it does not follow changes
+a macro of another module is not known by its name alone
+a macro of the package with a known name is code that runs
+a method added for a call of __init__ runs every test item
+a method added for a call that ran when the package loaded runs every test item
+a package that is no longer loaded changes the environment
+a recording finds and writes the flows between the test items
+a recording keeps how the edges reached each method, and an explanation draws it
+a recording names the types of a package that a test item loaded
+a selection in a process that loaded the package without a cache file selects as with one
+a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else
+a submodule's export does not hide a removed export
+a test item runs where the package or a snippet makes Test mean another module
+a test item that asks what the methods are runs when a method is added or gone
+a test item that calls a method of the package with invoke uses it
+a test item that lists the names of the package through other code runs when an export changes
+a test item that uses its line runs when it moves
+a test of the ambiguities of the package runs when a method is added
+an array in the code of a method is compared with its shape
+an export runs the test items whose modules use its module
+an import that renames another function changes the methods that call it
+an include that was added runs its file, whose definitions are followed; one that is gone runs every test item
+assuming workloads leave nothing behind, a method that only a workload ran is followed as any other
+assuming workloads, what the code of the tests called outside the test items still ran when the package loaded
+code that holds a cache that the test items fill is the code as the package loaded
+export changed to public changes what using brings in
+printing a type asks whether its name is visible, which an export of another name does not change
+reading the code does not expand a macro of the package again
+the code of a package of the environment changes with the same version
+the condition of an import can change a global
+the example package Shapes
+the module that the GitHub Action runs loads
+the removal of a method that can be called without a type of the package runs every test item
+the test items run in the order of the seed, and a selection in the same order
+the test items run when the process exits, in the mode of its variables
+top-level code beside a workload still runs every test item when it changes
+types of one name in two modules stay apart
+what a macro of the package does while it expands is followed
+what an import makes the name of a macro mean is recorded
+without the assumption, a method that a workload ran runs every test item when it changes
