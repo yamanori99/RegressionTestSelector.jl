@@ -68,6 +68,16 @@ else
     const JuliaLowering = PlaceholderJuliaLowering
 end
 
+# Whether expanding a macro leaves an entry in the dispatch cache, by which a
+# recording knows the test items that expand it.  Observed on 1.14.0-beta2; on
+# 1.13.4, where flisp expands macros, it does not.  Chosen as above, since the
+# build that changed it was not looked for.
+@static if isdefined(Base, :Syntax)
+    const MACRO_CALLS_RECORDED = true
+else
+    const MACRO_CALLS_RECORDED = false
+end
+
 # The functions with which lowering defines the type of a closure in one call
 # (JuliaLowering), and the modules whose methods are lowering.
 const CLOSURE_TYPE_CALL = JuliaLowering.eval_closure_type

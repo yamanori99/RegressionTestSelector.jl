@@ -29,6 +29,8 @@ function macro_change(trace::Trace, methods::MethodChanges, by_key::Dict{String,
     macros = filter!(is_macro ∘ last, [changed_macros; added_macros])
     isempty(macros) && return nothing
     keys = first.(macros)
+    MACRO_CALLS_RECORDED || return RunAll(string("a macro of the package changed (", call_text(first(keys)),
+        ") and this version of Julia does not record which test items expand it"))
     changed = Set{Symbol}(last.(macros))
     own = [m for ms in values(by_key) for m in ms]
     named = any(m -> !(m.name in changed) && names_any(m, changed), own)
