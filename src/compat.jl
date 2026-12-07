@@ -33,18 +33,6 @@ else
     is_method_expr(@nospecialize(stmt)) = Meta.isexpr(stmt, :method)
 end
 
-# Modules have to be at top level.
-module PlaceholderJuliaSyntax end
-module PlaceholderJuliaLowering
-unavailable(args...) = error("no JuliaLowering on this version of Julia (placeholder)")
-rebase_layers(args...) = unavailable()
-expand_forms_1(args...) = unavailable()
-expand_forms_2(args...) = unavailable()
-resolve_scopes(args...) = unavailable()
-get_binding(args...) = unavailable()
-eval_closure_type(args...) = unavailable()
-end
-
 # The syntax trees of JuliaLowering and its functions.  They are in Base from
 # 1.14 (the build that has `Base.Syntax`); a name of this file is the name that
 # the rest of the package uses.
@@ -64,8 +52,18 @@ else
     struct SyntaxContext end
     struct ScopeLayer end
     expr_to_syntax(@nospecialize(ex)) = error("no JuliaLowering on this version of Julia (placeholder)")
-    const JuliaSyntax = PlaceholderJuliaSyntax
-    const JuliaLowering = PlaceholderJuliaLowering
+    # A `module` expression has to be at top level, which a branch of `@static if` is not: `@eval` it, so
+    # that the modules exist only on this branch.
+    const JuliaSyntax = @eval module PlaceholderJuliaSyntax end
+    const JuliaLowering = @eval module PlaceholderJuliaLowering
+    unavailable(args...) = error("no JuliaLowering on this version of Julia (placeholder)")
+    rebase_layers(args...) = unavailable()
+    expand_forms_1(args...) = unavailable()
+    expand_forms_2(args...) = unavailable()
+    resolve_scopes(args...) = unavailable()
+    get_binding(args...) = unavailable()
+    eval_closure_type(args...) = unavailable()
+    end
 end
 
 # Whether expanding a macro leaves an entry in the dispatch cache, by which a
