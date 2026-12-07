@@ -44,7 +44,7 @@ jobs:
     env:
       JULIA: ${{ matrix.julia }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Julia ${{ matrix.julia }}
@@ -66,7 +66,7 @@ jobs:
       - name: Step ${{ matrix.step }}
         run: julia --startup-file=no "$RUNNER_TEMP/stage3/run.jl" "${{ matrix.step }}" "$RUNNER_TEMP/out"
       - if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: stage3-step${{ matrix.step }}-julia${{ matrix.julia }}
           path: ${{ runner.temp }}/out
