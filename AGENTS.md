@@ -2,9 +2,7 @@
 
 ## Goal
 
-Make RegressionTestSelector.jl (RTS) work on Julia 1.14 while keeping 1.15 behavior unchanged. The result goes upstream (abap34/RegressionTestSelector.jl) as a PR opened by a human. Julia 1.13 is out of scope.
-
-Julia 1.13 is in an investigation stage (branch `julia-1.13-spike`, fork-only, never offered upstream). While that investigation lasts, "1.13 is out of scope" does not apply to it; `julia-1.14` is untouched by it.
+Julia 1.14 support is complete upstream (abap34/RegressionTestSelector.jl, `b025580`). The current goal is to investigate whether Julia 1.13 support is feasible (branch `julia-1.13-spike`, fork-only, never offered upstream).
 
 Background facts and the list of internal APIs RTS depends on: `notes/background.md`. Read it before stage 1.
 
@@ -28,24 +26,17 @@ Background facts and the list of internal APIs RTS depends on: `notes/background
 
 Stop after each stage, report, and wait for instructions.
 
-| Stage | Work | Done when |
-| --- | --- | --- |
-| 0 | Run tests on 1.15 nightly | All pass; `versioninfo()` recorded in `notes/` |
-| 1 | Survey API differences 1.14 vs 1.15; then run tests on 1.14 with compat temporarily relaxed | `notes/1.14-survey.md` lists each API as differs / same / unverified, and each 1.14 failure classified as load error / wrong selection / expected-value difference |
-| 2 | Move one difference at a time into `src/compat.jl` | Tests pass on 1.14 and 1.15 |
-| 3 | Soundness check: replay a repository's commit history; compare RTS-selected results with full runs, also with `RTS_SHUFFLE=on`, on both versions | No test that fails in a full run was skipped; any 1.14/1.15 selection difference is explained in `notes/` |
-| 4 | Set `julia = "1.14 - 1.15"`, add 1.14 to the CI matrix | CI green on the fork |
+Stages 0-4 for Julia 1.14 are complete; the records are in `notes/stage*-result.md`. The 1.13 investigation follows `notes/1.13-spike.md`.
 
 Report format: what was done, results, open questions, proposed next step. Keep it short.
 
 ## Git
 
-- Work on branch `julia-1.14`, never on `main`.
+- Work on branch `julia-1.13-spike`, never on `main`.
 - One concern per commit. Commit messages and code comments in English.
 - Rebase on upstream `main` regularly.
-- `AGENTS.md`, `CLAUDE.md`, and `notes/` are untracked on `julia-1.14` (listed in `.git/info/exclude`). Never commit them there. Their shared copy lives on the orphan branch `fork-notes`; when asked to sync, update it via a separate worktree, not by switching branches.
-- `julia-1.14` holds only commits meant for upstream. CI runs the action from the repository itself (`uses: ./`), so no fork-specific CI change is needed.
-- `stage3` (branched from `julia-1.14`) and its workflow `.github/workflows/stage3.yml` with `.github/stage3/` are fork-only: they run the stage 3 replay on GitHub Actions of the fork and are never offered upstream. Do not rebase them into `julia-1.14`, and do not open a PR from `stage3` to upstream.
+- `AGENTS.md`, `CLAUDE.md`, and `notes/` are untracked on `julia-1.13-spike` (listed in `.git/info/exclude`). Never commit them there. Their shared copy lives on the orphan branch `fork-notes`; when asked to sync, update it via a separate worktree, not by switching branches.
+- Julia 1.14 support is complete upstream.
 - `.git/info/exclude` is shared by all worktrees, so in the `fork-notes` worktree add files with `git add -f`.
 - Ask before any `git push --force`.
 
@@ -56,3 +47,4 @@ Report format: what was done, results, open questions, proposed next step. Keep 
 - Run tests: `julia +<channel> --project -e 'using Pkg; Pkg.test()'`
 - Write each test log to a new file named with the Julia channel and a timestamp (e.g. notes/logs/1.14-20261207-0230.log). Never overwrite or reuse an existing log.
 - Write helper scripts (comparison, aggregation, probes) in Julia, using only the standard library. Do not use Python. Use the shell only for short commands, and edit notes with the file editing tools.
+- Launch test runs from a Julia script that passes each argument separately. Do not build command lines by splitting shell strings (zsh does not split unquoted variables).
