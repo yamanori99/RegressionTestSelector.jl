@@ -27,6 +27,8 @@ end
 # method with an `Expr(:method, ...)` statement of its own.
 @static if VERSION >= v"1.14.0-DEV.2828"
     is_define_method(@nospecialize(f)) = f === Core.define_method
+    is_method_expr(@nospecialize(stmt)) = false
 else
     is_define_method(@nospecialize(f)) = false
+    is_method_expr(@nospecialize(stmt)) = Meta.isexpr(stmt, :method)
 end

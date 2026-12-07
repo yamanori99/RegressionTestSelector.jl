@@ -127,6 +127,8 @@ function statement_role(code::Core.CodeInfo, mod::Module, @nospecialize(stmt), c
         return BUILDS_METHOD
     elseif Meta.isexpr(stmt, :(=), 2) && stmt.args[1] isa Core.SlotNumber
         return statement_role(code, mod, stmt.args[2], closure_type)
+    elseif is_method_expr(stmt)
+        return method_role(code, mod, stmt, closure_type)
     elseif Meta.isexpr(stmt, :thunk, 1) && stmt.args[1] isa Core.CodeInfo && !closure_type
         inner = stmt.args[1]::Core.CodeInfo
         return all(s -> statement_role(inner, mod, s, true) == BUILDS_METHOD, inner.code) ? BUILDS_METHOD : DOES_OTHER
@@ -154,6 +156,22 @@ function call_role(code::Core.CodeInfo, mod::Module, ex::Expr, closure_type::Boo
     return DOES_OTHER
 end
 
+# `Expr(:method, f)` declares the function `f`, and `Expr(:method, f, signature,
+# body)` defines a method of it, where lowering does not call `Core.define_method`
+# (`is_method_expr`).  They are decided as the calls that they stand for: a
+# declaration as `Core.declare_global` of a function, a definition as
+# `Core.define_method`.  `f` is `false` for the method of a closure.
+function method_role(code::Core.CodeInfo, mod::Module, ex::Expr, closure_type::Bool)
+    if length(ex.args) == 1
+        name = ex.args[1]
+        return !closure_type && name isa GlobalRef && name.mod === mod && names_function(mod, name.name) ? BUILDS_METHOD :
+               DOES_OTHER
+    elseif length(ex.args) == 3
+        return closure_type || may_define_macro_named(code, ex.args[1]) ? DOES_OTHER : DEFINES_METHOD
+    end
+    return DOES_OTHER
+end
+
 # Whether `Core.define_method(mod, f, ...)` defines a method whose name is
 # not known.  It is named by a symbol, a global or a global of a module; a
 # closure has none (`false`, `nothing`).  Names are compared and not values:
@@ -162,7 +180,10 @@ end
 # and what the top-level code that calls it expands to by `macro_change`.
 function may_define_macro(code::Core.CodeInfo, ex::Expr)
     length(ex.args) >= 3 || return true
-    f = ex.args[3]
+    return may_define_macro_named(code, ex.args[3])
+end
+
+function may_define_macro_named(code::Core.CodeInfo, @nospecialize(f))
     (f === false || f === nothing) && return false
     return defined_name(code, f) === nothing
 end
@@ -186,8 +207,10 @@ function declares_function(code::Core.CodeInfo, mod::Module, ex::Expr)
     known_value(code, ex.args[2]) === mod || return false
     name = known_value(code, ex.args[3])
     name isa Symbol || return false
-    return made_up(name) || (isdefinedglobal(mod, name) && getglobal(mod, name) isa Function)
+    return names_function(mod, name)
 end
+
+names_function(mod::Module, name::Symbol) = made_up(name) || (isdefinedglobal(mod, name) && getglobal(mod, name) isa Function)
 
 # Whether a call that defines the type of a closure defines one in `mod` whose
 # name lowering made up.  The calls that set its supertype and its fields act
