@@ -1,0 +1,70 @@
+    Updating git-repo `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep`
+VERSION = 1.14.0-beta2
+
+== add by url
+    Updating git-repo `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser`
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-add-by-url/Project.toml`
+  [9bf95870] + SrcUser v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser#master`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-add-by-url/Manifest.toml`
+  [7155cced] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep#8f36cb8f21`
+  [9bf95870] + SrcUser v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser#master`
+Precompiling packages...
+   0.1 s  ✓ SrcDep
+   0.1 s  ✓ SrcUser
+  2 dependencies successfully precompiled in 0 seconds
+   result: added; using SrcUser -> from_dep() = 42
+   manifest entry of SrcDep:
+     [[deps.SrcDep]]
+     git-tree-sha1 = "30b47e4e5879ca936d36027676f5036df62fc94e"
+     repo-rev = "8f36cb8f21"
+     repo-url = "file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep"
+     uuid = "7155cced-07c9-459a-a5d0-a014b3beb1fa"
+     version = "0.1.0"
+     
+         [deps.SrcDep.syntax]
+         julia_version = "1.10.0"
+Precompiling SrcUser...
+  1 dependency successfully precompiled in 0 seconds. 1 already precompiled.
+VERSION = 1.14.0-beta2
+
+== develop by path
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-develop-by-path/Project.toml`
+  [9bf95870] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-develop-by-path/Manifest.toml`
+  [7155cced] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep#8f36cb8f21`
+  [9bf95870] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser`
+   result: added; using SrcUser -> from_dep() = 42
+   manifest entry of SrcDep:
+     [[deps.SrcDep]]
+     git-tree-sha1 = "30b47e4e5879ca936d36027676f5036df62fc94e"
+     repo-rev = "8f36cb8f21"
+     repo-url = "file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep"
+     uuid = "7155cced-07c9-459a-a5d0-a014b3beb1fa"
+     version = "0.1.0"
+     
+         [deps.SrcDep.syntax]
+         julia_version = "1.10.0"
+VERSION = 1.14.0-beta2
+
+== add by path
+    Updating git-repo `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser`
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-add-by-path/Project.toml`
+  [9bf95870] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser#master`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/env-add-by-path/Manifest.toml`
+  [7155cced] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep#8f36cb8f21`
+  [9bf95870] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcUser#master`
+   result: added; using SrcUser -> from_dep() = 42
+   manifest entry of SrcDep:
+     [[deps.SrcDep]]
+     git-tree-sha1 = "30b47e4e5879ca936d36027676f5036df62fc94e"
+     repo-rev = "8f36cb8f21"
+     repo-url = "file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.14/SrcDep"
+     uuid = "7155cced-07c9-459a-a5d0-a014b3beb1fa"
+     version = "0.1.0"
+     
+         [deps.SrcDep.syntax]
+         julia_version = "1.10.0"
+VERSION = 1.14.0-beta2

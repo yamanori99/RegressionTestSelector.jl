@@ -1,0 +1,147 @@
+CRASH	ERROR	sources.jl:28	the kinds of definitions	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:29	the kinds of definitions	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:32	the kinds of definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:33	the kinds of definitions	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:34	the kinds of definitions	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:37	the kinds of definitions	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:45	method definitions are not definitions	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:45	method definitions are not definitions	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:45	method definitions are not definitions	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:45	method definitions are not definitions	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:45	method definitions are not definitions	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:78	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:85	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:85	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:91	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+OVER	FAIL	sources.jl:92	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:94	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:100	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:100	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:100	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:100	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:100	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+OVER	FAIL	sources.jl:112	a statement defines only methods when its lowered code says so	a statement is classified as other code (OTHER_KIND) where a method is expected: a change of it runs every test item
+CRASH	ERROR	sources.jl:113	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:119	a statement defines only methods when its lowered code says so	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:0	a statement in a module of the package is lowered in that module	no recording: the record run failed
+CRASH	ERROR	sources.jl:0	the names that a statement uses are those it is written with and those of its lowered code	no recording: the record run failed
+CRASH	ERROR	sources.jl:176	a string before the last statement of a block is left out as a docstring	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:177	a string before the last statement of a block is left out as a docstring	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:183	docstrings are left out, also inside a definition	UndefVarError Core.define_method (lowered.jl:143)
+CRASH	ERROR	sources.jl:0	the conditions of the if blocks of imports are code that runs	no recording: the record run failed
+OVER	FAIL	sources.jl:272	the names that top-level code and the code that methods build use	more names than expected are recorded for a statement
+CRASH	ERROR	sources.jl:0	the files of a precompiled package come from its cache file, with their modules	no recording: the record run failed
+CRASH	FAIL	sources.jl:331	a selection in a process that loaded the package without a cache file selects as with one	the record run failed (Core.define_method), so there is no recording
+UNRELATED	ERROR	texts.jl:0	a syntax tree in code is its nodes, not where it is	the test itself uses Base.SyntaxContext / Core.TypeEgal
+UNRELATED	ERROR	texts.jl:0	a syntax tree in code is its hygiene: its contexts and scope layers	the test itself uses Base.SyntaxContext / Core.TypeEgal
+UNRELATED	ERROR	texts.jl:0	a type reads back from its text as itself	the test itself uses Base.SyntaxContext / Core.TypeEgal
+NAMES	FAIL	definitions.jl:19	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:21	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:28	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:29	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:30	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:31	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:32	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	ERROR	definitions.jl:33	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	FAIL	definitions.jl:37	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+NAMES	ERROR	definitions.jl:42	the names that the code of a test item means	names of a test item (stub JuliaLowering); a query for the whole table is added or refs are missing
+OVER	FAIL	shuffle.jl:69	the test items run in the order of the seed, and a selection in the same order	runs 6 of 6 where 3 are expected
+OVER	FAIL	shuffle.jl:70	the test items run in the order of the seed, and a selection in the same order	runs 6 of 6 where 3 are expected
+CRASH	FAIL	flows.jl:199	a recording finds and writes the flows between the test items	the record run failed (Core.define_method), so there is no recording
+CRASH	FAIL	flows.jl:201	a recording finds and writes the flows between the test items	follows a failed record run
+CRASH	FAIL	flows.jl:211	a recording finds and writes the flows between the test items	follows a failed record run
+CRASH	ERROR	flows.jl:0	a recording finds and writes the flows between the test items	no recording: the record run failed
+CRASH	FAIL	selection.jl:97	a change of each kind runs the test items that it can affect	the record run failed (Core.define_method), so there is no recording
+UNRELATED	FAIL	selection.jl:202	a recording keeps how the edges reached each method, and an explanation draws it	the text of the explanation (reasons read 'a definition that is not a method')
+UNRELATED	FAIL	selection.jl:203	a recording keeps how the edges reached each method, and an explanation draws it	the text of the explanation (reasons read 'a definition that is not a method')
+UNRELATED	FAIL	selection.jl:205	a recording keeps how the edges reached each method, and an explanation draws it	the text of the explanation (reasons read 'a definition that is not a method')
+OVER	FAIL	selection.jl:258	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+OVER	FAIL	selection.jl:259	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+OVER	FAIL	selection.jl:260	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+OVER	FAIL	selection.jl:261	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+OVER	FAIL	selection.jl:263	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+OVER	FAIL	selection.jl:265	the example package Shapes	runs more test items than expected (e.g. [circle, perimeter, square] for [square])
+UNRELATED	FAIL	selection.jl:272	the example package Shapes	the text of the explanation (reasons read 'a definition that is not a method')
+UNRELATED	FAIL	selection.jl:273	the example package Shapes	the text of the explanation (reasons read 'a definition that is not a method')
+UNRELATED	FAIL	selection.jl:276	the example package Shapes	the text of the explanation (reasons read 'a definition that is not a method')
+UNRELATED	FAIL	selection.jl:277	the example package Shapes	the text of the explanation (reasons read 'a definition that is not a method')
+CRASH	FAIL	regressions.jl:13	a changed type reaches constants through other constants	the record run failed (Core.define_method), so there is no recording
+OVER	FAIL	regressions.jl:118	an export runs the test items whose modules use its module	runs more than expected; reason: 'its code could not be read' (the fallback)
+OVER	FAIL	regressions.jl:121	an export runs the test items whose modules use its module	runs more than expected; reason: 'its code could not be read' (the fallback)
+OVER	FAIL	regressions.jl:122	an export runs the test items whose modules use its module	runs more than expected; reason: 'its code could not be read' (the fallback)
+CRASH	FAIL	regressions.jl:13	the condition of an import can change a global	the record run failed (Core.define_method), so there is no recording
+CRASH	FAIL	regressions.jl:13	a package that is no longer loaded changes the environment	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	regressions.jl:220	a package that is no longer loaded changes the environment	no plan: the record run failed
+CRASH	FAIL	regressions.jl:13	what an import makes the name of a macro mean is recorded	the record run failed (Core.define_method), so there is no recording
+CRASH	FAIL	regressions.jl:339	reading the code does not expand a macro of the package again	the record run failed (Core.define_method), so there is no recording
+CRASH	FAIL	load.jl:56	a method added for a call that ran when the package loaded runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	load.jl:0	a method added for a call that ran when the package loaded runs every test item	no recording: the record run failed
+CRASH	FAIL	load.jl:76	a method added for a call of __init__ runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	load.jl:0	a method added for a call of __init__ runs every test item	no recording: the record run failed
+CRASH	FAIL	load.jl:86	a changed method that ran when the package loaded runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	load.jl:0	a changed method that ran when the package loaded runs every test item	no recording: the record run failed
+OVER	FAIL	load.jl:101	assuming workloads leave nothing behind, a method that only a workload ran is followed as any other	scope all or more test items than expected
+OVER	FAIL	load.jl:102	assuming workloads leave nothing behind, a method that only a workload ran is followed as any other	scope all or more test items than expected
+UNRELATED	FAIL	load.jl:117	assuming workloads, what the code of the tests called outside the test items still ran when the package loaded	the text of the reason differs; the scope is all either way
+UNRELATED	FAIL	load.jl:117	assuming workloads, what the code of the tests called outside the test items still ran when the package loaded	the text of the reason differs; the scope is all either way
+UNRELATED	FAIL	load.jl:129	without the assumption, a method that a workload ran runs every test item when it changes	the text of the reason differs; the scope is all either way
+CRASH	FAIL	load.jl:143	top-level code beside a workload still runs every test item when it changes	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	load.jl:0	top-level code beside a workload still runs every test item when it changes	no recording: the record run failed
+UNRELATED	FAIL	load.jl:159	a change of a method runs every test item when the tests load a package that depends on the package	the text of the reason differs; the scope is all either way
+OVER	FAIL	load.jl:162	a change of a method runs every test item when the tests load a package that depends on the package	scope all or more test items than expected
+CRASH	FAIL	unfollowed.jl:23	a change of a method that can be called without a type of the package runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:0	a change of a method that can be called without a type of the package runs every test item	no recording: the record run failed
+CRASH	FAIL	unfollowed.jl:36	the removal of a method that can be called without a type of the package runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:0	the removal of a method that can be called without a type of the package runs every test item	no recording: the record run failed
+OVER	FAIL	unfollowed.jl:51	a test item that calls a method of the package with invoke uses it	runs [other, uses] where [uses] or [] is expected
+UNRELATED	FAIL	unfollowed.jl:52	a test item that calls a method of the package with invoke uses it	the text of the reason
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+UNRELATED	FAIL	unfollowed.jl:67	a test item that asks what the methods are runs when a method is added or gone	the text of the reason
+OVER	FAIL	unfollowed.jl:69	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+UNRELATED	FAIL	unfollowed.jl:67	a test item that asks what the methods are runs when a method is added or gone	the text of the reason
+OVER	FAIL	unfollowed.jl:69	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+UNRELATED	FAIL	unfollowed.jl:67	a test item that asks what the methods are runs when a method is added or gone	the text of the reason
+OVER	FAIL	unfollowed.jl:69	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+UNRELATED	FAIL	unfollowed.jl:67	a test item that asks what the methods are runs when a method is added or gone	the text of the reason
+OVER	FAIL	unfollowed.jl:69	a test item that asks what the methods are runs when a method is added or gone	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:81	a test of the ambiguities of the package runs when a method is added	runs [other, uses] where [uses] or [] is expected
+CRASH	FAIL	unfollowed.jl:135	a function of an extension that is not loaded when the selection is made is no type piracy	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:136	a function of an extension that is not loaded when the selection is made is no type piracy	no recording: the record run failed
+CRASH	ERROR	unfollowed.jl:0	a function of an extension that is not loaded when the selection is made is no type piracy	no recording: the record run failed
+CRASH	FAIL	unfollowed.jl:169	a change of the package runs what uses an extension whose code ran when it was precompiled	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:0	a change of the package runs what uses an extension whose code ran when it was precompiled	no recording: the record run failed
+CRASH	FAIL	unfollowed.jl:186	a changed constant that a macro or a type of the package reads runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:0	a changed constant that a macro or a type of the package reads runs every test item	no recording: the record run failed
+OVER	FAIL	unfollowed.jl:205	a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:206	a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:207	a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else	runs [other, uses] where [uses] or [] is expected
+CRASH	FAIL	unfollowed.jl:216	code that holds a cache that the test items fill is the code as the package loaded	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:217	code that holds a cache that the test items fill is the code as the package loaded	no recording: the record run failed
+CRASH	ERROR	unfollowed.jl:218	code that holds a cache that the test items fill is the code as the package loaded	no recording: the record run failed
+OVER	FAIL	unfollowed.jl:228	an import that renames another function changes the methods that call it	runs [other, uses] where [uses] or [] is expected
+CRASH	FAIL	unfollowed.jl:227	an import that renames another function changes the methods that call it	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:228	an import that renames another function changes the methods that call it	no recording: the record run failed
+OVER	FAIL	unfollowed.jl:240	printing a type asks whether its name is visible, which an export of another name does not change	runs [other, uses] where [uses] or [] is expected
+OVER	FAIL	unfollowed.jl:242	printing a type asks whether its name is visible, which an export of another name does not change	runs [other, uses] where [uses] or [] is expected
+CRASH	FAIL	unfollowed.jl:253	an include that was added runs its file, whose definitions are followed; one that is gone runs every test item	the record run failed (Core.define_method), so there is no recording
+CRASH	ERROR	unfollowed.jl:0	an include that was added runs its file, whose definitions are followed; one that is gone runs every test item	no recording: the record run failed
+OVER	FAIL	job.jl:37	a job of CI records, selects, and records again when a file that it does not follow changes	3 of 3 test items run where 1 is expected

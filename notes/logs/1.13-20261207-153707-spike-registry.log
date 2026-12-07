@@ -1,0 +1,20 @@
+    Updating registry at `~/.julia/registries/General.toml`
+ERROR: LoadError: MethodError: no method matching registry_info(::Pkg.Registry.PkgEntry)
+The function `registry_info` exists, but no method is defined for this combination of argument types.
+
+Closest candidates are:
+  registry_info(!Matched::Pkg.Registry.RegistryInstance, !Matched::Pkg.Registry.PkgEntry)
+   @ Pkg ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/Registry/registry_instance.jl:490
+
+Stacktrace:
+ [1] top-level scope
+   @ /private/tmp/claude-501/s/059909451347/scratchpad/s113/reg.jl:11
+ [2] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [3] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [4] _start()
+   @ Base ./client.jl:577
+in expression starting at /private/tmp/claude-501/s/059909451347/scratchpad/s113/reg.jl:5
+registries: ["General"]
+BaseSyntax     NOT registered in any reachable registry

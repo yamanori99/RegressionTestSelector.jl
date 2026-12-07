@@ -1,0 +1,49 @@
+     Cloning git-repo `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcDep`
+VERSION = 1.13.4
+
+== add by url
+     Cloning git-repo `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+    Updating git-repo `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-add-by-url/Project.toml`
+  [9c93a789] + SrcUser v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser#master`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-add-by-url/Manifest.toml`
+  [a2d5b50a] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcDep#4fb522c7bc`
+  [9c93a789] + SrcUser v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser#master`
+Precompiling packages...
+   0.3 s  ✓ SrcDep
+   0.5 s  ✓ SrcUser
+  2 dependencies successfully precompiled in 1 seconds
+   result: added; using SrcUser -> from_dep() = load failed: UndefVarError: `SrcUser` not defined in `Main`
+The binding may be too new: running in world age 39356, while current world is 39360.
+Hint: a global variable of this name also exists in SrcUser.
+   SrcDep in the manifest: true; from the git url: true
+VERSION = 1.13.4
+
+== develop by path
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-develop-by-path/Project.toml`
+  [9c93a789] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-develop-by-path/Manifest.toml`
+  [a2d5b50a] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcDep#4fb522c7bc`
+  [9c93a789] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+   result: added; using SrcUser -> from_dep() = load failed: UndefVarError: `SrcUser` not defined in `Main`
+The binding may be too new: running in world age 39356, while current world is 39360.
+Hint: a global variable of this name also exists in SrcUser.
+   SrcDep in the manifest: true; from the git url: true
+VERSION = 1.13.4
+
+== add by path
+     Cloning git-repo `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+    Updating git-repo `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser`
+   Resolving package versions...
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-add-by-path/Project.toml`
+  [9c93a789] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser#master`
+    Updating `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/env-add-by-path/Manifest.toml`
+  [a2d5b50a] + SrcDep v0.1.0 `file:///private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcDep#4fb522c7bc`
+  [9c93a789] + SrcUser v0.1.0 `/private/tmp/claude-501/s/059909451347/scratchpad/s113/src-1.13/SrcUser#master`
+   result: added; using SrcUser -> from_dep() = load failed: UndefVarError: `SrcUser` not defined in `Main`
+The binding may be too new: running in world age 39356, while current world is 39360.
+Hint: a global variable of this name also exists in SrcUser.
+   SrcDep in the manifest: true; from the git url: true
+VERSION = 1.13.4

@@ -1,0 +1,27 @@
+    Updating registry at `~/.julia/registries/General.toml`
+VERSION = 1.13.4; registries: ["General"]
+BaseSyntax     NOT registered under uuid a901ca6a-331f-4dff-b5f6-9ec4ddfd738c (and no package of that name)
+JuliaSyntax    registered in General; repo https://github.com/JuliaLang/JuliaSyntax.jl.git; subdir nothing; deprecated nothing
+    0.1.0  yanked=false  julia = 1.6.0 - 1
+    0.2.0  yanked=false  julia = 1.6.0 - 1
+    0.3.0  yanked=false  julia = 1
+    0.3.1  yanked=false  julia = 1
+    0.3.2  yanked=false  julia = 1
+    0.3.3  yanked=false  julia = 1
+    0.3.4  yanked=false  julia = 1
+    0.3.5  yanked=false  julia = 1
+    0.4.0  yanked=false  julia = 1
+    0.4.1  yanked=false  julia = 1
+    0.4.2  yanked=false  julia = 1
+    0.4.3  yanked=false  julia = 1
+    0.4.4  yanked=false  julia = 1
+    0.4.5  yanked=false  julia = 1
+    0.4.6  yanked=false  julia = 1
+    0.4.7  yanked=false  julia = 1
+    0.4.8  yanked=false  julia = 1
+    0.4.9  yanked=false  julia = 1
+    0.4.10  yanked=false  julia = 1
+    1.0.0  yanked=false  julia = 1
+    1.0.1  yanked=false  julia = 1
+    1.0.2  yanked=false  julia = 1
+JuliaLowering  NOT registered under uuid f3c80556-a63f-4383-b822-37d64f81a311 (and no package of that name)
