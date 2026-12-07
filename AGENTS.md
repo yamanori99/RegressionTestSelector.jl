@@ -44,6 +44,7 @@ Report format: what was done, results, open questions, proposed next step. Keep 
 - `AGENTS.md`, `CLAUDE.md`, and `notes/` are untracked on `julia-1.14` (listed in `.git/info/exclude`). Never commit them there. Their shared copy lives on the orphan branch `fork-notes`; when asked to sync, update it via a separate worktree, not by switching branches.
 - `julia-1.14` holds only commits meant for upstream. CI runs the action from the repository itself (`uses: ./`), so no fork-specific CI change is needed.
 - `stage3` (branched from `julia-1.14`) and its workflow `.github/workflows/stage3.yml` with `.github/stage3/` are fork-only: they run the stage 3 replay on GitHub Actions of the fork and are never offered upstream. Do not rebase them into `julia-1.14`, and do not open a PR from `stage3` to upstream.
+- `.git/info/exclude` is shared by all worktrees, so in the `fork-notes` worktree add files with `git add -f`.
 - Ask before any `git push --force`.
 
 ## Environment
