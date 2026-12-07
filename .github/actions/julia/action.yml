@@ -1,12 +1,14 @@
 name: Julia
 description: >
-  Set up the build of Julia 1.14 or 1.15 that the workflows of this repository
-  test on: a build of the nightlies bucket, pinned by its commit, so that a new
-  build does not change what the tests find.  To move to another build, change
-  the pin of that version in the script below, or give `commit`.
+  Set up the build of Julia 1.13, 1.14 or 1.15 that the workflows of this
+  repository test on, pinned so that a new build does not change what the tests
+  find: 1.14 and 1.15 are builds of the nightlies bucket, pinned by their
+  commit; 1.13 is the release 1.13.4, whose commit is checked.  To move to
+  another build, change the pin of that version in the script below, or give
+  `commit` (not for 1.13).
 inputs:
   version:
-    description: The version of Julia, `1.14` or `1.15`.
+    description: The version of Julia, `1.13`, `1.14` or `1.15`.
     default: "1.15"
   commit:
     description: >
@@ -21,20 +23,35 @@ runs:
         JULIA_VERSION: ${{ inputs.version }}
         JULIA_COMMIT: ${{ inputs.commit }}
       run: |
+        release=
         case "$JULIA_VERSION" in
           1.15) pin=71b65b3a0a ;;   # 1.15.0-DEV.1108
           1.14) pin=ae67d51790 ;;   # 1.14.0-beta2
+          1.13) pin=c1ac32ab733; release=1.13.4 ;;
           *) echo "no pinned build of Julia $JULIA_VERSION" >&2; exit 1 ;;
         esac
+        if [ -n "$release" ] && [ -n "$JULIA_COMMIT" ]; then
+          echo "Julia $JULIA_VERSION is the release $release: it takes no commit input" >&2; exit 1
+        fi
         JULIA_COMMIT=${JULIA_COMMIT:-$pin}
         case "$RUNNER_OS/$RUNNER_ARCH" in
-          Linux/X64) path=linux/x86_64; platform=linux-x86_64 ;;
-          macOS/ARM64) path=macos/aarch64; platform=macos-aarch64 ;;
+          Linux/X64) path=linux/x86_64; platform=linux-x86_64; release_path=linux/x64; release_platform=linux-x86_64 ;;
+          macOS/ARM64) path=macos/aarch64; platform=macos-aarch64; release_path=mac/aarch64; release_platform=macaarch64 ;;
           *) echo "no build of Julia for $RUNNER_OS/$RUNNER_ARCH" >&2; exit 1 ;;
         esac
         root="$RUNNER_TEMP/julia"
         mkdir -p "$root"
-        curl -fsSL "https://julialangnightlies-s3.julialang.org/bin/$path/$JULIA_VERSION/julia-$JULIA_COMMIT-$platform.tar.gz" |
+        if [ -n "$release" ]; then
+          url="https://julialang-s3.julialang.org/bin/$release_path/$JULIA_VERSION/julia-$release-$release_platform.tar.gz"
+        else
+          url="https://julialangnightlies-s3.julialang.org/bin/$path/$JULIA_VERSION/julia-$JULIA_COMMIT-$platform.tar.gz"
+        fi
+        curl -fsSL "$url" |
           tar -xz -C "$root" --strip-components=1
         echo "$root/bin" >> "$GITHUB_PATH"
         "$root/bin/julia" --startup-file=no -e 'println("Julia ", VERSION, " ", Base.GIT_VERSION_INFO.commit_short)'
+        if [ -n "$release" ]; then
+          EXPECTED_COMMIT=$pin "$root/bin/julia" --startup-file=no -e '
+            commit = Base.GIT_VERSION_INFO.commit
+            startswith(commit, ENV["EXPECTED_COMMIT"]) || error("the release is of commit $commit, not $(ENV["EXPECTED_COMMIT"])")'
+        fi
