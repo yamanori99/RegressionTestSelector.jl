@@ -20,7 +20,7 @@ README not committed: `notes/readme-draft.md`.
 | macos 1.14 | success; same | success; same |
 | macos 1.15 | success; same | success; same |
 
-Julia in the jobs: 1.14.0-beta2 `ae67d51790a`, 1.15.0-DEV.1108 `71b65b3a0ae`. In attempt 2 all four jobs report `52 of 147 test items run`, `scope = "some"`, `selection.reason = ""`, so a recording was restored and a selection was made on both versions and both systems. Not examined: which items the 52 are, and why the change selects that many (the PR changes the compat of the packages, which items may read).
+Julia in the jobs: 1.14.0-beta2 `ae67d51790a`, 1.15.0-DEV.1108 `71b65b3a0ae`. In attempt 2 all four jobs report `52 of 147 test items run`, `scope = "some"`, `selection.reason = ""`, so a recording was restored and a selection was made on both versions and both systems. Which items the 52 are: see the last section.
 
 ## E2E on 1.14 (run 47754810464, branch `e2e-1.14`, once, by hand)
 
