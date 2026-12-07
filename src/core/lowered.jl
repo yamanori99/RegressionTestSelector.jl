@@ -88,7 +88,6 @@ const SIGNATURE_FUNCTIONS = (Core.svec, Core.apply_type, Core.TypeVar, Core.Unio
 # names with a `#` (`made_up`): flisp in a thunk of its own, JuliaLowering in
 # one call.
 const CLOSURE_TYPE_FUNCTIONS = (Core._structtype, Core._setsuper!, Core._typebody!, Core.declare_const)
-const CLOSURE_TYPE_CALL = Base.JuliaLowering.eval_closure_type
 
 # The functions that the condition of an `if` that only defines methods may
 # call: comparisons, the version of Julia, the system and whether a name is

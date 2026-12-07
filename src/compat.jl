@@ -32,3 +32,39 @@ else
     is_define_method(@nospecialize(f)) = false
     is_method_expr(@nospecialize(stmt)) = Meta.isexpr(stmt, :method)
 end
+
+# The syntax trees of JuliaLowering and its functions.  They are in Base from
+# 1.14 (the build that has `Base.Syntax`); a name of this file is the name that
+# the rest of the package uses.
+@static if isdefined(Base, :Syntax)
+    const Syntax = Base.Syntax
+    const SyntaxContext = Base.SyntaxContext
+    const ScopeLayer = Base.ScopeLayer
+    const expr_to_syntax = Base.expr_to_syntax
+    const JuliaLowering = Base.JuliaLowering
+    const JuliaSyntax = Base.JuliaSyntax
+else
+    # SPIKE (julia-1.13-spike only): placeholders, so that the package loads on 1.13, where lowering is
+    # flisp and there is no JuliaLowering in Base.  Nothing is a `Syntax`, and the functions that analyze
+    # syntax trees raise: `names!` catches that and does not find the names of a statement.  The packages
+    # that JETLS.jl pins (BaseSyntax, JuliaSyntax, JuliaLowering) would replace this.
+    struct Syntax end
+    struct SyntaxContext end
+    struct ScopeLayer end
+    expr_to_syntax(@nospecialize(ex)) = error("no JuliaLowering on this version of Julia (placeholder)")
+    module JuliaSyntax end
+    module JuliaLowering
+    unavailable(args...) = error("no JuliaLowering on this version of Julia (placeholder)")
+    rebase_layers(args...) = unavailable()
+    expand_forms_1(args...) = unavailable()
+    expand_forms_2(args...) = unavailable()
+    resolve_scopes(args...) = unavailable()
+    get_binding(args...) = unavailable()
+    eval_closure_type(args...) = unavailable()
+    end
+end
+
+# The functions with which lowering defines the type of a closure in one call
+# (JuliaLowering), and the modules whose methods are lowering.
+const CLOSURE_TYPE_CALL = JuliaLowering.eval_closure_type
+const LOWERING_MODULES = (JuliaLowering, JuliaSyntax)

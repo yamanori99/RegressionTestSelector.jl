@@ -387,7 +387,6 @@ end
 # lowering asks the method tables for the methods of the macros in it: that
 # is not what the test item asks (a macro of the package that it expands is
 # dispatched).
-const LOWERING_MODULES = (Base.JuliaLowering, Base.JuliaSyntax)
 
 function is_lowering(g::EdgeGraph, i::Int)
     m = graph_method(g.nodes[i])
