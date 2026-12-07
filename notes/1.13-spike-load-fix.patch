@@ -1,0 +1,42 @@
+diff --git a/src/compat.jl b/src/compat.jl
+index 109aaae..d39febc 100644
+--- a/src/compat.jl
++++ b/src/compat.jl
+@@ -33,6 +33,18 @@ else
+     is_method_expr(@nospecialize(stmt)) = Meta.isexpr(stmt, :method)
+ end
+ 
++# Modules have to be at top level.
++module PlaceholderJuliaSyntax end
++module PlaceholderJuliaLowering
++unavailable(args...) = error("no JuliaLowering on this version of Julia (placeholder)")
++rebase_layers(args...) = unavailable()
++expand_forms_1(args...) = unavailable()
++expand_forms_2(args...) = unavailable()
++resolve_scopes(args...) = unavailable()
++get_binding(args...) = unavailable()
++eval_closure_type(args...) = unavailable()
++end
++
+ # The syntax trees of JuliaLowering and its functions.  They are in Base from
+ # 1.14 (the build that has `Base.Syntax`); a name of this file is the name that
+ # the rest of the package uses.
+@@ -52,16 +64,8 @@ else
+     struct SyntaxContext end
+     struct ScopeLayer end
+     expr_to_syntax(@nospecialize(ex)) = error("no JuliaLowering on this version of Julia (placeholder)")
+-    module JuliaSyntax end
+-    module JuliaLowering
+-    unavailable(args...) = error("no JuliaLowering on this version of Julia (placeholder)")
+-    rebase_layers(args...) = unavailable()
+-    expand_forms_1(args...) = unavailable()
+-    expand_forms_2(args...) = unavailable()
+-    resolve_scopes(args...) = unavailable()
+-    get_binding(args...) = unavailable()
+-    eval_closure_type(args...) = unavailable()
+-    end
++    const JuliaSyntax = PlaceholderJuliaSyntax
++    const JuliaLowering = PlaceholderJuliaLowering
+ end
+ 
+ # The functions with which lowering defines the type of a closure in one call
