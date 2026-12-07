@@ -77,7 +77,7 @@ function decode_edges!(g::EdgeGraph, from::Int, edges::Core.SimpleVector)
     j = 1
     while j <= length(edges)
         e = edges[j]
-        if e isa Core.PossiblyAmbiguous
+        if is_possibly_ambiguous_marker(e)
             j += 1
         elseif e isa Core.Binding
             push!(g.globals[from], e.globalref)

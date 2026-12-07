@@ -29,6 +29,7 @@ using Test
 export @noskip, @testitem, @testsnippet
 
 # The environment variables that the test process reads.
+include("compat.jl")
 include("env.jl")
 
 # How tests are written, and running one test item.

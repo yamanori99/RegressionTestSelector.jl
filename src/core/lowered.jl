@@ -81,7 +81,7 @@ end
 # type variables, the tuples of them, the type of a keyword sorter, and the
 # type of the keyword arguments that `kw...` collects (`Base.pairs` of
 # `NamedTuple`, whose value is a type of Base).
-const SIGNATURE_FUNCTIONS = (Core.svec, Core.apply_type, Core.TypeVar, Core.UnionAll, Core.typeof, Core.TypeEqOf,
+const SIGNATURE_FUNCTIONS = (Core.svec, Core.apply_type, Core.TypeVar, Core.UnionAll, Core.typeof, SELF_TYPE_FUNCTION,
     Core.kwftype, Core.ifelse, Base.pairs)
 
 # The functions with which lowering defines the type of a closure, which it
@@ -140,7 +140,7 @@ function call_role(code::Core.CodeInfo, mod::Module, ex::Expr, closure_type::Boo
     callee = value_of(code, ex.args[1])
     callee === nothing && return DOES_OTHER
     f = something(callee)
-    if f === Core.define_method
+    if is_define_method(f)
         return closure_type || may_define_macro(code, ex) ? DOES_OTHER : DEFINES_METHOD
     elseif any(g -> g === f, SIGNATURE_FUNCTIONS) || (!closure_type && any(g -> g === f, CONDITION_FUNCTIONS))
         return BUILDS_METHOD
