@@ -1,0 +1,77 @@
+OVER	FAIL	sources.jl:32	the kinds of definitions
+OVER	ERROR	sources.jl:34	the kinds of definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:45	method definitions are not definitions
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:78	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:85	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:85	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:91	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:92	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:112	a statement defines only methods when its lowered code says so
+OVER	FAIL	sources.jl:133	a statement in a module of the package is lowered in that module
+OVER	FAIL	sources.jl:252	the conditions of the if blocks of imports are code that runs
+OVER	FAIL	sources.jl:253	the conditions of the if blocks of imports are code that runs
+OVER	FAIL	sources.jl:272	the names that top-level code and the code that methods build use
+UNRELATED	ERROR	texts.jl:0	a syntax tree in code is its nodes, not where it is
+UNRELATED	ERROR	texts.jl:0	a syntax tree in code is its hygiene: its contexts and scope layers
+UNRELATED	ERROR	texts.jl:0	a type reads back from its text as itself
+NAMES	FAIL	definitions.jl:19	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:21	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:28	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:29	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:30	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:31	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:32	the names that the code of a test item means
+NAMES	ERROR	definitions.jl:33	the names that the code of a test item means
+NAMES	FAIL	definitions.jl:37	the names that the code of a test item means
+NAMES	ERROR	definitions.jl:42	the names that the code of a test item means
+UNRELATED	FAIL	flows.jl:201	a recording finds and writes the flows between the test items
+OVER	FAIL	selection.jl:112	a method that is gone
+OVER	FAIL	selection.jl:116	an added method, by the calls that it may take over
+OVER	FAIL	selection.jl:117	an added method, by the calls that it may take over
+UNRELATED	FAIL	selection.jl:88	a macro: the test items that call it, which dispatch it
+OVER	FAIL	selection.jl:123	a macro: the test items that call it, which dispatch it
+UNRELATED	FAIL	selection.jl:88	a macro: the test items that call it, which dispatch it
+OVER	FAIL	selection.jl:124	a macro: the test items that call it, which dispatch it
+OVER	FAIL	selection.jl:130	a type: the test items that may touch it
+OVER	FAIL	selection.jl:132	a type: the test items that may touch it
+OVER	FAIL	selection.jl:133	a type: the test items that may touch it
+OVER	FAIL	selection.jl:135	a type: the test items that may touch it
+OVER	FAIL	selection.jl:137	a type: the test items that may touch it
+OVER	FAIL	selection.jl:141	imports and exports
+OVER	FAIL	selection.jl:146	a constant runs what reads it
+OVER	FAIL	selection.jl:259	the example package Shapes
+OVER	FAIL	selection.jl:260	the example package Shapes
+OVER	FAIL	selection.jl:261	the example package Shapes
+OVER	FAIL	selection.jl:263	the example package Shapes
+OVER	FAIL	selection.jl:265	the example package Shapes
+OVER	FAIL	selection.jl:276	the example package Shapes
+OVER	FAIL	regressions.jl:118	an export runs the test items whose modules use its module
+OVER	FAIL	regressions.jl:121	an export runs the test items whose modules use its module
+OVER	FAIL	regressions.jl:122	an export runs the test items whose modules use its module
+UNRELATED	FAIL	load.jl:117	assuming workloads, what the code of the tests called outside the test items still ran when the package loaded
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone
+OVER	FAIL	unfollowed.jl:66	a test item that asks what the methods are runs when a method is added or gone
+OVER	FAIL	unfollowed.jl:81	a test of the ambiguities of the package runs when a method is added
+OVER	FAIL	unfollowed.jl:144	a function of an extension that is not loaded when the selection is made is no type piracy
+OVER	FAIL	unfollowed.jl:240	printing a type asks whether its name is visible, which an export of another name does not change
+OVER	FAIL	unfollowed.jl:242	printing a type asks whether its name is visible, which an export of another name does not change
+OVER	FAIL	unfollowed.jl:260	an include that was added runs its file, whose definitions are followed; one that is gone runs every test item
