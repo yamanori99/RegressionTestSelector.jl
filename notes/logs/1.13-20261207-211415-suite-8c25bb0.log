@@ -1,0 +1,1475 @@
+    Updating registry at `~/.julia/registries/General.toml`
+    Updating `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/Project.toml`
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.0.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+    Updating `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/Manifest.toml`
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.12.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.0.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.11.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+     Testing RegressionTestSelector
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_XHd0Ns/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_XHd0Ns/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.12.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.0.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.11.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   1.1 s  ✓ RegressionTestSelector
+   0.8 s  ✓ RegressionTestSelectorCLI
+  2 dependencies successfully precompiled in 2 seconds. 16 already precompiled.
+     Testing Running tests...
+
+the kinds of definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:32
+  Expression: isempty(kinds("macro m(x)\n    x\nend"))
+   Evaluated: isempty(Tuple{RegressionTestSelector.DefinitionKind, String}[(RegressionTestSelector.OTHER_KIND, "macro m(x)\n    x\nend")])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:32 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the kinds of definitions: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:34
+  Test threw exception
+  Expression: k("__init__() = nothing; push!(LOAD_PATH, \"x\")") == R.OTHER_KIND
+  ArgumentError: Collection has multiple elements, must contain exactly 1 element
+  Stacktrace:
+   [1] _only
+     @ ./iterators.jl:1626 [inlined]
+   [2] only
+     @ ./iterators.jl:1617 [inlined]
+   [3] (::Main.var"@testitem the kinds of definitions".var"#k#k##0")(code::String)
+     @ Main.var"@testitem the kinds of definitions" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:16
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [5] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [6] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:34 [inlined]
+   [7] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:755 [inlined]
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x) = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [:Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "function f(x)\nend", RegressionTestSelector.QualifiedName[], [:Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x)::Int = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [:Any, :Int, :Typeof, :convert, :f, :isa, :svec, :typeassert, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "(f(x::T) where T) = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [:T, :TypeVar, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x::T)::(T where T) = begin\n        x\n    end", RegressionTestSelector.QualifiedName[], [:T, :TypeVar, :Typeof, :UnionAll, :convert, :f, :isa, :svec, :typeassert, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "@inline f(x) = begin\n            1\n        end", RegressionTestSelector.QualifiedName[], [Symbol("@inline"), :Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "@noinline function f(x)\n    end", RegressionTestSelector.QualifiedName[], [Symbol("@noinline"), :Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "Base.@propagate_inbounds f(x) = begin\n            1\n        end", RegressionTestSelector.QualifiedName[], [Symbol("@propagate_inbounds"), :Any, :Base, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x) = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [:Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "@generated function g(x)\n        :x\n    end", RegressionTestSelector.QualifiedName[], [Symbol("#1#2"), Symbol("#self#"), Symbol("@generated"), :Any, :GeneratedFunctionStub, :Typeof, :_expr, :block, :declare_global, :g, :generated, :generated_only, :nospecialize, :svec, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+method definitions are not definitions: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45
+  Expression: isempty((definitions(code)).definitions)
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x; k = 1) = begin\n        k\n    end", RegressionTestSelector.QualifiedName[], [Symbol("#f#1"), :Any, :NamedTuple, :Typeof, :diff_names, :f, :getfield, :ifelse, :isdefined, :isempty, :k, :keys, :kwerr, :kwftype, :nkw, :svec, :tuple, :typeof, :x])])
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:45 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "@static if true\n        f(x) = begin\n                1\n            end\n    end", RegressionTestSelector.QualifiedName[], [Symbol("@static"), :Any, :Typeof, :f, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "Base.@assume_effects :foldable f(x::Int) = begin\n            1\n        end", RegressionTestSelector.QualifiedName[], [Symbol("@assume_effects"), :Base, :Int, :Typeof, :f, :foldable, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "function declared end", RegressionTestSelector.QualifiedName[], [:declare_global, :declared])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x) = begin\n        ((y->begin\n                y + x\n            end))(1)\n    end", RegressionTestSelector.QualifiedName[], [Symbol("#f##0#f##1"), :+, :Any, :Function, :TypeVar, :Typeof, :_setsuper!, :_structtype, :_typebody!, :_typeof_captured_variable, :apply_type, :declare_const, :f, :getfield, :svec, :x, :y])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x::Vector{<:Real}) = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [Symbol("#s131"), :Real, :TypeVar, :Typeof, :UnionAll, :Vector, :apply_type, :f, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(x; k = 1) = begin\n        k\n    end", RegressionTestSelector.QualifiedName[], [Symbol("#f#2"), :Any, :NamedTuple, :Typeof, :diff_names, :f, :getfield, :ifelse, :isdefined, :isempty, :k, :keys, :kwerr, :kwftype, :nkw, :svec, :tuple, :typeof, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "f(::Val{1}) = begin\n        1\n    end", RegressionTestSelector.QualifiedName[], [:Typeof, :Val, :apply_type, :f, :svec])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "macro m(x)\n    x\nend", RegressionTestSelector.QualifiedName[], [Symbol("@m"), :Any, :LineNumberNode, :Module, :Typeof, :m, :nospecialize, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:78 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:85
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "if VERSION >= v\"1.8\"\n    f(x) = begin\n            1\n        end\nelse\n    f(x) = begin\n            2\n        end\nend", RegressionTestSelector.QualifiedName[], [:>=, Symbol("@v_str"), :Any, :Typeof, :VERSION, :f, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:85 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:85
+  Expression: isempty(definitions(code))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "if isdefined(Base, :foo) && !(Sys.iswindows())\n    f(x) = begin\n            1\n        end\nelseif VERSION < v\"1.9\"\n    f(x) = begin\n            2\n        end\nend", RegressionTestSelector.QualifiedName[], [:!, :<, Symbol("@v_str"), :Any, :Base, :Sys, :Typeof, :VERSION, :f, :foo, :getproperty, :isdefined, :iswindows, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:85 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:91
+  Expression: [(d.kind, d.text) for d = definitions("Base.@deprecate old(x) new(x)")] == [(R.EXPORT_KIND, "export old")]
+   Evaluated: Tuple{RegressionTestSelector.DefinitionKind, String}[(RegressionTestSelector.EXPORT_KIND, "export old"), (RegressionTestSelector.OTHER_KIND, "old(x) = begin\n        \$(Expr(:meta, :noinline))\n        depwarn(\"`old(x)` is deprecated, use `new(x)` instead.\", (Core.Typeof(old)).name.singletonname)\n        new(x)\n    end")] == Tuple{RegressionTestSelector.DefinitionKind, String}[(RegressionTestSelector.EXPORT_KIND, "export old")]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:91 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:92
+  Expression: isempty(definitions("Base.@deprecate old(x) new(x) false"))
+   Evaluated: isempty(RegressionTestSelector.Definition[RegressionTestSelector.Definition(RegressionTestSelector.OTHER_KIND, "f.jl", (), Symbol(""), "old(x) = begin\n        \$(Expr(:meta, :noinline))\n        depwarn(\"`old(x)` is deprecated, use `new(x)` instead.\", (Core.Typeof(old)).name.singletonname)\n        new(x)\n    end", RegressionTestSelector.QualifiedName[], [:Any, :Core, :Typeof, :depwarn, :getproperty, :name, :new, :noinline, :old, :singletonname, :svec, :x])])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:92 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement defines only methods when its lowered code says so: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:112
+  Expression: isempty(assumed("@pass g(x) = x")) && isempty(assumed("@twice h"))
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:112 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a statement in a module of the package is lowered in that module: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:133
+  Expression: [(d.mod, d.name, d.text) for d = s.definitions] == [(fullname(pkg), :Inner, "module Inner"), (fullname(inner_module), R.NO_NAME, "const C = 1")]
+   Evaluated: Tuple{Tuple{Symbol, Symbol, Vararg{Symbol}}, Symbol, String}[((:Main, :Pkg), :Inner, "module Inner"), ((:Main, :Pkg, :Inner), Symbol(""), "function declared end"), ((:Main, :Pkg, :Inner), Symbol(""), "const C = 1")] == Tuple{Tuple{Symbol, Symbol, Vararg{Symbol}}, Symbol, String}[((:Main, :Pkg), :Inner, "module Inner"), ((:Main, :Pkg, :Inner), Symbol(""), "const C = 1")]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:133 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the conditions of the if blocks of imports are code that runs: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:252
+  Expression: [d.kind for d = (definitions(mixed)).definitions] == [R.IMPORT_KIND, R.IMPORT_KIND]
+   Evaluated: RegressionTestSelector.DefinitionKind[RegressionTestSelector.OTHER_KIND] == RegressionTestSelector.DefinitionKind[RegressionTestSelector.IMPORT_KIND, RegressionTestSelector.IMPORT_KIND]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:252 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the conditions of the if blocks of imports are code that runs: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:253
+  Expression: (only(kinds("if true\n    using Base: sqrt\n    f() = 1\nend")))[1] == R.IMPORT_KIND
+   Evaluated: RegressionTestSelector.OTHER_KIND == RegressionTestSelector.IMPORT_KIND
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:253 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that top-level code and the code that methods build use: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:272
+  Expression: !(:x in s.names)
+   Evaluated: !(x in Set([:+, :built, :_expr, :esc, :nospecialize, :made_up_name, :svec, :Module, :block, Symbol("@m")  …  :Any, :g, :declare_const, :f, :Typeof, :call, :m, :LineNumberNode, :ex, :C]))
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/sources.jl:272 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+a syntax tree in code is its nodes, not where it is: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:0
+  Got exception outside of a @test
+  UndefVarError: `SyntaxContext` not defined in `Base`
+  Suggestion: check for spelling errors or missing imports.
+  Stacktrace:
+    [1] getproperty
+      @ ./Base_compiler.jl:50 [inlined]
+    [2] context(mod::Module)
+      @ Main.var"@testitem a syntax tree in code is its nodes, not where it is" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:11
+    [3] top-level scope
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:1961
+    [4] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+    [5] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:15 [inlined]
+    [6] eval(m::Module, e::Any)
+      @ Core ./boot.jl:489
+    [7] run_item(item::RegressionTestSelector.Item, package::Module, m::Module)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/items/run.jl:92
+    [8] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:24 [inlined]
+    [9] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [10] run_items!(outcomes::Vector{RegressionTestSelector.Outcome}, items::Vector{RegressionTestSelector.Item}, package::Module; before::Returns{Nothing}, after::Returns{Nothing})
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:21
+   [11] run_items!
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:19 [inlined]
+   [12] run_declared()
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:83
+   [13] run_at_exit(code::Int32)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:179
+   [14] _atexit(exitcode::Int32)
+      @ Base ./initdefs.jl:486
+
+a syntax tree in code is its hygiene: its contexts and scope layers: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:0
+  Got exception outside of a @test
+  UndefVarError: `SyntaxContext` not defined in `Base`
+  Suggestion: check for spelling errors or missing imports.
+  Stacktrace:
+    [1] getproperty
+      @ ./Base_compiler.jl:50 [inlined]
+    [2] context(mod::Module)
+      @ Main.var"@testitem a syntax tree in code is its hygiene: its contexts and scope layers" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:11
+    [3] top-level scope
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:1961
+    [4] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+    [5] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:26 [inlined]
+    [6] eval(m::Module, e::Any)
+      @ Core ./boot.jl:489
+    [7] run_item(item::RegressionTestSelector.Item, package::Module, m::Module)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/items/run.jl:92
+    [8] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:24 [inlined]
+    [9] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [10] run_items!(outcomes::Vector{RegressionTestSelector.Outcome}, items::Vector{RegressionTestSelector.Item}, package::Module; before::Returns{Nothing}, after::Returns{Nothing})
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:21
+   [11] run_items!
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:19 [inlined]
+   [12] run_declared()
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:83
+   [13] run_at_exit(code::Int32)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:179
+   [14] _atexit(exitcode::Int32)
+      @ Base ./initdefs.jl:486
+
+a type reads back from its text as itself: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:0
+  Got exception outside of a @test
+  UndefVarError: `TypeEgal` not defined in `Core`
+  Suggestion: check for spelling errors or missing imports.
+  Stacktrace:
+    [1] getproperty
+      @ ./Base_compiler.jl:50 [inlined]
+    [2] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:62 [inlined]
+    [3] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+    [4] top-level scope
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/texts.jl:1961
+    [5] eval(m::Module, e::Any)
+      @ Core ./boot.jl:489
+    [6] run_item(item::RegressionTestSelector.Item, package::Module, m::Module)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/items/run.jl:92
+    [7] macro expansion
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:24 [inlined]
+    [8] macro expansion
+      @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+    [9] run_items!(outcomes::Vector{RegressionTestSelector.Outcome}, items::Vector{RegressionTestSelector.Item}, package::Module; before::Returns{Nothing}, after::Returns{Nothing})
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:21
+   [10] run_items!
+      @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:19 [inlined]
+   [11] run_declared()
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:83
+   [12] run_at_exit(code::Int32)
+      @ RegressionTestSelector /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/src/runner.jl:179
+   [13] _atexit(exitcode::Int32)
+      @ Base ./initdefs.jl:486
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:19
+  Expression: n.refs == [Q(:RegressionTestSelector, name) for name = (:Decision, :Outcome, :Snippet, :Trace, :read_trace)]
+   Evaluated: nothing == RegressionTestSelector.QualifiedName[RegressionTestSelector.QualifiedName((:RegressionTestSelector,), :Decision), RegressionTestSelector.QualifiedName((:RegressionTestSelector,), :Outcome), RegressionTestSelector.QualifiedName((:RegressionTestSelector,), :Snippet), RegressionTestSelector.QualifiedName((:RegressionTestSelector,), :Trace), RegressionTestSelector.QualifiedName((:RegressionTestSelector,), :read_trace)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:19 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:21
+  Expression: :sum in n.implicit && (!(:read_trace in n.implicit) && (!(:D in n.implicit) && !(:S in n.implicit)))
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:21 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:28
+  Expression: asks(:(#= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:28 =# @test(hasmethod(read_trace, Tuple{String})))) == [R.Query(R.SOME_METHODS, Q(:Base, :hasmethod))]
+   Evaluated: RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)] == RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, RegressionTestSelector.QualifiedName((:Base,), :hasmethod), nothing)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:28 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:29
+  Expression: asks(:(#= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:29 =# @test_throws(MethodError, read_trace(1)))) == [R.Query(R.SOME_METHODS, Q(:Core, :MethodError))]
+   Evaluated: RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)] == RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, RegressionTestSelector.QualifiedName((:Core,), :MethodError), nothing)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:29 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:30
+  Expression: asks(:(#= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:30 =# @test(Base.isexported(RegressionTestSelector, :Item)))) == [R.Query(R.MODULE_NAMES, Q(:Base, :isexported))]
+   Evaluated: RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)] == RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, RegressionTestSelector.QualifiedName((:Base,), :isexported), nothing)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:30 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:31
+  Expression: asks(:(#= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:31 =# @isdefined(S))) == [R.Query(R.MODULE_NAMES, Q(:Base, Symbol("@isdefined")))]
+   Evaluated: RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)] == RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, RegressionTestSelector.QualifiedName((:Base,), Symbol("@isdefined")), nothing)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:31 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:32
+  Expression: asks(quote
+            m = Base.methods
+            #= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:32 =#
+            m(sum)
+        end) == [R.Query(R.SOME_METHODS, Q(:Base, :methods))]
+   Evaluated: RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)] == RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, RegressionTestSelector.QualifiedName((:Base,), :methods), nothing)]
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:32 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:33
+  Test threw exception
+  Expression: R.query_text(only(asks(:(hasmethod(sum, Tuple{}))))) == "methods: Base.hasmethod"
+  ArgumentError: Collection has multiple elements, must contain exactly 1 element
+  Stacktrace:
+   [1] _only
+     @ ./iterators.jl:1626 [inlined]
+   [2] only(x::Vector{RegressionTestSelector.Query})
+     @ Base.Iterators ./iterators.jl:1617
+   [3] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [5] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:33 [inlined]
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:755 [inlined]
+
+the names that the code of a test item means: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:37
+  Expression: isempty(asks(quote
+            methods = 1
+            #= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:37 =#
+            x = (names = 2,)
+            #= /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:37 =#
+            x.names
+        end))
+   Evaluated: isempty(RegressionTestSelector.Query[RegressionTestSelector.Query(RegressionTestSelector.WHOLE_TABLE, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.SOME_METHODS, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.MODULE_NAMES, nothing, nothing), RegressionTestSelector.Query(RegressionTestSelector.PRINTED_NAMES, nothing, nothing)])
+  Stacktrace:
+   [1] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [2] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [3] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:37 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+
+the names that the code of a test item means: Error During Test at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:42
+  Test threw exception
+  Expression: isempty(local_only.refs) && isempty(local_only.implicit)
+  MethodError: no method matching iterate(::Nothing)
+  The function `iterate` exists, but no method is defined for this combination of argument types.
+  Closest candidates are:
+    iterate(!Matched::Base.AsyncCollector, !Matched::Base.AsyncCollectorState)
+     @ Base asyncmap.jl:265
+    iterate(!Matched::Base.AsyncCollector)
+     @ Base asyncmap.jl:238
+    iterate(!Matched::Base.EnvDict)
+     @ Base env.jl:222
+    ...
+  Stacktrace:
+   [1] isempty(itr::Nothing)
+     @ Base ./essentials.jl:1130
+   [2] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:1961
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:42 [inlined]
+   [5] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:755 [inlined]
+   [6] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/definitions.jl:42 [inlined]
+
+a recording finds and writes the flows between the test items: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/flows.jl:201
+  Expression: flows == [R.Flow(R.FLOW_CODE, "pretty", "plain", "show at test/runtests.jl:3"), R.Flow(R.FLOW_CODE, "registers", "applies", "an anonymous function at test/runtests.jl:12"), R.Flow(R.FLOW_VALUE, "registers", "applies", "an anonymous function"), R.Flow(R.FLOW_STATE, "registers", "applies", "FlowPkg.REGISTRY"), R.Flow(R.FLOW_STATE, "sets unit", "reads unit", "FlowPkg.UNIT"), R.Flow(R.FLOW_STATE, "fills cache", "reads cache", "FlowPkg.CACHE"), R.Flow(R.FLOW_LEFT, "moves", "", "the current directory"), R.Flow(R.FLOW_LEFT, "sets a variable", "", "ENV[\"FLOWPKG_MODE\"]")]
+   Evaluated: RegressionTestSelector.Flow[RegressionTestSelector.Flow(RegressionTestSelector.FLOW_CODE, "pretty", "plain", "show at test/runtests.jl:3"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_CODE, "registers", "applies", "an anonymous function at test/runtests.jl:12"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_VALUE, "registers", "applies", "an anonymous function"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_STATE, "sets unit", "reads unit", "FlowPkg.UNIT"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_STATE, "fills cache", "reads cache", "FlowPkg.CACHE"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_LEFT, "moves", "", "the current directory"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_LEFT, "sets a variable", "", "ENV[\"FLOWPKG_MODE\"]")] == RegressionTestSelector.Flow[RegressionTestSelector.Flow(RegressionTestSelector.FLOW_CODE, "pretty", "plain", "show at test/runtests.jl:3"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_CODE, "registers", "applies", "an anonymous function at test/runtests.jl:12"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_VALUE, "registers", "applies", "an anonymous function"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_STATE, "registers", "applies", "FlowPkg.REGISTRY"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_STATE, "sets unit", "reads unit", "FlowPkg.UNIT"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_STATE, "fills cache", "reads cache", "FlowPkg.CACHE"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_LEFT, "moves", "", "the current directory"), RegressionTestSelector.Flow(RegressionTestSelector.FLOW_LEFT, "sets a variable", "", "ENV[\"FLOWPKG_MODE\"]")]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a recording finds and writes the flows between the test items".var"#19#20")(dir::String)
+     @ Main.var"@testitem a recording finds and writes the flows between the test items" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/flows.jl:201
+   [3] mktempdir(fn::Main.var"@testitem a recording finds and writes the flows between the test items".var"#19#20", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/flows.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/flows.jl:140 [inlined]
+
+a method that is gone: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:112
+  Expression: runs(SRC => ("boxed_area(b::Box) = area(b.inner)" => "")) == ["box"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["box"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:112 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:112
+
+an added method, by the calls that it may take over: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:116
+  Expression: runs(SRC => ("const SIDES = 4" => "const SIDES = 4\narea(x::Int) = x")) == String[]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == String[]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:116 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:116
+
+an added method, by the calls that it may take over: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:117
+  Expression: runs(SRC => ("const SIDES = 4" => "const SIDES = 4\narea(x) = 0.0")) == ["box", "circle", "describe", "square"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["box", "circle", "describe", "square"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:117 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:116
+
+a macro: the test items that call it, which dispatch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:88
+  Expression: get(plan.items, "always", "") == "@noskip"
+   Evaluated: "a macro of the package changed (SelectionKinds.var\"@twice\"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it" == "@noskip"
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] chosen_besides_noskip(plan::@NamedTuple{scope::String, reason::String, items::Dict{String, String}})
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:88
+   [3] runs
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:100 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:755 [inlined]
+   [5] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123 [inlined]
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123
+
+a macro: the test items that call it, which dispatch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123
+  Expression: runs(SRC => (":(2 * " => ":(3 * ")) == ["macro"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["macro"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123
+
+a macro: the test items that call it, which dispatch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:88
+  Expression: get(plan.items, "always", "") == "@noskip"
+   Evaluated: "a macro of the package changed (SelectionKinds.var\"@squares\"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it" == "@noskip"
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] chosen_besides_noskip(plan::@NamedTuple{scope::String, reason::String, items::Dict{String, String}})
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:88
+   [3] runs
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:100 [inlined]
+   [4] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:755 [inlined]
+   [5] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:124 [inlined]
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123
+
+a macro: the test items that call it, which dispatch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:124
+  Expression: runs(SRC => ("i -> i^2" => "i -> i^3")) == ["closure of a macro"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["closure of a macro"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:124 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:123
+
+a type: the test items that may touch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+  Expression: runs(SRC => ("    a::Float64" => "    a::Float64\n    b::Int")) == ["generated", "perimeter", "square", "unit"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["generated", "perimeter", "square", "unit"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+
+a type: the test items that may touch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:132
+  Expression: runs(SRC => ("    r::Float64" => "    r::Float64\n    s::Int")) == ["box", "circle", "describe"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["box", "circle", "describe"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:132 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+
+a type: the test items that may touch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:133
+  Expression: runs(SRC => ("    inner::Circle" => "    inner::Shape")) == ["box"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["box"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:133 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+
+a type: the test items that may touch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:135
+  Expression: runs(SRC => ("struct Circle <: Shape" => "struct Circle")) == ["box", "circle", "describe"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["box", "circle", "describe"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:135 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+
+a type: the test items that may touch it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:137
+  Expression: runs(SRC => ("struct Box" => "struct Triangle <: Shape end\n\nstruct Box")) == ["describe"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["describe"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:137 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:130
+
+imports and exports: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:141
+  Expression: runs(SRC => ("area, perimeter, describe" => "area, describe")) == ["perimeter"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["perimeter"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:141 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:140
+
+a constant runs what reads it: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:146
+  Expression: chosen_besides_noskip(plan) == ["constant", "perimeter"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["constant", "perimeter"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:146 [inlined]
+   [3] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [4] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#18#19")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:145
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:259
+  Expression: runs("perimeter(s::Square) = 4 * s.a" => "perimeter(s::Square) = 4 * s.a\narea(x::Real) = x") == String[]
+   Evaluated: ["circle", "perimeter", "square"] == String[]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:259
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:260
+  Expression: runs("perimeter(s::Square) = 4 * s.a" => "perimeter(s::Square) = 4 * s.a\narea(x) = 0.0") == ["circle", "square"]
+   Evaluated: ["circle", "perimeter", "square"] == ["circle", "square"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:260
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:261
+  Expression: runs("    a::Float64" => "    a::Float64\n    b::Int") == ["perimeter", "square"]
+   Evaluated: ["circle", "perimeter", "square"] == ["perimeter", "square"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:261
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:263
+  Expression: runs("    a::Float64" => "    a::Float64\n    Square(a::Float64) = new(abs(a))") == ["perimeter", "square"]
+   Evaluated: ["circle", "perimeter", "square"] == ["perimeter", "square"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:263
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:265
+  Expression: runs("area, perimeter" => "area") == ["perimeter"]
+   Evaluated: ["circle", "perimeter", "square"] == ["perimeter"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:265
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+the example package Shapes: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:276
+  Expression: "  skip  perimeter  test/square.jl:9" in lines
+   Evaluated: "  skip  perimeter  test/square.jl:9" in SubString{String}["What changed since the recording", "    added     ▸ Shapes.area(::Any)                 src/Shapes.jl:16  added", "                which may take over Shapes.area(::Shapes.Circle)", "                                    Shapes.area(::Shapes.Square)", "3 of 3 test items run", "  run   circle  test/runtests.jl:7", "    why         its calls may reach an added method", "    recorded    ✓ 1 passed in 0.081 s", "    methods     Shapes.Circle(::Float64)           src/Shapes.jl:6", "                Shapes.area(::Shapes.Circle)       src/Shapes.jl:13"  …  "                1 call of functions of other modules", "  run   perimeter  test/square.jl:9", "    why         it asks of all methods: code that cannot be read, and a method was added or is gone: Shapes.area(::Any)", "    recorded    ✓ 1 passed in 0.0035 s", "    methods     Shapes.Square(::Float64)           src/Shapes.jl:10", "                Shapes.perimeter(::Shapes.Square)  src/Shapes.jl:15", "    calls       Shapes.Square(::Float64)", "                Shapes.perimeter(::Shapes.Square)", "                1 call of functions of other modules", ""]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem the example package Shapes".var"#22#23")(dir::String)
+     @ Main.var"@testitem the example package Shapes" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:276
+   [3] mktempdir(fn::Main.var"@testitem the example package Shapes".var"#22#23", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/selection.jl:252 [inlined]
+
+an export runs the test items whose modules use its module: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:118
+  Expression: chosen(plan) == String[]
+   Evaluated: ["inner", "outer"] == String[]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30")(dir::String)
+     @ Main.var"@testitem an export runs the test items whose modules use its module" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:118
+   [3] mktempdir(fn::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:95 [inlined]
+
+an export runs the test items whose modules use its module: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:121
+  Expression: chosen(plan) == ["inner"]
+   Evaluated: ["inner", "outer"] == ["inner"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30")(dir::String)
+     @ Main.var"@testitem an export runs the test items whose modules use its module" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:121
+   [3] mktempdir(fn::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:95 [inlined]
+
+an export runs the test items whose modules use its module: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:122
+  Expression: plan.items["inner"] == "its code finds CasePkg.Inner.helper through `using`, whose export changed"
+   Evaluated: "its code could not be read, and the export of a module that it uses changed: CasePkg.Inner.helper" == "its code finds CasePkg.Inner.helper through `using`, whose export changed"
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30")(dir::String)
+     @ Main.var"@testitem an export runs the test items whose modules use its module" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:122
+   [3] mktempdir(fn::Main.var"@testitem an export runs the test items whose modules use its module".var"#29#30", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/regressions.jl:95 [inlined]
+
+assuming workloads, what the code of the tests called outside the test items still ran when the package loaded: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/load.jl:117
+  Expression: occursin("a method that may have run when the package loaded changed", plan.reason)
+   Evaluated: occursin("a method that may have run when the package loaded changed", "a macro of the package changed (WorkPkg.var\"@twice\"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it")
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem assuming workloads, what the code of the tests called outside the test items still ran when the package loaded".var"#18#19")(dir::String)
+     @ Main.var"@testitem assuming workloads, what the code of the tests called outside the test items still ran when the package loaded" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/load.jl:117
+   [3] mktempdir(fn::Main.var"@testitem assuming workloads, what the code of the tests called outside the test items still ran when the package loaded".var"#18#19", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/load.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/load.jl:107 [inlined]
+
+a test item that asks what the methods are runs when a method is added or gone: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String})(dir::String)
+     @ Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+   [3] mktempdir(fn::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String}, parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:62 [inlined]
+
+a test item that asks what the methods are runs when a method is added or gone: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String})(dir::String)
+     @ Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+   [3] mktempdir(fn::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String}, parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:62 [inlined]
+
+a test item that asks what the methods are runs when a method is added or gone: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String})(dir::String)
+     @ Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+   [3] mktempdir(fn::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String}, parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:62 [inlined]
+
+a test item that asks what the methods are runs when a method is added or gone: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String})(dir::String)
+     @ Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:66
+   [3] mktempdir(fn::Main.var"@testitem a test item that asks what the methods are runs when a method is added or gone".var"#18#19"{Pair{String, Pair{String, String}}, String}, parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:62 [inlined]
+
+a test of the ambiguities of the package runs when a method is added: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:81
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a test of the ambiguities of the package runs when a method is added".var"#19#20")(dir::String)
+     @ Main.var"@testitem a test of the ambiguities of the package runs when a method is added" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:81
+   [3] mktempdir(fn::Main.var"@testitem a test of the ambiguities of the package runs when a method is added".var"#19#20", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:75 [inlined]
+
+a function of an extension that is not loaded when the selection is made is no type piracy: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:144
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem a function of an extension that is not loaded when the selection is made is no type piracy".var"#19#20")(dir::String)
+     @ Main.var"@testitem a function of an extension that is not loaded when the selection is made is no type piracy" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:144
+   [3] mktempdir(fn::Main.var"@testitem a function of an extension that is not loaded when the selection is made is no type piracy".var"#19#20", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:115 [inlined]
+
+printing a type asks whether its name is visible, which an export of another name does not change: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:240
+  Expression: chosen(planned(pkg, PIRATE_SOURCE => ("struct Unrelated end" => "struct Unrelated end\nexport Unrelated"))) == String[]
+   Evaluated: ["other", "uses"] == String[]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change".var"#19#20")(dir::String)
+     @ Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:240
+   [3] mktempdir(fn::Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change".var"#19#20", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:234 [inlined]
+
+printing a type asks whether its name is visible, which an export of another name does not change: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:242
+  Expression: chosen(plan) == ["uses"]
+   Evaluated: ["other", "uses"] == ["uses"]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change".var"#19#20")(dir::String)
+     @ Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:242
+   [3] mktempdir(fn::Main.var"@testitem printing a type asks whether its name is visible, which an export of another name does not change".var"#19#20", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:234 [inlined]
+
+an include that was added runs its file, whose definitions are followed; one that is gone runs every test item: Test Failed at /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:260
+  Expression: chosen(plan) == String[]
+   Evaluated: ["other", "uses"] == String[]
+  Stacktrace:
+   [1] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:758 [inlined]
+   [2] (::Main.var"@testitem an include that was added runs its file, whose definitions are followed; one that is gone runs every test item".var"#18#19")(dir::String)
+     @ Main.var"@testitem an include that was added runs its file, whose definitions are followed; one that is gone runs every test item" /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:260
+   [3] mktempdir(fn::Main.var"@testitem an include that was added runs its file, whose definitions are followed; one that is gone runs every test item".var"#18#19", parent::String; prefix::String)
+     @ Base.Filesystem ./file.jl:975
+   [4] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem ./file.jl:971
+   [5] top-level scope
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:1961
+   [6] macro expansion
+     @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Test/src/Test.jl:1967 [inlined]
+   [7] macro expansion
+     @ /private/tmp/claude-501/s/185094239951/scratchpad/suites/1.13-20261207-211415/test/unfollowed.jl:250 [inlined]
+Test Summary:                                                                                                             | Pass  Fail  Error  Total      Time
+RegressionTestSelector                                                                                                    | 1012    71      6   1089  22m54.2s
+  the text of code leaves out where it is                                                                                 |    3                   3      0.1s
+  the kinds of definitions                                                                                                |   17     1      1     19      1.2s
+  method definitions are not definitions                                                                                  |    7    11            18      0.1s
+  a statement defines only methods when its lowered code says so                                                          |   18    13            31      0.2s
+  a statement in a module of the package is lowered in that module                                                        |    2     1             3      0.2s
+  the names that a statement uses are those it is written with and those of its lowered code                              |    7                   7      0.0s
+  the shape of a type leaves out its inner constructors and field docstrings                                              |   10                  10      0.0s
+  a string before the last statement of a block is left out as a docstring                                                |    2                   2      0.0s
+  docstrings are left out, also inside a definition                                                                       |    5                   5      0.0s
+  the modules that hold a definition are kept with it                                                                     |    3                   3      0.3s
+  the conditions of the if blocks of imports are code that runs                                                           |   11     2            13      0.1s
+  the names that top-level code and the code that methods build use                                                       |    3     1             4      0.1s
+  supertypes are compared with their parameters                                                                           |    9                   9      0.0s
+  the files of a precompiled package come from its cache file, with their modules                                         |    7                   7      1.2s
+  a selection in a process that loaded the package without a cache file selects as with one                               |    3                   3     18.5s
+  without a cache file, the files are those of src and ext, in sorted order                                               |    4                   4      0.2s
+  without a cache file, a file is in the module that its literal include names                                            |    2                   2      0.5s
+  a syntax tree in code is its nodes, not where it is                                                                     |                 1      1      0.1s
+  a syntax tree in code is its hygiene: its contexts and scope layers                                                     |                 1      1      0.0s
+  a generated function has a digest                                                                                       |    1                   1      0.1s
+  the text of a type qualifies every name, also of a function in it                                                       |    2                   2      0.0s
+  a type reads back from its text as itself                                                                               |                 1      1      0.0s
+  a value of an immutable type that a macro left in code is in the digest by its fields                                   |    2                   2      0.0s
+  the names that the code of a test item means                                                                            |    6     8      2     16      0.6s
+  the names that a type names                                                                                             |    3                   3      0.1s
+  a qualified name is its module's path and its name                                                                      |    4                   4      0.0s
+  the constant that top-level code defines                                                                                |    6                   6      0.0s
+  a type definition names the types of its modules                                                                        |   10                  10      0.0s
+  a constant computed from a changed name is found by the names that its code uses                                        |    5                   5      0.1s
+  the names whose export changed                                                                                          |   10                  10      0.3s
+  the names that the modules of the package declare public are read from their bindings                                   |   16                  16      0.2s
+  a supertype that moves is one that the type leaves and one that it joins                                                |    6                   6      0.1s
+  a definition whose printed text is no syntax changes as code that runs                                                  |    3                   3      0.0s
+  fields and lists keep tabs, newlines, spaces and backslashes                                                            |   40                  40      0.0s
+  a recording reads back as it was written                                                                                |   20                  20      1.9s
+  a recording of another version is refused                                                                               |    5                   5      0.1s
+  the code of a test item is its snippets, then its body                                                                  |    3                   3      0.0s
+  the records of the handlers and of the trace have distinct tags                                                         |    2                   2      0.1s
+  @testitem declares a name, the snippets and a body                                                                      |    7                   7      0.0s
+  @noskip marks a test item that runs every time                                                                          |    2                   2      0.0s
+  @testsnippet declares named setup code                                                                                  |    3                   3      0.0s
+  wrong declarations are errors that say what is wrong                                                                    |    7                   7      0.1s
+  two test items or snippets of one name are errors                                                                       |    4                   4      0.0s
+  a test item runs in a module of its own, after its snippets                                                             |    2                   2      0.1s
+  the outcome counts passes, failures, errors and broken tests                                                            |    6                   6      0.1s
+  an error in a snippet is an error of the test item                                                                      |    1                   1      0.1s
+  a test item draws the same random numbers, whichever test items ran before                                              |    2                   2      0.1s
+  a test item runs where the package or a snippet makes Test mean another module                                          |    2                   2      2.9s
+  the variables of the test process are read into what they ask for                                                       |    8                   8      0.0s
+  a variable of the test process that asks for nothing says what it may be                                                |    7                   7      0.0s
+  the order of the test items, with the seed of a random one                                                              |   13                  13      0.0s
+  the variables that ask another process for the same                                                                     |    7                   7      0.0s
+  the assumptions of a recording, each once, and what they may be                                                         |    8                   8      0.0s
+  a seed shuffles the test items, the same way every time                                                                 |    8                   8      0.0s
+  the test items run in the order of the seed, and a selection in the same order                                          |   10                  10     18.8s
+  the definitions that every test item depends on                                                                         |    1                   1      0.0s
+  why a test item runs, in order                                                                                          |   23                  23      0.6s
+  a selection that runs everything says why for every test item                                                           |    7                   7      0.1s
+  the report of a selection                                                                                               |    2                   2      0.1s
+  no method of the package takes a call of a function of the code of the tests                                            |    7                   7      0.2s
+  a recorded method of an extension is known by its file, else by the names in its signature                              |    8                   8      0.0s
+  a method of a function or type of the package is known from its signature                                               |    6                   6      0.0s
+  a changed type touches the methods and calls whose signatures name it                                                   |    4                   4      0.1s
+  a signature written as a call                                                                                           |   21                  21      0.0s
+  paths are written relative to the directory of every recorded file                                                      |   13                  13      0.2s
+  the outcome of a test item in words                                                                                     |    3                   3      0.0s
+  a recording shows what each test item used                                                                              |   12                  12      0.3s
+  the methods of a test item are a tree over the edges                                                                    |   11                  11      0.0s
+  an explanation marks the way from the run to what a change reaches                                                      |    9                   9      0.6s
+  an explanation marks what a change reaches                                                                              |   11                  11      0.0s
+  a changed method is gone, or its code changed, or its code cannot be compared                                           |    4                   4      0.0s
+  an explanation of a change that runs every test item says why                                                           |    4                   4      0.0s
+  an explanation says what changed in the code of a test item                                                             |    6                   6      0.1s
+  the module of a test item names it                                                                                      |    5                   5      0.0s
+  the globals that hold state                                                                                             |    3                   3      0.0s
+  the globals that lowered code reads and writes                                                                          |   10                  10      0.2s
+  flows read back as they were written, and read as a person reads them                                                   |    8                   8      0.1s
+  the flows between test items, from what they reached, read, wrote and left                                              |    1                   1      0.4s
+  a recording finds and writes the flows between the test items                                                           |    4     1             5      7.8s
+  the patterns of ignored files                                                                                           |   14                  14      0.1s
+  the files that the test process follows                                                                                 |   25                  25      0.0s
+  the code of a test file besides its declarations                                                                        |   10                  10      0.0s
+  the files of a package, as paths relative to it                                                                         |    6                   6      0.2s
+  the digests of the files that the test process does not follow                                                          |    7                   7      0.1s
+  the test files that hold only declarations                                                                              |    2                   2      0.0s
+  an include of a file of helpers is compared, also when it is removed                                                    |    3                   3      0.1s
+  the first file that differs                                                                                             |    5                   5      0.0s
+  the digests of files read back as they were written                                                                     |    2                   2      0.0s
+  the project file of a package is JuliaProject.toml before Project.toml                                                  |    3                   3      0.0s
+  the options of a job                                                                                                    |    9                   9      0.6s
+  a wrong command line says what is wrong                                                                                 |   13                  13      0.4s
+  a job records on the default branch and in scheduled runs                                                               |    7                   7      0.0s
+  why a job records                                                                                                       |   11                  11      0.1s
+  the report of a selection, read by the job                                                                              |    4                   4      0.1s
+  a recording of another version of the selector is warned of                                                             |    5                   5      0.0s
+  the key under which a job keeps its recordings                                                                          |   10                  10      0.1s
+  what a job tells GitHub Actions and prints                                                                              |    8                   8      0.1s
+  the module that the GitHub Action runs is the app, with an entry point                                                  |    5                   5      0.0s
+  what GitHub Actions tells a step                                                                                        |    9                   9      0.0s
+  a change of each kind runs the test items that it can affect                                                            |   38    14            52   2m45.4s
+    nothing changed                                                                                                       |    6                   6     19.5s
+    the body of a method                                                                                                  |    4                   4     13.3s
+    a method that is gone                                                                                                 |    1     1             2      6.9s
+    an added method, by the calls that it may take over                                                                   |    2     2             4     13.8s
+    a docstring is not code                                                                                               |    2                   2      6.7s
+    a macro: the test items that call it, which dispatch it                                                               |          4             4     12.0s
+    a generated function                                                                                                  |    2                   2      6.6s
+    a type: the test items that may touch it                                                                              |    5     5            10     33.8s
+    imports and exports                                                                                                   |    3     1             4     13.3s
+    a constant runs what reads it                                                                                         |    4     1             5     12.4s
+    the code of the test items                                                                                            |    7                   7     19.0s
+  a recording keeps how the edges reached each method, and an explanation draws it                                        |   12                  12     14.9s
+  the test items run when the process exits, in the mode of its variables                                                 |   13                  13     35.5s
+  the example package Shapes                                                                                              |   12     6            18   1m09.4s
+  a changed type reaches constants through other constants                                                                |    6                   6     21.9s
+  types of one name in two modules stay apart                                                                             |    6                   6     22.0s
+  export changed to public changes what using brings in                                                                   |    6                   6     21.5s
+  a submodule's export does not hide a removed export                                                                     |    6                   6     21.7s
+  an export runs the test items whose modules use its module                                                              |    1     3             4     21.3s
+  a changed parameter of a supertype changes its subtypes                                                                 |    6                   6     22.1s
+  the condition of an import can change a global                                                                          |    6                   6     20.8s
+  the module that the GitHub Action runs loads                                                                            |    3                   3      1.6s
+  a generator of another package counts for every test item that uses it                                                  |    6                   6     21.7s
+  a package that is no longer loaded changes the environment                                                              |    7                   7     18.9s
+  an array in the code of a method is compared with its shape                                                             |    6                   6     21.7s
+  a macro of another module is not known by its name alone                                                                |    6                   6     20.9s
+  a macro of the package with a known name is code that runs                                                              |    6                   6     20.7s
+  a test item that uses its line runs when it moves                                                                       |    6                   6     21.1s
+  a constant that a macro computes from a type changes with the type                                                      |    6                   6     21.9s
+  what an import makes the name of a macro mean is recorded                                                               |    6                   6     19.4s
+  what a macro of the package does while it expands is followed                                                           |    6                   6     20.7s
+  reading the code does not expand a macro of the package again                                                           |    4                   4     13.2s
+  a file of src that the package includes while it runs is read                                                           |    6                   6     20.3s
+  the code of a package of the environment changes with the same version                                                  |   18                  18     52.1s
+  a method added for a call that ran when the package loaded runs every test item                                         |    5                   5     16.3s
+  a method added for a call of __init__ runs every test item                                                              |    3                   3     13.3s
+  a changed method that ran when the package loaded runs every test item                                                  |    3                   3     13.2s
+  assuming workloads leave nothing behind, a method that only a workload ran is followed as any other                     |    5                   5     17.6s
+  assuming workloads, what the code of the tests called outside the test items still ran when the package loaded          |    4     1             5     22.8s
+  without the assumption, a method that a workload ran runs every test item when it changes                               |    4                   4     13.9s
+  top-level code beside a workload still runs every test item when it changes                                             |    3                   3     16.9s
+  a change of a method runs every test item when the tests load a package that depends on the package                     |    7                   7     31.6s
+  a change of a method that can be called without a type of the package runs every test item                              |    4                   4     16.2s
+  the removal of a method that can be called without a type of the package runs every test item                           |    4                   4     20.0s
+  a test item that calls a method of the package with invoke uses it                                                      |    3                   3     13.9s
+  a test item that asks what the methods are runs when a method is added or gone                                          |   12     4            16   1m22.1s
+  a test of the ambiguities of the package runs when a method is added                                                    |    3     1             4     17.5s
+  a test item that lists the names of the package through other code runs when an export changes                          |    3                   3     14.7s
+  a recording names the types of a package that a test item loaded                                                        |    2                   2      7.8s
+  a function of an extension that is not loaded when the selection is made is no type piracy                              |    4     1             5     21.2s
+  a change of the package runs what uses an extension whose code ran when it was precompiled                              |    4                   4     21.1s
+  a changed constant that a macro or a type of the package reads runs every test item                                     |    6                   6     26.0s
+  a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else |    7                   7     33.2s
+  code that holds a cache that the test items fill is the code as the package loaded                                      |    3                   3     19.5s
+  an import that renames another function changes the methods that call it                                                |    4                   4     27.8s
+  printing a type asks whether its name is visible, which an export of another name does not change                       |    3     2             5     23.7s
+  an include that was added runs its file, whose definitions are followed; one that is gone runs every test item          |    3     1             4     18.3s
+  a job of CI records, selects, and records again when a file that it does not follow changes                             |   20                  20   1m29.9s
+RNG of the outermost testset: Random.Xoshiro(0x6ff34b85b0995398, 0x7da6d34dffd5a760, 0x72fbedd71eee6a5f, 0xeca8d86f59f69053, 0xa07155aec0804fd8)
+ERROR: Package RegressionTestSelector errored during testing
+Stacktrace:
+  [1] pkgerror(msg::String)
+    @ Pkg.Types ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/Types.jl:68
+  [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+    @ Pkg.Operations ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/Operations.jl:3361
+  [3] test
+    @ ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/Operations.jl:3239 [inlined]
+  [4] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+    @ Pkg.API ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/API.jl:587
+  [5] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+    @ Pkg.API ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/API.jl:172
+  [6] test(pkgs::Vector{PackageSpec})
+    @ Pkg.API ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/API.jl:161
+  [7] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+    @ Pkg.API ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/API.jl:189
+  [8] test()
+    @ Pkg.API ~/.julia/juliaup/julia-1.13.4+0.aarch64.apple.darwin14/Julia-1.13.app/Contents/Resources/julia/share/julia/stdlib/v1.13/Pkg/src/API.jl:178
+  [9] top-level scope
+    @ none:1
+ [10] eval(m::Module, e::Any)
+    @ Core ./boot.jl:489
+ [11] exec_options(opts::Base.JLOptions)
+    @ Base ./client.jl:310
+ [12] _start()
+    @ Base ./client.jl:577
+VERSION = 1.13.4
+Julia Version 1.13.4
+Commit c1ac32ab733 (2026-11-13 17:30 UTC)
+Build Info:
+  Official https://julialang.org release
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  CPU: 10 × Apple M4
+  WORD_SIZE: 64
+  LLVM: libLLVM-20.1.8 (ORCJIT, apple-m4)
+  GC: Built with stock GC
+Threads: 1 default, 1 interactive, 1 GC (on 10 virtual cores)

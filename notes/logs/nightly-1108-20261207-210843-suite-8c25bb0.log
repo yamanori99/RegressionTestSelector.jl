@@ -1,0 +1,63 @@
+    Updating registry at `~/.julia/registries/General.toml`
+    Updating `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/Project.toml`
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+    Updating `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/Manifest.toml`
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+     Testing RegressionTestSelector
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_8EdYns/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_8EdYns/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/suites/nightly-1108-20261207-210843/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.5 s  ✓ RegressionTestSelector
+   0.6 s  ✓ RegressionTestSelectorCLI
+  2 dependencies successfully precompiled in 1 seconds. 16 already precompiled.
+     Testing Running tests...
+Test Summary:          | Pass  Total     Time
+RegressionTestSelector | 1124   1124  5m19.0s
+     Testing RegressionTestSelector tests passed 
+VERSION = 1.15.0-DEV.1108
+Julia Version 1.15.0-DEV.1108
+Build Info:
+  Official https://julialang.org release
+  Commit 71b65b3a0ae (2026-12-02 07:40 UTC)
+  GC: Built with stock GC
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  CPU: 10 × Apple M4 (apple-m4)
+  WORD_SIZE: 64
+  LLVM: libLLVM-23.1.4 (ORCJIT, apple-m4)
+Threads: 1 default, 1 interactive, 1 GC (on 10 virtual cores)

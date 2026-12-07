@@ -1,0 +1,14 @@
+VERSION = 1.14.0-beta2
+before expansion: dispatch cache entries=0 specializations=0 unspecialized=false
+after expansion: dispatch cache entries=2 specializations=2 unspecialized=true
+Precompiling MacroPkg...
+  1 dependency successfully precompiled in 0 seconds
+recorded methods: [:factor, Symbol("@twice")]
+item macro reached: [:factor, Symbol("@twice")]
+item second reached: [:factor, Symbol("@twice")]
+Precompiling MacroPkg...
+  1 dependency successfully precompiled in 0 seconds
+plan after the macro changed:
+scope	some		0.5834219455718994
+item	macro	run	uses a changed method: MacroPkg.factor(::Int64) (/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_KIX7mz/MacroPkg/src/MacroPkg.jl:3)
+item	second	run	uses a changed method: MacroPkg.factor(::Int64) (/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_KIX7mz/MacroPkg/src/MacroPkg.jl:3)
