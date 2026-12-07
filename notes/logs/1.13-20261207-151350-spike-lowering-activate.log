@@ -1,0 +1,25 @@
+ERROR: LoadError: MethodError: no method matching core_lowering_hook(::Expr, ::Module, ::String, ::UInt64, ::UInt64, ::Bool)
+The function `core_lowering_hook` exists, but no method is defined for this combination of argument types.
+
+Closest candidates are:
+  core_lowering_hook(!Matched::Module, ::Any, !Matched::UInt64, !Matched::Bool, !Matched::LineNumberNode)
+   @ JuliaLowering ~/.julia/packages/JuliaLowering/yGNvA/src/hooks.jl:7
+
+Stacktrace:
+ [1] include(mod::Module, _path::String)
+   @ Base ./Base.jl:309
+ [2] exec_options(opts::Base.JLOptions)
+   @ Base ./client.jl:344
+ [3] _start()
+   @ Base ./client.jl:577
+in expression starting at /Users/dlab/GitHub/RegressionTestSelector.jl/notes/scripts/lowering_activate.jl:30
+VERSION = 1.13.4  commit = c1ac32ab733
+isdefined(Core, :_setlowerer!) = true   isdefined(Core, :_set_toplevel_eval!) = false
+JL._has_v1_13_hooks = true
+-- with flisp (Base.fl_lower)
+  closure                         5
+  struct and method               8
+  macro (@inline, @assert)        2
+  generator                       2
+  try/finally and comprehension   14
+Core._setlowerer!(JL.core_lowering_hook) returned

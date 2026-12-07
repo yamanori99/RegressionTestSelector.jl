@@ -4,6 +4,8 @@
 
 Make RegressionTestSelector.jl (RTS) work on Julia 1.14 while keeping 1.15 behavior unchanged. The result goes upstream (abap34/RegressionTestSelector.jl) as a PR opened by a human. Julia 1.13 is out of scope.
 
+Julia 1.13 is in an investigation stage (branch `julia-1.13-spike`, fork-only, never offered upstream). While that investigation lasts, "1.13 is out of scope" does not apply to it; `julia-1.14` is untouched by it.
+
 Background facts and the list of internal APIs RTS depends on: `notes/background.md`. Read it before stage 1.
 
 ## Hard rules

@@ -1,0 +1,43 @@
+VERSION = 1.14.0-beta2  commit = ae67d51790a
+Base.JuliaLowering                                  module
+Base.JuliaSyntax                                    module
+Base.Syntax                                         type, fields = (:head, :children, :value, :source, :context, :jl_source, :meta, :mod, :syntax_flags)
+Base.SyntaxContext                                  type, fields = (:layer, :unexpanded, :edition, :internal)
+Base.ScopeLayer                                     type, fields = (:mod, :escaped)
+Base.expr_to_syntax                                 function, 4 method(s)
+Base.JuliaLowering.rebase_layers                    function, 1 method(s)
+Base.JuliaLowering.expand_forms_1                   function, 2 method(s)
+Base.JuliaLowering.expand_forms_2                   function, 4 method(s)
+Base.JuliaLowering.resolve_scopes                   function, 2 method(s)
+Base.JuliaLowering.get_binding                      function, 2 method(s)
+Base.JuliaLowering.eval_closure_type                function, 2 method(s)
+Base.Compiler                                       module
+Base.Compiler.verify_method                         MISSING (at Base.Compiler.verify_method)
+Base.Compiler.may_invoke_generator                  function, 2 method(s)
+Base.get_ci_mi                                      function, 1 method(s)
+Core.PossiblyAmbiguous                              type, fields = ()
+Core.Binding                                        type, fields = (:globalref, :value, :partitions, :backedges, :flags)
+Core.CodeInstance                                   type, fields = (:def, :owner, :next, :min_world, :max_world, :rettype, :exctype, :rettype_const, :inferred, :debuginfo, :edges, :analysis_results, :ipo_purity_bits, :time_infer_total, :time_infer_cache_saved, :time_infer_self, :time_compile, :flags, :invoke, :specptr)
+Core.MethodTable                                    type, fields = (:defs, :cache, :name, :module, :backedges, :contributors)
+Core.BindingPartition                               type, fields = (:restriction, :min_world, :max_world, :next, :kind)
+Base.lookup_binding_partition                       function, 3 method(s)
+Base.binding_kind                                   function, 2 method(s)
+Base.partition_restriction                          function, 1 method(s)
+Base.is_some_explicit_imported                      function, 1 method(s)
+Base.is_some_implicit                               function, 1 method(s)
+Core._setlowerer!                                   function, 1 method(s)
+Core._lower                                         function, 1 method(s)
+Base.fl_lower                                       function, 1 method(s)
+-- Base names with PARTITION_KIND_ or BINDING_KIND_:
+  PARTITION_KIND_BACKDATED_CONST = 11
+  PARTITION_KIND_CONST = 0
+  PARTITION_KIND_CONST_IMPORT = 1
+  PARTITION_KIND_DECLARED = 8
+  PARTITION_KIND_EXPLICIT = 5
+  PARTITION_KIND_FAILED = 7
+  PARTITION_KIND_GLOBAL = 2
+  PARTITION_KIND_GUARD = 9
+  PARTITION_KIND_IMPLICIT_CONST = 4
+  PARTITION_KIND_IMPLICIT_GLOBAL = 3
+  PARTITION_KIND_IMPORTED = 6
+  PARTITION_KIND_UNDEF_CONST = 10

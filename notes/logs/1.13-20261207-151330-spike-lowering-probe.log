@@ -1,0 +1,46 @@
+VERSION = 1.13.4  commit = c1ac32ab733
+-- where the names are (Base.X on 1.14/1.15):
+Syntax              BaseSyntax (unexported), JuliaSyntax (unexported), JuliaLowering (unexported)
+SyntaxContext       BaseSyntax (unexported), JuliaSyntax (unexported), JuliaLowering (unexported)
+ScopeLayer          BaseSyntax (unexported), JuliaLowering (unexported)
+expr_to_syntax      BaseSyntax (unexported)
+SyntaxTree          JuliaLowering (unexported)
+SyntaxGraph         NOWHERE
+-- JuliaLowering functions that RTS calls on 1.14/1.15:
+rebase_layers       JuliaLowering (unexported)
+expand_forms_1      JuliaLowering (unexported)
+expand_forms_2      JuliaLowering (unexported)
+resolve_scopes      JuliaLowering (unexported)
+get_binding         JuliaLowering (unexported)
+eval_closure_type   JuliaLowering (unexported)
+activate!           JuliaSyntax (unexported), JuliaLowering (unexported)
+BaseSyntax.Syntax :: (:head, :children, :value, :source, :context, :jl_source, :meta, :mod, :syntax_flags)
+BaseSyntax.SyntaxContext :: (:layer, :unexpanded, :edition, :internal)
+BaseSyntax.ScopeLayer :: (:mod, :escaped)
+  JuliaLowering.rebase_layers  svec(Any, Module)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/eval.jl:37
+  JuliaLowering.expand_forms_1  svec(JuliaLowering.MacroExpansionContext, BaseSyntax.Syntax)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/macro_expansion.jl:345
+  JuliaLowering.expand_forms_1  svec(BaseSyntax.Syntax, UInt64, Bool)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/macro_expansion.jl:388
+  JuliaLowering.expand_forms_2  svec(JuliaLowering.DesugaringContext, BaseSyntax.Syntax)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/desugaring.jl:4317
+  JuliaLowering.expand_forms_2  svec(BaseSyntax.Syntax, UInt64)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/desugaring.jl:4585
+  JuliaLowering.expand_forms_2  svec(JuliaLowering.DesugaringContext, BaseSyntax.Syntax, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/desugaring.jl:4317
+  JuliaLowering.expand_forms_2  svec(JuliaLowering.DesugaringContext, Union{Tuple, AbstractVector})  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/desugaring.jl:4577
+  JuliaLowering.resolve_scopes  svec(JuliaLowering.ScopeResolutionContext, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/scope_analysis.jl:930
+  JuliaLowering.resolve_scopes  svec(JuliaLowering.DesugaringContext, Any, Bool, Bool)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/scope_analysis.jl:949
+  JuliaLowering.get_binding  svec(JuliaLowering.Bindings, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/bindings.jl:111
+  JuliaLowering.get_binding  svec(JuliaLowering.AbstractLoweringContext, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/bindings.jl:121
+  JuliaLowering.eval_closure_type  svec(Module, Symbol, Any, Any, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/runtime.jl:75
+  JuliaLowering.eval_closure_type  svec(Module, Symbol, Any, Any, Any, Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/runtime.jl:75
+  JuliaLowering.activate!  svec()  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/hooks.jl:59
+  JuliaLowering.activate!  svec(Any)  /Users/dlab/.julia/packages/JuliaLowering/yGNvA/src/hooks.jl:59
+  BaseSyntax.expr_to_syntax  svec(Any)  /Users/dlab/.julia/packages/BaseSyntax/6O1gx/src/syntax.jl:641
+  BaseSyntax.expr_to_syntax  svec(Any, BaseSyntax.Syntax)  /Users/dlab/.julia/packages/BaseSyntax/6O1gx/src/syntax.jl:649
+  BaseSyntax.expr_to_syntax  svec(Any, Union{BaseSyntax.SourceRef, LineNumberNode})  /Users/dlab/.julia/packages/BaseSyntax/6O1gx/src/syntax.jl:641
+  BaseSyntax.expr_to_syntax  svec(Any, Union{BaseSyntax.SourceRef, LineNumberNode}, Any)  /Users/dlab/.julia/packages/BaseSyntax/6O1gx/src/syntax.jl:641
+-- the pipeline of resolved_syntax (src/core/special/names.jl) in this environment:
+rebase_layers ok: BaseSyntax.Syntax
+pipeline ok: BaseSyntax.Syntax ; bindings: JuliaLowering.Bindings
+isa BaseSyntax.Syntax: true
+-- activate! :
+ before: Core._lower methods = 5
+ activate! FAILED: UndefVarError: `_set_toplevel_eval!` not defined in `Core`
+Suggestion: check for spelling errors or missing imports.

@@ -1,0 +1,26 @@
+VERSION = 1.13.4  commit = c1ac32ab733
+isdefined(Core, :_setlowerer!) = true   isdefined(Core, :_set_toplevel_eval!) = false
+JL._has_v1_13_hooks = true
+-- with flisp (Base.fl_lower)
+  closure                         5
+  struct and method               8
+  macro (@inline, @assert)        2
+  generator                       2
+  try/finally and comprehension   14
+Core._setlowerer!(adapter around JL.core_lowering_hook) returned
+-- with the JuliaLowering hook only
+  closure                         FAILED: TypeError: in _typebody!, expected DataType, got a value of type Core.SimpleVector
+  struct and method               FAILED: UndefVarError: `resolve_typegroup` not defined in `Core`
+Suggestion: check for spelling errors or missing imports.
+  macro (@inline, @assert)        FAILED: UndefVarError: `define_method` not defined in `Core`
+Suggestion: check for spelling errors or missing imports.
+  generator                       FAILED: UndefVarError: `define_method` not defined in `Core`
+Suggestion: check for spelling errors or missing imports.
+  try/finally and comprehension   FAILED: TypeError: in _typebody!, expected DataType, got a value of type Core.SimpleVector
+  Meta.lower with the hook: Expr thunk
+-- back to flisp
+  closure                         5
+  struct and method               8
+  macro (@inline, @assert)        2
+  generator                       2
+  try/finally and comprehension   14

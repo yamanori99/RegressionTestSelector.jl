@@ -1,0 +1,3 @@
+f: DataType[Core.CodeInstance, Core.CodeInstance, Core.CodeInstance]
+k: DataType[Core.CodeInstance]
+m: DataType[DataType, Core.CodeInstance]
