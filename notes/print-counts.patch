@@ -1,0 +1,13 @@
+diff --git a/test/runtests.jl b/test/runtests.jl
+index d483ccd..35065fe 100644
+--- a/test/runtests.jl
++++ b/test/runtests.jl
+@@ -21,3 +21,8 @@ include("regressions.jl")
+ include("load.jl")
+ include("unfollowed.jl")
+ include("job.jl")
++
++# Experiment only: one failure makes the summary list every test item.
++@testitem "zz print the counts" begin
++    @test false
++end

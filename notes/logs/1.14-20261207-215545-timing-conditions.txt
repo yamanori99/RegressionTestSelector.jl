@@ -1,0 +1,18 @@
+Mon Dec  7 21:55:45 JST 2026
+21:55  up 18 days, 11:29, 2 users, load averages: 1.47 1.69 1.83
+Note: No thermal warning level has been recorded
+Note: No performance warning level has been recorded
+Note: No CPU power status has been recorded
+Now drawing from 'AC Power'
+  PID  %CPU     ELAPSED COMM
+ 6061  29.0    04:53:04 claude
+  175   7.9 18-11:28:56 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+ 6053   7.8    04:53:06 /opt/homebrew/bin/zellij
+  572   5.3 18-11:23:37 /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension
+  645   3.1 18-11:23:36 /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+  292   1.8 18-11:28:53 /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN
+52111   1.4 14-03:50:50 Cursor Helper (Plugin): extension-host pr632-lock-fix [2-5]
+49434   1.4 14-03:58:00 Cursor Helper (Plugin): extension-host Agents Window [2-3]
+  669   1.0 18-11:23:35 /Library/SystemExtensions/AE85A82B-996A-467F-B933-F780B7444A67/io.tailscale.ipn.macsys.network-extension.systemextension/Contents/MacOS/io.tailscale.ipn.macsys.network-extension
+49435   0.8 14-03:58:00 Cursor Helper (Plugin): extension-host DistSSHRun.jl [2-4]
+ 8619   0.4    04:15:23 /opt/homebrew/bin/zellij
