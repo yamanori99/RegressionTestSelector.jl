@@ -3,6 +3,10 @@
 # run by the action of this repository: a push to main and the weekly run
 # record every test item, and a pull request runs the ones that its change can
 # affect.
+#
+# SPIKE (fork only): the jobs of 1.13 run the whole test suite instead, without
+# the action, and pass when its failures are exactly those of
+# .github/ci/expected-failures-1.13.tsv.
 name: CI
 on:
   push:
@@ -18,14 +22,17 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        julia: ["1.14", "1.15"]
+        julia: ["1.13", "1.14", "1.15"]
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/julia
         with:
           version: ${{ matrix.julia }}
       - uses: julia-actions/cache@v2
-      - uses: ./
+      - if: matrix.julia == '1.13'
+        run: julia --startup-file=no .github/ci/check_1.13.jl
+      - if: matrix.julia != '1.13'
+        uses: ./
         with:
           ignore: |
             README.md
