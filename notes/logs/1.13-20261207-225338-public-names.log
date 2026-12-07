@@ -1,0 +1,8 @@
+VERSION = 1.13.4: 7 public names
+  RegressionTestSelector : @noskip
+  RegressionTestSelector : @testitem
+  RegressionTestSelector : @testsnippet
+  RegressionTestSelector : RegressionTestSelector
+  RegressionTestSelector.PlaceholderJuliaLowering : PlaceholderJuliaLowering
+  RegressionTestSelector.PlaceholderJuliaSyntax : PlaceholderJuliaSyntax
+  RegressionTestSelector.Tag : Tag

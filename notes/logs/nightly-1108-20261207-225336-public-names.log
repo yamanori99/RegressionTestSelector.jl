@@ -1,0 +1,18 @@
+== b025580
+Precompiling RegressionTestSelector...
+  1 dependency successfully precompiled in 0 seconds
+VERSION = 1.15.0-DEV.1108: 5 public names
+  RegressionTestSelector : @noskip
+  RegressionTestSelector : @testitem
+  RegressionTestSelector : @testsnippet
+  RegressionTestSelector : RegressionTestSelector
+  RegressionTestSelector.Tag : Tag
+== working tree
+Precompiling RegressionTestSelector...
+  1 dependency successfully precompiled in 0 seconds
+VERSION = 1.15.0-DEV.1108: 5 public names
+  RegressionTestSelector : @noskip
+  RegressionTestSelector : @testitem
+  RegressionTestSelector : @testsnippet
+  RegressionTestSelector : RegressionTestSelector
+  RegressionTestSelector.Tag : Tag

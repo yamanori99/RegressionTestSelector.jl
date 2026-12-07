@@ -1,0 +1,10 @@
+VERSION = 1.13.4
+before expansion: dispatch cache entries=0 specializations=0 unspecialized=false
+after expansion: dispatch cache entries=0 specializations=1 unspecialized=true
+recorded methods: [Symbol("@twice")]
+item macro reached: Any[]
+item plain reached: Any[]
+plan after the macro changed:
+scope	all	a macro of the package changed (MacroPkg.var"@twice"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it	3.022264003753662
+item	macro	run	a macro of the package changed (MacroPkg.var"@twice"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it
+item	plain	run	a macro of the package changed (MacroPkg.var"@twice"(::LineNumberNode, ::Module, ::Any)) and this version of Julia does not record which test items expand it
