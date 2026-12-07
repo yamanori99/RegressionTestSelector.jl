@@ -18,6 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/julia
+        with:
+          version: "1.14"   # fork-only: E2E on 1.14, run once by hand (branch e2e-1.14)
       - uses: julia-actions/cache@v2
       - id: recorded
         uses: ./
