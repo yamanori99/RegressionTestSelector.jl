@@ -2,7 +2,8 @@
 # tests.  A step records, and later steps restore the recording from the cache
 # of GitHub Actions and select, before and after a change of a method.  It
 # runs on a pull request and when it is run by hand: a push to the default
-# branch records every time, and never selects.
+# branch records every time, and never selects.  It runs on 1.13, the oldest
+# version that is supported, and on 1.15.
 name: E2E
 on:
   pull_request:
@@ -11,13 +12,19 @@ jobs:
   e2e:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        julia: ["1.13", "1.15"]
     env:
       PROJECT: test/fixtures/Shapes
       # Recordings of this run only.
-      KEY: action-${{ github.run_id }}-${{ github.run_attempt }}
+      KEY: action-${{ matrix.julia }}-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/julia
+        with:
+          version: ${{ matrix.julia }}
       - uses: julia-actions/cache@v2
       - id: recorded
         uses: ./

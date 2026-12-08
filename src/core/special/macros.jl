@@ -21,7 +21,9 @@ gone (`methods`) and top-level code of the package that is not a method
 code of the package names it (`@m` in code that a macro returns), any
 macro of the package that such code calls counts.  Where top-level code
 that calls a macro only defines methods, it is followed by them
-(`ASSUME_MACROS`), and a test item that calls a macro dispatches it.
+(`ASSUME_MACROS`), and a test item that calls a macro dispatches it.  Where
+that dispatch is not recorded (`MACRO_CALLS_RECORDED`), a changed or added
+macro runs every test item.
 """
 function macro_change(trace::Trace, methods::MethodChanges, by_key::Dict{String,Vector{Method}}, now::Vector{Definition})
     changed_macros = Pair{String,Symbol}[trace.methods[id].key => trace.methods[id].name for id in methods.changed]
@@ -29,6 +31,8 @@ function macro_change(trace::Trace, methods::MethodChanges, by_key::Dict{String,
     macros = filter!(is_macro ∘ last, [changed_macros; added_macros])
     isempty(macros) && return nothing
     keys = first.(macros)
+    MACRO_CALLS_RECORDED || return RunAll(string("a macro of the package changed (", call_text(first(keys)),
+        ") and this version of Julia does not record which test items expand it"))
     changed = Set{Symbol}(last.(macros))
     own = [m for ms in values(by_key) for m in ms]
     named = any(m -> !(m.name in changed) && names_any(m, changed), own)

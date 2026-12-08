@@ -1,8 +1,12 @@
 # The tests of the selector itself, on the versions of Julia that it supports
-# (1.14 and 1.15, builds pinned by .github/actions/julia), on Linux and macOS,
+# (1.13, 1.14 and 1.15, builds pinned by .github/actions/julia), on Linux and macOS,
 # run by the action of this repository: a push to main and the weekly run
 # record every test item, and a pull request runs the ones that its change can
 # affect.
+#
+# The jobs of 1.13 run the whole test suite instead, without the action: some
+# tests expect what only 1.14 and 1.15 can do, and the jobs pass when the
+# failures are exactly those of .github/ci/expected-failures-1.13.tsv.
 name: CI
 on:
   push:
@@ -13,21 +17,26 @@ on:
 jobs:
   test:
     runs-on: ${{ matrix.os }}
-    timeout-minutes: 60
+    # The jobs of 1.13 run every test item on every change, and slowly.
+    timeout-minutes: ${{ matrix.julia == '1.13' && 120 || 60 }}
     strategy:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest]
-        julia: ["1.14", "1.15"]
+        julia: ["1.13", "1.14", "1.15"]
     steps:
       - uses: actions/checkout@v4
       - uses: ./.github/actions/julia
         with:
           version: ${{ matrix.julia }}
       - uses: julia-actions/cache@v2
-      - uses: ./
+      - if: matrix.julia == '1.13'
+        run: julia --startup-file=no .github/ci/check_1.13.jl
+      - if: matrix.julia != '1.13'
+        uses: ./
         with:
           ignore: |
             README.md
             LICENSE
             .github/**
+            benchmark/**

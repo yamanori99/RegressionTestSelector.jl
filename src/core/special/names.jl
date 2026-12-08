@@ -1,5 +1,3 @@
-const JuliaLowering = Base.JuliaLowering
-
 # ------------------------------------------------------------- types as values
 
 """
@@ -102,7 +100,7 @@ end
 # (`resolve_scopes`), and the table of its bindings.
 function resolved_syntax(m::Module, @nospecialize(ex))
     world = Base.get_world_counter()
-    st = JuliaLowering.rebase_layers(Base.expr_to_syntax(ex), m)
+    st = JuliaLowering.rebase_layers(expr_to_syntax(ex), m)
     expanded = JuliaLowering.expand_forms_1(st, world, true)
     ctx, desugared = JuliaLowering.expand_forms_2(expanded, world)
     ctx, resolved = JuliaLowering.resolve_scopes(ctx, desugared, false, false)
@@ -128,7 +126,7 @@ end
 # Adds what `st` holds besides its bindings: the values that a macro wrote
 # into the code, the globals that it reads of a module (`M.x`, which
 # `getproperty` reads), and `@isdefined`.
-function syntax_names!(found::Meanings, bindings, st::Base.Syntax)
+function syntax_names!(found::Meanings, bindings, st::Syntax)
     if st.head === :value
         value_names!(found, st.value)
     elseif st.head === :isdefined
@@ -155,11 +153,11 @@ function value_names!(found::Meanings, @nospecialize(v))
 end
 
 # `getproperty(x, :name)`, as lowering writes `x.name`.
-is_property(st::Base.Syntax) = st.head === :call && length(st.children) == 3 && st.children[1].head === :top &&
+is_property(st::Syntax) = st.head === :call && length(st.children) == 3 && st.children[1].head === :top &&
     st.children[1].value == "getproperty"
 
 # The module that the syntax `st` is: a constant global, a value, or such a module's constant global.
-function syntax_module(bindings, st::Base.Syntax)
+function syntax_module(bindings, st::Syntax)
     v = if st.head === :value
         st.value
     elseif st.head === :bindingid

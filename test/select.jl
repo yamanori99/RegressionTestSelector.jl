@@ -1,7 +1,8 @@
 @testsnippet Decisions begin
     # A recording of one test item `i`, which used the method 1 and the call
-    # signature 1, after the snippet S, and passed; its code means `P.f`,
-    # which it finds through `using P`, and `x` of its snippet.
+    # signature 1, and for whose code inference made the lookup 1, after the
+    # snippet S, and passed; its code means `P.f`, which it finds through
+    # `using P`, and `x` of its snippet.
     test_item(; noskip=false, body=:(@test f(x) == 1)) = R.Item("i", "t.jl", 1, [:S], noskip, Expr(:block, body))
     # What the code of the test item means: `P.f`, found through `using P`.
     const MEANS_F = R.CodeNames([Q(:P, :f)], [:f], [(:P,)], R.Query[])
@@ -12,14 +13,17 @@
         return R.Trace(; methods=[R.RecordedMethod("Tuple{typeof(P.f), P.T}", "d", "src/P.jl", 3, (:P,), [Q(:P, :T), Q(:P, :f)])],
             signatures=[R.RecordedSignature(R.FUNCTION, "typeof(P.f)", "Tuple{typeof(P.f), P.T}", [Q(:P, :T), Q(:P, :f)])],
             snippets=Dict(:S => "x = 1"), items,
-            records=(R.Definitions() => R.DefinitionsRecord(R.Definition[], Union{Nothing,Vector{R.QualifiedName}}[[Q(:P, :C)]]),))
+            records=(R.Definitions() => R.DefinitionsRecord(R.Definition[], Union{Nothing,Vector{R.QualifiedName}}[[Q(:P, :C)]]),
+                R.Dispatch() => R.DispatchRecord(
+                    [R.RecordedSignature(R.FUNCTION, "typeof(Base.ndims)", "Tuple{typeof(Base.ndims), AbstractVector{Int64}}")],
+                    [[1] for _ in items], Int[], ["typeof(Base.ndims)"])))
     end
     const T = R.Target(RegressionTestSelector)
     const NAMES = R.Names(T)
     # What the handlers of the core and the definitions and exports found.
-    dispatch(; changed=Int[], reached=Int[]) = R.Dispatch() => R.DispatchChanges(
+    dispatch(; changed=Int[], reached=Int[], matched=Int[]) = R.Dispatch() => R.DispatchChanges(
         R.MethodChanges(Set(changed), Pair{String,Method}[]), Dict{String,Vector{Method}}(), Set{Int}(), Set(reached),
-        R.TypeReader(NAMES), NAMES)
+        Set(matched), R.TypeReader(NAMES), NAMES)
     definitions(; touched_methods=Int[], touched_signatures=Int[], types=Set{R.QualifiedName}()) = R.Definitions() =>
         R.DefinitionChanges(R.TypeChanges(), Set{R.QualifiedName}(), R.Touched(Set(touched_methods), Set(touched_signatures), types))
     # The names `names` whose export changed, which `using` brings in
@@ -31,6 +35,12 @@
         ctx = R.Comparison(trace, T, [item], snippets, R.Definition[], NAMES, Any[])
         c = R.Changes(R.ItemState() => R.change(R.ItemState(), ctx), found...)
         return R.select(trace, c, [item]).decisions[item.name].why
+    end
+    # The handler that gave the reason of the test item, as `why`.
+    function by(found...; r=recorded(), item=test_item(), snippets=Dict(:S => "x = 1"), trace=trace_with(r))
+        ctx = R.Comparison(trace, T, [item], snippets, R.Definition[], NAMES, Any[])
+        c = R.Changes(R.ItemState() => R.change(R.ItemState(), ctx), found...)
+        return R.select(trace, c, [item]).decisions[item.name].by
     end
 end
 
@@ -52,6 +62,8 @@ end
     @test startswith(why(dispatch(changed=[1])), "uses a changed method: P.f(::P.T) (src/P.jl:3)")
     @test why(dispatch(changed=[2])) == ""       # a method that it did not use
     @test why(dispatch(reached=[1])) == "its calls may reach an added method"
+    @test why(dispatch(matched=[1])) == "inference of its code made a lookup that an added method may match"
+    @test why(dispatch(matched=[2])) == ""      # a lookup that it did not make
     @test why(definitions(touched_methods=[1])) == "uses a method that reads a changed type or constant: P.f(::P.T)"
     @test why(definitions(touched_signatures=[1])) == "its calls involve a changed type"
     @test why(definitions(types=Set([Q(:P, :f)]))) == "its code names a name that a changed type or constant reaches"
@@ -72,15 +84,23 @@ end
     # The first reason is given, in the order of the handlers.
     @test why(dispatch(changed=[1], reached=[1]); r=recorded(passed=false)) == "failed in the recorded run"
     @test startswith(why(dispatch(changed=[1]), definitions(touched_methods=[1])), "uses a changed method")
+    # The handler that gave the reason comes with it; a new test item has none.
+    @test by() === nothing
+    @test by(; r=nothing) === nothing
+    @test by(; item=test_item(noskip=true)) == R.ItemState()
+    @test by(dispatch(changed=[1])) == R.Dispatch()
+    @test by(definitions(touched_signatures=[1])) == R.Definitions()
+    @test by(exports([:f])) == R.Exports()
+    @test by(dispatch(changed=[1]), definitions(touched_methods=[1])) == R.Dispatch()
 end
 
 @testitem "a selection that runs everything says why for every test item" setup=[Package, Decisions] begin
     items = [R.Item(n, "t.jl", 1, Symbol[], false, Expr(:block)) for n in ("a", "b")]
     # Directly, and for a change that the selection does not follow, also
     # where nothing else changed.
-    for s in (R.select_all(items, "because"), R.select(trace_with(recorded()), R.RunAll("because"), items))
-        @test s.scope === R.SCOPE_ALL && s.reason == "because"
-        @test all(d -> d.run && d.why == "because", values(s.decisions))
+    for s in (R.select_all(items, "because", R.Piracy()), R.select(trace_with(recorded()), R.RunAll("because", R.Piracy()), items))
+        @test s.scope === R.SCOPE_ALL && s.reason == "because" && s.by == R.Piracy()
+        @test all(d -> d.run && d.why == "because" && d.by == R.Piracy(), values(s.decisions))
         @test sort!(collect(keys(s.decisions))) == ["a", "b"]
     end
     # Without a reason, the same test items are decided one by one: new ones.
@@ -89,13 +109,23 @@ end
 
 @testitem "the report of a selection" setup=[Package] begin
     items = [R.Item(n, "t.jl", 1, Symbol[], false, Expr(:block)) for n in ("a\tb", "c")]
-    s = R.Selection(R.SCOPE_SOME, "", Dict("a\tb" => R.Decision(true, "its code changed"), "c" => R.Decision(false, "")))
+    s = R.Selection(R.SCOPE_SOME, "", Dict("a\tb" => R.Decision(true, "its code changed", R.ItemState()),
+        "c" => R.Decision(false, "")))
     mktempdir() do dir
         path = R.write_report(joinpath(dir, "report.tsv"), s, items, 0.5)
         lines = [split(l, '\t') for l in eachline(path)]
         @test lines[1][1:3] == [R.REPORT_SCOPE, "some", ""]
-        @test [(R.unfield(l[2]), l[3], R.unfield(l[4])) for l in lines[2:end]] ==
-              [("a\tb", R.REPORT_RUN, "its code changed"), ("c", R.REPORT_SKIP, "")]
+        @test [(R.unfield(l[2]), l[3], R.unfield(l[4]), l[5]) for l in lines[2:end]] ==
+              [("a\tb", R.REPORT_RUN, "its code changed", "ItemState"), ("c", R.REPORT_SKIP, "", "")]
+        r = R.read_report(path)
+        @test (r.scope, r.reason, r.seconds, r.by) == (R.SCOPE_SOME, "", 0.5, nothing)
+        @test [(name, d.run, d.why, d.by) for (name, d) in r.decisions] ==
+              [("a\tb", true, "its code changed", R.ItemState()), ("c", false, "", nothing)]
+        every = R.select_all(items, "another Julia", R.Environment())
+        r = R.read_report(R.write_report(joinpath(dir, "all.tsv"), every, items, 0.5))
+        @test (r.scope, r.reason, r.by) == (R.SCOPE_ALL, "another Julia", R.Environment())
+        @test all(((_, d),) -> d.run && d.by == R.Environment(), r.decisions)
+        @test R.read_report(joinpath(dir, "none.tsv")) === nothing
     end
 end
 

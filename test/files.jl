@@ -28,14 +28,19 @@ end
 end
 
 @testitem "the files that the test process follows" setup=[Package] begin
+    # The manifests of the version of Julia that runs the tests.
+    this = string("v", VERSION.major, ".", VERSION.minor)
     for path in ("src/A.jl", "src/sub/b.jl", "ext/AExt.jl", "ext/AExt/c.jl", "Project.toml", "Manifest.toml",
-        "JuliaProject.toml", "Manifest-v1.15.toml", "JuliaManifest-v1.15.toml", "test/Project.toml", "test/Manifest.toml")
+        "JuliaProject.toml", "Manifest-$this.toml", "JuliaManifest-$this.toml", "test/Project.toml", "test/Manifest.toml")
         @test R.followed_file(path)
     end
     for path in ("src/data.txt", "src/A.jl.orig", "test/runtests.jl", "test/data.csv", "deps/build.jl", "docs/make.jl",
         "Artifacts.toml", "LocalPreferences.toml", "README.md", "docs/Project.toml", "test/sub/Project.toml", "A.jl")
         @test !R.followed_file(path)
     end
+    # A manifest of another version of Julia is not read by this one.
+    other = string("Manifest-v", VERSION.major, ".", VERSION.minor + 1, ".toml")
+    @test !R.followed_file(other)
     @test R.is_test_code("test/runtests.jl") && R.is_test_code("test/sub/a.jl")
     @test !R.is_test_code("test/data.txt") && !R.is_test_code("src/A.jl")
 end
