@@ -1,0 +1,226 @@
+     Project No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton/Project.toml`
+    Manifest No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton/Manifest.toml`
+     Testing Singleton
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_LQ5y1w/Project.toml`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [143bf2e5] Singleton v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_LQ5y1w/Manifest.toml`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [143bf2e5] Singleton v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ Singleton
+   0.6 s  ✓ RegressionTestSelector
+  2 dependencies successfully precompiled in 1 seconds. 8 already precompiled.
+     Testing Running tests...
+Test Summary: | Pass  Total  Time
+Singleton     |    1      1  0.1s
+     Testing Singleton tests passed 
+     Testing Singleton
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PhqGXD/Project.toml`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [143bf2e5] Singleton v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PhqGXD/Manifest.toml`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [143bf2e5] Singleton v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_4wRKKM/Singleton`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ Singleton
+  1 dependency successfully precompiled in 0 seconds. 9 already precompiled.
+     Testing Running tests...
+┌ Info: RegressionTestSelector: 0 of 1 test items run
+│   scope = "none"
+└   selection.reason = "nothing that the test items used changed"
+     Testing Singleton tests passed 
+     Project No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction/Project.toml`
+    Manifest No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction/Manifest.toml`
+     Testing PlainFunction
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_Iwlg4l/Project.toml`
+  [2da66ee1] PlainFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_Iwlg4l/Manifest.toml`
+  [2da66ee1] PlainFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ PlainFunction
+  1 dependency successfully precompiled in 0 seconds. 9 already precompiled.
+     Testing Running tests...
+Test Summary: | Pass  Total  Time
+PlainFunction |    1      1  0.0s
+     Testing PlainFunction tests passed 
+     Testing PlainFunction
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_dreTTp/Project.toml`
+  [2da66ee1] PlainFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_dreTTp/Manifest.toml`
+  [2da66ee1] PlainFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ PlainFunction
+  1 dependency successfully precompiled in 0 seconds. 9 already precompiled.
+     Testing Running tests...
+┌ Info: RegressionTestSelector: 1 of 1 test items run
+│   scope = "some"
+└   selection.reason = ""
+
+use: Test Failed at /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction/test/runtests.jl:3
+  Expression: PlainFunction.use() == "generic"
+   Evaluated: "int" == "generic"
+  Stacktrace:
+   [1] macro expansion
+     @ ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Test/src/Test.jl:578 [inlined]
+   [2] top-level scope
+     @ /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_PEd5CB/PlainFunction/test/runtests.jl:0
+Test Summary: | Fail  Total  Time
+PlainFunction |    1      1  0.1s
+  use         |    1      1  0.0s
+RNG of the outermost testset: Random.Xoshiro(0xd235aaf8d30fe119, 0xc918938fd0037ab9, 0x5f1bacdeeb56cec8, 0x9dfc61d8516b5b64, 0x5af072ed15bbdae8)
+ERROR: Package PlainFunction errored during testing
+Stacktrace:
+ [1] pkgerror(msg::String)
+   @ Pkg.Types ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/Types.jl:68:28
+ [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+   @ Pkg.Operations ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/Operations.jl:4284:13
+ [3] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:733:5
+ [4] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:173:19
+ [5] test(pkgs::Vector{PackageSpec})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:161:9
+ [6] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:191:17
+ [7] test()
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:180:9
+ [8] top-level scope
+   @ none:1
+     Project No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction/Project.toml`
+    Manifest No packages added to or removed from `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction/Manifest.toml`
+     Testing NotAFunction
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_YEU5hf/Project.toml`
+  [f89e8b52] NotAFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_YEU5hf/Manifest.toml`
+  [f89e8b52] NotAFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ NotAFunction
+  1 dependency successfully precompiled in 0 seconds. 9 already precompiled.
+     Testing Running tests...
+Test Summary: | Pass  Total  Time
+NotAFunction  |    1      1  0.0s
+     Testing NotAFunction tests passed 
+     Testing NotAFunction
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_d6aeSr/Project.toml`
+  [f89e8b52] NotAFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_d6aeSr/Manifest.toml`
+  [f89e8b52] NotAFunction v0.0.0 `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction`
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/tmp/claude-501/s/185094239951/scratchpad/short/old`
+  [2a0f44e3] Base64 v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [8dfed614] Test v1.11.0
+Precompiling for configuration --code-coverage=none --color=auto --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.1 s  ✓ NotAFunction
+  1 dependency successfully precompiled in 0 seconds. 9 already precompiled.
+     Testing Running tests...
+┌ Info: RegressionTestSelector: 1 of 1 test items run
+│   scope = "some"
+└   selection.reason = ""
+
+use: Test Failed at /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction/test/runtests.jl:3
+  Expression: NotAFunction.use() == "generic"
+   Evaluated: "int" == "generic"
+  Stacktrace:
+   [1] macro expansion
+     @ ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Test/src/Test.jl:578 [inlined]
+   [2] top-level scope
+     @ /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_5BhM78/NotAFunction/test/runtests.jl:0
+Test Summary: | Fail  Total  Time
+NotAFunction  |    1      1  0.1s
+  use         |    1      1  0.0s
+RNG of the outermost testset: Random.Xoshiro(0x37ba195128847e60, 0x3e30018f61cffe92, 0xe3cb009a39c44ac1, 0x3192097a5d9a6c17, 0xc03f635afe02e47c)
+ERROR: Package NotAFunction errored during testing
+Stacktrace:
+ [1] pkgerror(msg::String)
+   @ Pkg.Types ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/Types.jl:68:28
+ [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+   @ Pkg.Operations ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/Operations.jl:4284:13
+ [3] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:733:5
+ [4] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:173:19
+ [5] test(pkgs::Vector{PackageSpec})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:161:9
+ [6] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:191:17
+ [7] test()
+   @ Pkg.API ~/julia-builds/1.15-71b65b3a0a/root/share/julia/stdlib/v1.15/Pkg/src/API.jl:180:9
+ [8] top-level scope
+   @ none:1
+
+===== Singleton: select
+
+===== PlainFunction: select
+
+===== NotAFunction: select
