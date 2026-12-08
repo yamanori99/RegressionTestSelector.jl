@@ -1,0 +1,69 @@
+Julia Version 1.13.4
+Commit c1ac32ab733 (2026-11-13 17:30 UTC)
+Build Info:
+  Official https://julialang.org release
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  uname: Darwin 27.2.0 Darwin Kernel Version 27.2.0: Wed Oct 14 23:47:07 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T8132 arm64 arm
+  CPU: Apple M4: 
+                 speed         user         nice          sys         idle          irq
+       #1-10  2400 MHz     980316 s          0 s     399224 s   15088582 s          0 s  
+  Memory: 16.0 GB (1664.328125 MB free)
+  Uptime: 1.650327e6 sec
+  Load Avg:  1.23486328125  1.36083984375  1.607421875
+  WORD_SIZE: 64
+  LLVM: libLLVM-20.1.8 (ORCJIT, apple-m4)
+  GC: Built with stock GC
+Threads: 1 default, 1 interactive, 1 GC (on 10 virtual cores)
+
+VERSION=1.13.4 commit=c1ac32ab73354bbe9bb767f91e0a2b857141fe70 branch=v1.13.4 tagged=true date=2026-11-13 17:30 UTC
+debugbuild=0 LLVM=20.1.8 threads=1/1 gc=1
+OPT quiet=0
+OPT banner=-1
+OPT nthreadpools=0
+OPT nthreads=0
+OPT nmarkthreads=0
+OPT nsweepthreads=0
+OPT nprocs=0
+OPT isinteractive=0
+OPT color=0
+OPT historyfile=1
+OPT startupfile=2
+OPT compile_enabled=1
+OPT code_coverage=0
+OPT malloc_log=0
+OPT opt_level=2
+OPT opt_level_min=0
+OPT debug_level=1
+OPT check_bounds=0
+OPT depwarn=1
+OPT warn_overwrite=0
+OPT can_inline=1
+OPT polly=1
+OPT fast_math=0
+OPT worker=0
+OPT handle_signals=1
+OPT use_experimental_features=0
+OPT use_sysimage_native_code=1
+OPT use_compiled_modules=1
+OPT use_pkgimages=1
+OPT incremental=0
+OPT image_file_specified=0
+OPT warn_scope=1
+OPT image_codegen=0
+OPT rr_detach=0
+OPT strip_metadata=0
+OPT strip_ir=0
+OPT permalloc_pkgimg=0
+OPT heap_size_hint=0
+OPT hard_heap_limit=0
+OPT heap_target_increment=0
+OPT trace_compile_timing=0
+OPT trim=0
+OPT trace_eval=0
+OPT task_metrics=0
+OPT timeout_for_safepoint_straggler_s=-1
+OPT gc_sweep_always_full=0
+OPT compress_sysimage=0
+OPT alert_on_critical_error=0
+CI fields: (:def, :owner, :next, :min_world, :max_world, :rettype, :exctype, :rettype_const, :inferred, :debuginfo, :edges, :analysis_results, :ipo_purity_bits, :time_infer_total, :time_infer_cache_saved, :time_infer_self, :time_compile, :flags, :precompile, :invoke, :specptr)
