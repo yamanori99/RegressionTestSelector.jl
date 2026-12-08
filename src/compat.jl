@@ -68,3 +68,11 @@ else
     const eval_closure_type = no_lowering
     end
 end
+
+# Whether expanding a macro leaves an entry in the dispatch cache, by which a
+# recording knows the test items that expand it.  It does on 1.14.0-beta2 and
+# does not on 1.13.4, where flisp expands macros: without the fallback of
+# `macro_change`, the test of a changed macro (test/selection.jl) selects no
+# test item there.  The build that changed this was not identified; it is taken
+# to be the one that brought JuliaLowering.
+const MACRO_CALLS_RECORDED = isdefined(Base, :Syntax)
