@@ -34,6 +34,7 @@ AI のエージェントは、まずここを読み、必要なノートの「�
 | ノート | 主題 | 現在の結論 |
 | --- | --- | --- |
 | [upstream-may-reach.md](upstream-may-reach.md) | 追加メソッドの選び漏れ (`may_reach` と型の文字列) | **1.14 の上流で起きる** (`<: Function` のシングルトン)。未修正 |
+| [upstream-issue-singleton-function.md](upstream-issue-singleton-function.md) | 上の件の issue の下書き (英語) | 未提出 |
 | [upstream-test-gap.md](upstream-test-gap.md) | `decode_edges!` のテストの穴 | 穴はあるが、誤った選択は示せていない |
 | [upstream-followups.md](upstream-followups.md) | その他の気づき | Node.js 20 の警告、テスト間の依存の警告 |
 
