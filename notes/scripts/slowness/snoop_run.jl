@@ -1,0 +1,18 @@
+src = read("/private/tmp/claude-501/slow/stages.jl", String)
+include_string(Main, src[1:first(findfirst("stamp = Ref(0)", src))-1])
+for v in ("113", "114")
+    env = mkpath(joinpath(W, "snoopenv$v"))
+    run(pipeline(`$(julia(v)) --project=$env -e 'using Pkg; Pkg.add("SnoopCompileCore"); using SnoopCompileCore'`; stdout=devnull, stderr=devnull))
+    pk = fixture(v)
+    child(v, pk, `$(joinpath(pk, "test", "runtests.jl"))`; mode="record")
+    for what in ("invalidations", "inference")
+        e = Dict(k => x for (k, x) in ENV if !(k in ("JULIA_PROJECT", "RTS_MODE")))
+        e["JULIA_LOAD_PATH"] = join([joinpath(W, "wt$v"), pk, env, "@stdlib"], ':')
+        out = IOBuffer()
+        ok = success(pipeline(setenv(`$(julia(v)) $(joinpath(W, "snoop.jl")) $what`, e); stdout=out, stderr=out))
+        text = String(take!(out))
+        println(v, " ", what, ok ? "" : " FAILED", "\n   ", ok ? join(filter(startswith("S "), split(text, '\n')), "\n   ") : first(text, 900))
+    end
+    m = match(r"version = \"([^\"]+)\"", match(r"SnoopCompileCore\"?\]\]\n(?:.*\n){0,4}?version = \"[^\"]+\"", read(joinpath(env, "Manifest.toml"), String)).match)
+    println(v, " SnoopCompileCore ", m[1])
+end
