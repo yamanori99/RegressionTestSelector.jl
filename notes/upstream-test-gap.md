@@ -1,5 +1,12 @@
 # Upstream test coverage of `decode_edges!` (direct-callee edges)
 
+## 現在の結論
+
+- `decode_edges!` の直接呼び出しの分岐を壊しても、選択そのもののテストは通る (根拠: Finding、The 13 failures)。それで誤った選択が起きるかは**示せていない** (根拠: The scenario that did not produce a wrong selection)。
+- 調査は終了。上流への報告は人が決める。
+- **未確認:** ほかの分岐の変異、テストが漏れる例の探索 (根拠: Not done)。
+
+
 Status: investigation closed. Independent of the 1.14 work. Whether to report it upstream is for the human to decide. Nothing was reported.
 
 ## Finding
@@ -66,3 +73,7 @@ So most edges of ordinary compiled code are of this kind. The branch is not a co
 
 - No other branch of `decode_edges!` (`Int` matches, `Type` + `invoke`, `Binding`, `PossiblyAmbiguous`) was mutated.
 - No scenario in which the dropped edges lead to a skipped test item was found, and none was searched for beyond the one above.
+
+## The same finding as first written (moved from `1.14-survey.md`, "Negative controls on 1.14")
+
+Gap found: with the direct-callee edges dropped, "a change of each kind runs the test items that it can affect" and "the example package Shapes" still **pass**. These core selection tests do not depend on that branch of `decode_edges!` alone. Its loss is caught only by the recording/explanation tests and the special-query tests above. Presumably another path, such as the names an item's code uses or the matches of `Int` edges, reaches the same methods in those fixtures, but this was not investigated. No other branch of `decode_edges!` (`Int` matches, `Type`+`invoke`, `Binding`, `PossiblyAmbiguous`) was mutated, so whether the tests check those is unverified.

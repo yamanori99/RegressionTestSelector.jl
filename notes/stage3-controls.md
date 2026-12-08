@@ -1,5 +1,11 @@
 # Stage 3: the three controls and step 20 (2026-12-07)
 
+## 現在の結論
+
+- 手元 (macOS) の初回の対照実験3つは期待どおり。ステップ20は両版とも全件選択で、比較としては意味がない (根拠: 下の表)。Actions での結果の正は `stage3-result.md`。
+- **未確認:** なし (この回の範囲内)。
+
+
 Run id `20261207-0243-ctl` (`notes/logs/replay-20261207-0243-ctl-*`). Clones `ctl-1.14`, `ctl-nightly` of `julia-1.14` at `87f3895`; state 19 (`52975e1`) recorded, state 20 (`87f3895`) planned twice (A, B) on each version. Scripts: `notes/scripts/replay.sh`; the comparison was a Python script then (`compare.py`, since deleted: AGENTS.md asks for Julia), now `notes/scripts/compare.jl`, which gives the same result on these reports. Julia: 1.14.0-beta2 (`ae67d51790a`), 1.15.0-DEV.1083 (`2f52d9d0d22`).
 
 | Control | Result |

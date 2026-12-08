@@ -1,5 +1,11 @@
 # README draft: the requirements for Julia 1.14
 
+## 現在の結論
+
+- 役目を終えた草案。上流 `b025580` の README の Requirements は、Proposal の1行目と同じ文になっている。
+- **未確認:** `setup-julia` で 1.14 を入れる書き方 (根拠: The CI example)。
+
+
 For the human to read. **Not committed**: the README is the author's text. The wording is in the author's register ("for now", "just for my own fun"); change it freely.
 
 ## Now (`README.md:14-17`)

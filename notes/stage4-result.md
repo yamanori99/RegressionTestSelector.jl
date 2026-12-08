@@ -1,5 +1,12 @@
 # Stage 4 result (2026-12-07)
 
+## 現在の結論
+
+- 1.14 対応の4コミットは fork の CI (2 OS × 2版) と E2E で合格した (根拠: CI on the draft PR、E2E on 1.14)。
+- その後、上流にマージされた (`b025580`)。fork の draft PR #1 は閉じた (2026-12-07)。
+- **未確認:** CI の各ジョブが実行した52項目の名前は、手元の再現でしか見ていない (根拠: The 52 selected items)。
+
+
 Branch `julia-1.14` (4 commits on upstream `87f3895`), draft PR #1 inside the fork (`julia-1.14` -> `main`). Nothing was created upstream. The fork's `main` was fast-forwarded from `211d655` to `87f3895` (approved).
 
 | Commit | Change | Checked by |

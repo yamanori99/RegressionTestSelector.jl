@@ -1,5 +1,11 @@
 # Stage 3, local run (stopped 2026-12-07 03:3x)
 
+## 現在の結論
+
+- 中断した手元の再生の記録。ステップ1〜5は両版とも全件選択で一致し、意味のある比較ではない (根拠: 下の表)。結果の正は `stage3-result.md`。
+- **未確認:** ステップ5の記録は途中で打ち切り。
+
+
 The local replay (`run id 20261207-0253-full`, `notes/scripts/replay.sh`, 1.14.0-beta2 and 1.15.0-DEV.1083 on macOS/arm64, two clones in parallel) was stopped by instruction in the middle of step 5's record, and the work moved to GitHub Actions (`notes/stage3-plan.md`). What it had finished is kept in `notes/logs/` (`replay-20261207-0253-full-*`, and the controls `replay-20261207-0243-ctl-*`; see `notes/stage3-controls.md`).
 
 Finished: states 0-4 recorded on both versions (all test items pass: 1082 / 1082 / 1083 / 1083 / 1084), plans of steps 1-5. The record of state 5 was killed; its log is incomplete and has no result row.

@@ -1,5 +1,12 @@
 # Background
 
+## 現在の結論
+
+- 1.14 と 1.15 は Base に組み込まれた JuliaLowering、1.13 は flisp で lowering する (根拠: Runtime lowering by Julia version)。RTS が使う内部 API は Internal APIs RTS uses。
+- ここは 2026-12-04 にソースを読んだ時点の事実。実行しての確認は `1.14-survey.md` と `1.13-spike.md`。その後 1.15.0-DEV.1151 で一部の関数が `Core` に移った (`julia-65273.md`)。
+- **未確認:** JETLS.jl の扱い (How JETLS.jl handles versions) は読んだ時点のもの。
+
+
 Facts checked on 2026-12-04 by reading julia's branches. Nothing here was verified by running Julia.
 
 ## Runtime lowering by Julia version

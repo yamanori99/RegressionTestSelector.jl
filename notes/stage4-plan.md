@@ -1,5 +1,11 @@
 # Stage 4 plan: what has to change to support 1.14
 
+## 現在の結論
+
+- 実施済みの計画 (冒頭の "Nothing below is changed yet" は当時の状態)。結果の正は `stage4-result.md`。
+- **未確認:** なし。判断の経緯として残す。
+
+
 Nothing below is changed yet. Read at upstream `87f3895` (`julia-1.14` = `main` + nothing). Stage 4 per AGENTS.md: set `julia = "1.14 - 1.15"`, add 1.14 to the CI matrix, CI green on the fork.
 
 ## Must change
@@ -54,6 +60,6 @@ If the pin is rejected, the fallback would be the official `1.14.0-beta2` tarbal
 2. #4: wording of the requirements, which is the author's.
 3. `CI.yml` only runs on a push to `main`: to check CI on the fork, a draft PR from `julia-1.14` to the fork's `main` is planned. Enabling CI and creating that PR wait for the human's instruction when stage 4 starts.
 
-## CI on the fork
+## CI on the fork (撤回: stage4-result.md を参照)
 
 State on 2026-12-07 (`gh api .../actions/workflows`): `E2E` is `active`, `CI` is `disabled_fork`. No run exists yet. So `CI` (the workflow that gets the 1.14 matrix) does not run on the fork until it is enabled (Actions tab, or `gh workflow enable CI`). "CI green on the fork" in stage 4 needs that first. Nothing was enabled by this work.

@@ -1,5 +1,11 @@
 # Stage 3 plan: replay upstream history on 1.14 and 1.15
 
+## 現在の結論
+
+- 実施済みの計画。結果の正は `stage3-result.md`。方法の記述 (Question 〜 Controls) はこのノートが正。
+- **未確認:** `stage3-result.md` の What was not covered。
+
+
 Status: runs on GitHub Actions of the fork (branch `stage3`, workflow `.github/workflows/stage3.yml`; both fork-only). The first plan was a local run (see "History of this plan").
 
 ## Question

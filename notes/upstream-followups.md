@@ -1,5 +1,11 @@
 # Upstream follow-ups
 
+## 現在の結論
+
+- 1.14 対応と無関係な気づき2件: GitHub Actions の Node.js 20 非推奨の警告と、RTS 自身のテスト項目間の依存の警告 (根拠: 各節)。上流への報告は人が決める。何も変えていない。
+- **未確認:** Node 24 版の `actions/cache` で、RTS の action の復元と保存の動きが保たれるか。
+
+
 Things found while working on 1.14 that are **not** part of the 1.14 change and are not changed on `julia-1.14`. Whether to report them is for the human to decide; nothing was reported upstream.
 
 ## The CI of upstream shows the same Node.js 20 deprecation warning

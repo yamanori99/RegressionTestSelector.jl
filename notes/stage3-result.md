@@ -1,5 +1,11 @@
 # Stage 3 result: replay of the last 20 upstream commits on 1.14 and 1.15
 
+## 現在の結論
+
+- 1.14 と 1.15 の選択に違いは見つからなかった。ただし**選択の精度の根拠にはならない**: 通常のテスト項目の間で選択を比べた手順は0 (根拠: Verdict、Counts)。
+- **未確認:** macOS、`RTS_SHUFFLE`、全件実行の失敗との比較、`_topmod` (根拠: What was not covered)。
+
+
 Run 2026-12-07 on GitHub Actions of the fork (`ubuntu-latest`, x86_64). Branch `stage3` (fork-only), commits `e5c42ca` (workflow) and `13ca716` (`STEPS: "1-20"`). Method: `notes/stage3-plan.md`. Range: the 20 commits below upstream `main` `87f3895`.
 
 | | Julia | Build |
