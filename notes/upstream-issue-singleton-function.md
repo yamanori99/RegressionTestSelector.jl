@@ -4,7 +4,7 @@
 
 - 下書き。上流には出していない。出すかどうかは人が決める。根拠は [upstream-may-reach.md](upstream-may-reach.md)。
 - 本文の再現スクリプトは、`21eed9f` と `b025580` を 1.14.0-beta2 (`ae67d51790a`, macOS arm64) で実行して確認した。直し方の案は未実装、未検証。
-- **出す前に確認:** 最後の段落の「どちらも `reach.jl` の型の扱いに関わる」は、`selection.jl:130` の側では確かめていない (原因は未特定)。
+- 最後の段落の `selection.jl:130` の件は、原因が未特定であることを本文に明記した。
 
 ---
 
@@ -86,4 +86,4 @@ For a singleton `D <: Function`, [`datatype_expr`](https://github.com/abap34/Reg
 
 ---
 
-For your information: in the CI of this repository, `test/selection.jl:130` fails intermittently on Linux (a change of a type selects every test item). I think it is separate from this issue: it goes the other way (selecting too much), and this issue was already there at b025580. I mention it because both involve how types are handled in `reach.jl`.
+For your information: in the CI of this repository, `test/selection.jl:130` (a change of a type) fails intermittently on Linux, selecting every test item. I have not found its cause. I think it is separate from this issue, since it goes the other way (selecting too much) and this issue was already there at b025580, but I mention it in case it is related to how types are handled.
