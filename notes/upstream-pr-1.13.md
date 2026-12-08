@@ -4,7 +4,8 @@
 
 - 下書き。上流には何も出していない。出すかどうか、いつ出すかは人が決める。
 - ブランチ: `julia-1.13` (PR 1、`src/` のみ) と `julia-1.13-ci` (PR 2、その上の `.github/`)。どちらも上流 `main` `b025580` から。確認用の draft PR はフォーク内の #3。
-- `[compat] julia` は PR 1 で 1.13 まで広げた (`f9bec91`)。**この後の全テストと CI は未実行。** CLI と action の 1.13 での動作 (E2E 相当) も未確認。
+- `[compat] julia` は PR 1 で 1.13 まで広げた (`f9bec91`)。`julia-1.13` `f9bec91` / `julia-1.13-ci` `d602381` で確認済み: 1.15.0-DEV.1108 と 1.14.0-beta2 は 1120/1120、1.13.4 は想定一覧と一致、フォークの CI 6ジョブと E2E は成功 (run 48007988866)。CLI の 1.13.4 は action.yml のコマンドを手元で再現して確認 (記録、変更なしで 0 件、メソッド変更で 3 件中 1 件)。**GitHub 上で action を 1.13 で動かしたことはない** (E2E は 1.15 のみ)。
+- `julia-1.13-ci` は force push を避けて `julia-1.13` をマージしている。上流に出す前に直線の履歴にするかは未決 (force push が必要)。
 - **未確認:** 下の Limits。
 
 ## PR 1
@@ -39,7 +40,7 @@ A fourth commit, "Support Julia 1.13", allows 1.13 in the `[compat]` of both pac
 
 ### Behaviour on 1.14 and 1.15
 
-The same as `main`: the full suite passes (1120/1120) on 1.14.0-beta2 and on 1.15.0-DEV.1108, the latter at each of the three commits, and the names of the package are the same.
+The same as `main`: the full suite passes (1120/1120) on 1.14.0-beta2 and on 1.15.0-DEV.1108, the latter at each commit that changes `src/` and at the head, and the names of the package are the same.
 
 ### How "nothing is skipped that should run" was checked
 
@@ -74,7 +75,7 @@ On top of the previous pull request: jobs of 1.13.4 on Linux and macOS.
 ### Questions for you
 
 1. **Failing tests.** Is a list of expected failures acceptable, or would you rather mark them in the tests (`@test_broken`, skipping by version)? The list needs updating whenever such a test, its line number or its value changes.
-2. **Time.** The 1.13 job takes about 57 min on `ubuntu-latest` and 42 min on `macos-latest` (1.14 and 1.15: 11 to 16 min), and it runs every test item on every pull request. The limit is 120 min. Should it run only on `main` or on a schedule?
+2. **Time.** In two runs the 1.13 job took 36 and 57 min on `ubuntu-latest`, 47 and 48 min on `macos-latest` (1.14 and 1.15: 11 to 16 min), and it runs every test item on every pull request. The limit is 120 min. Should it run only on `main` or on a schedule?
 3. **`test/texts.jl`.** Three test items stop at a name of 1.14, so 38 assertions never run on 1.13, among them round trips of types that matter to selection and pass there. Splitting out the 1.14 cases would let the rest run. Do you want that?
 
 Limit of the check: Julia shortens a long value with `…` (2 of the 77), and the shortened middle is not compared.

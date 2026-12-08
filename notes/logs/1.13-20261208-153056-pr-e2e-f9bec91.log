@@ -1,0 +1,31 @@
+   Resolving package versions...
+    Updating `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_Y4YXXh/Project.toml`
+  [968770ce] + RegressionTestSelector v0.1.0-DEV `/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_BNZn55`
+  [297ca5b3] + RegressionTestSelectorCLI v0.1.0-DEV `/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_BNZn55/RegressionTestSelectorCLI`
+    Updating `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_Y4YXXh/Manifest.toml`
+  [c7e460c6] + ArgParse v1.2.0
+  [968770ce] + RegressionTestSelector v0.1.0-DEV `/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_BNZn55`
+  [297ca5b3] + RegressionTestSelectorCLI v0.1.0-DEV `/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_BNZn55/RegressionTestSelectorCLI`
+  [b718987f] + TextWrap v1.0.2
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.12.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] + Random v1.11.0
+  [ea8e919c] + SHA v1.0.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.11.0
+  [8dfed614] + Test v1.11.0
+Julia Version 1.13.4
+Commit c1ac32ab733 (2026-11-13 17:30 UTC)
+Build Info:
+  Official https://julialang.org release
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  CPU: 10 × Apple M4
+  WORD_SIZE: 64
+  LLVM: libLLVM-20.1.8 (ORCJIT, apple-m4)
+  GC: Built with stock GC
+Threads: 1 default, 1 interactive, 1 GC (on 10 virtual cores)
+===== first
