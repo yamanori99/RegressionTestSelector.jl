@@ -28,6 +28,9 @@ using Test
 
 export @noskip, @testitem, @testsnippet
 
+# What differs between versions of Julia.
+include("compat.jl")
+
 # The environment variables that the test process reads.
 include("env.jl")
 

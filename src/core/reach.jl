@@ -232,7 +232,7 @@ function built_curly(reader::TypeReader, ex::Expr, variables::Vector{Pair{Symbol
             push!(parts, part)
         end
     end
-    isempty(around) || head !== Core.TypeEgal || (parts[1] = Type)
+    isempty(around) || !is_type_egal(head) || (parts[1] = Type)
     return wrapped(() -> Core.apply_type(parts...), around)
 end
 

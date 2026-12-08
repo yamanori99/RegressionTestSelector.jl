@@ -122,7 +122,7 @@ function decode_edges!(g::EdgeGraph, from::Int, edges::Core.SimpleVector)
     j = 1
     while j <= length(edges)
         e = edges[j]
-        if e isa Core.PossiblyAmbiguous
+        if is_possibly_ambiguous_marker(e)
             j += 1
         elseif e isa Core.Binding
             push!(g.globals[from], e.globalref)
@@ -441,7 +441,7 @@ end
 # lowering asks the method tables for the methods of the macros in it: that
 # is not what the test item asks (a macro of the package that it expands is
 # dispatched).
-const LOWERING_MODULES = (Base.JuliaLowering, Base.JuliaSyntax)
+const LOWERING_MODULES = (JuliaLowering, JuliaSyntax)
 
 function is_lowering(g::EdgeGraph, i::Int)
     m = graph_method(g.nodes[i])
