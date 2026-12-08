@@ -127,6 +127,8 @@ function statement_role(code::Core.CodeInfo, mod::Module, @nospecialize(stmt), c
         return BUILDS_METHOD
     elseif Meta.isexpr(stmt, :(=), 2) && stmt.args[1] isa Core.SlotNumber
         return statement_role(code, mod, stmt.args[2], closure_type)
+    elseif is_method_expr(stmt)
+        return method_role(code, mod, stmt, closure_type)
     elseif Meta.isexpr(stmt, :thunk, 1) && stmt.args[1] isa Core.CodeInfo && !closure_type
         inner = stmt.args[1]::Core.CodeInfo
         return all(s -> statement_role(inner, mod, s, true) == BUILDS_METHOD, inner.code) ? BUILDS_METHOD : DOES_OTHER
@@ -150,6 +152,25 @@ function call_role(code::Core.CodeInfo, mod::Module, ex::Expr, closure_type::Boo
         return !closure_type && declares_function(code, mod, ex) ? BUILDS_METHOD : DOES_OTHER
     elseif f === CLOSURE_TYPE_CALL || (closure_type && any(g -> g === f, CLOSURE_TYPE_FUNCTIONS))
         return defines_closure_type(code, mod, f, ex) ? BUILDS_METHOD : DOES_OTHER
+    end
+    return DOES_OTHER
+end
+
+# What `Expr(:method, ...)` does, where lowering does not call
+# `Core.define_method` (`is_method_expr`).  `Expr(:method, f)` declares the
+# function `f`, decided as `declares_function` decides; `Expr(:method, f,
+# signature, body)` defines a method of `f`, decided as `may_define_macro`
+# decides (`f` is `false` for the method of a closure).
+function method_role(code::Core.CodeInfo, mod::Module, ex::Expr, closure_type::Bool)
+    if length(ex.args) == 1
+        f = ex.args[1]
+        declares = !closure_type && f isa GlobalRef && f.mod === mod &&
+            (made_up(f.name) || (isdefinedglobal(mod, f.name) && getglobal(mod, f.name) isa Function))
+        return declares ? BUILDS_METHOD : DOES_OTHER
+    elseif length(ex.args) == 3
+        f = ex.args[1]
+        known = f === false || f === nothing || defined_name(code, f) !== nothing
+        return !closure_type && known ? DEFINES_METHOD : DOES_OTHER
     end
     return DOES_OTHER
 end

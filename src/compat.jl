@@ -28,10 +28,13 @@ else
 end
 
 # A method is defined by a call of `Core.define_method` (JuliaLang/julia#62320).
+# Before, lowered code defines it with an `Expr(:method, ...)` statement.
 @static if isdefined(Core, :define_method)
     is_define_method(@nospecialize(f)) = f === Core.define_method
+    is_method_expr(@nospecialize(stmt)) = false
 else
     is_define_method(@nospecialize(f)) = false
+    is_method_expr(@nospecialize(stmt)) = Meta.isexpr(stmt, :method)
 end
 
 # The syntax trees of JuliaLowering and its functions, which are in Base when
