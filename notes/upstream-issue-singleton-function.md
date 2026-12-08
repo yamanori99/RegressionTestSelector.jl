@@ -3,7 +3,7 @@
 ## 現在の結論
 
 - 下書き。上流には出していない。出すかどうかは人が決める。根拠は [upstream-may-reach.md](upstream-may-reach.md)。
-- 本文の再現スクリプトは、`21eed9f` と `b025580` を 1.14.0-beta2 (`ae67d51790a`, macOS arm64) で実行して確認した。直し方の案は未実装、未検証。
+- 本文の再現スクリプトは、`21eed9f` と `b025580` を 1.14.0-beta2 (`ae67d51790a`) と 1.15.0-DEV.1108 (`71b65b3a0a`) で、macOS arm64 で実行して確認した。対照も含め同じ結果。直し方の案は未実装、未検証。
 - 最後の段落の `selection.jl:130` の件は、原因が未特定であることを本文に明記した。
 
 ---
@@ -29,7 +29,7 @@ with the test item `@test use() == "generic"`. Record, add the method, then sele
 - **Expected:** `1 of 1 test items run`, and it fails.
 - **Actual:** `0 of 1 test items run` ("nothing that the test items used changed").
 
-This happens on both 21eed9f and b025580, with Julia 1.14.0-beta2 (ae67d51790a) on macOS arm64.
+This happens on both 21eed9f and b025580, with Julia 1.14.0-beta2 (ae67d51790a) and 1.15.0-DEV.1108 (71b65b3a0a), macOS arm64.
 
 As controls, a plain function and a singleton that is not a subtype of `Function` are selected correctly.
 
