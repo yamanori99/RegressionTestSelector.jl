@@ -81,3 +81,39 @@ On top of the previous pull request: jobs of 1.13.4 on Linux and macOS.
 Limit of the check: Julia shortens a long value with `…` (2 of the 77), and the shortened middle is not compared.
 
 🤖 Generated with [Claude Code](https://claude.com/claude-code)
+
+## 追記 (2026-12-08): 上流 `21eed9f` への rebase と、1.14 の `selection.jl:130`
+
+### 1.14 で落ちた1件
+
+`test/selection.jl:130` ("a type: the test items that may touch it"、`Square` にフィールド `b::Int` を足す変更)。
+
+- 期待: `["generated", "perimeter", "square", "unit"]`
+- 実際: 全11項目 (`box`, `circle`, `closure of a macro`, `constant`, `describe`, `generated`, `macro`, `perimeter`, `plain`, `square`, `unit`)。選びすぎの側。
+
+| ブランチ | 1.14.0-beta2 (`ae67d51790a`) | 1.15.0-DEV.1108 (`71b65b3a0ae`) |
+| --- | --- | --- |
+| `julia-1.13` `efb6ef5` | 1168/1169、この1件が上の値で落ちた | 1169/1169 |
+| 上流 `main` `21eed9f` (変更なし) | 1168/1169、同じ箇所が同じ値で落ちた | 1169/1169 |
+
+- 各1回の実行で、2回ずつは実行していない。ログ: `logs/1.14-20261208-183048-pr-suite-efb6ef5.log`、`logs/1.14-20261208-184154-pr-suite-21eed9f.log`。
+- 上流の `main` でも同じように落ちるので、1.13 の変更が原因ではない。
+- 上流の CI では Linux だけで不安定に落ちていたが、今回は macOS arm64 (Apple M4) の手元でも落ちた。issue の下書きの FYI にある「on Linux」は、出す前に見直しが必要。
+
+### 1.13.4 の想定の失敗の一覧 (**暫定**)
+
+- 上流の `main` がまだ変わりうるので暫定とする。`julia-1.13-ci` `c2acbbf` の `.github/ci/expected-failures-1.13.tsv` が正。
+- `Core.TypeEgal` の修正 (`is_type_egal`) で、型の往復のテスト (`texts.jl:88`、`93`、`98`) と `selection.jl:88` の4件の失敗が消えた。
+- UNDER 0、CRASH 0。
+- 結果: Pass 1057、Fail 72、Error 9、Total 1138 (以前は 1012 / 71 / 6 / 1089)。
+
+b025580 のときとの差分:
+
+| 種類 | 行 |
+| --- | --- |
+| 変わった合計 | Pass 1012 → 1057、Total 1089 → 1138 |
+| ずれた行 | UNRELATED `flows.jl:201` → `202` (上流がテストに1行を足した) |
+| 増えた行 (UNRELATED) | `texts.jl:99` (FAIL)、`101`、`102`、`103` (ERROR) |
+| 消えた行 | なし |
+
+増えた4件は、上流が足したテスト自体が 1.14 の名前 `Core.TypeEgal` を使うもの。`texts.jl:99` では、1.13 は存在しない `Core.TypeEgal{…}` を `Any` と読み、`Tuple{Any, Int}` になる (期待は `Tuple{Type, Int}`)。より広い型なので安全側。

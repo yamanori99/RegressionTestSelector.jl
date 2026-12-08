@@ -1,0 +1,257 @@
+    Updating registry at `~/.julia/registries/General.toml`
+    Updating `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/Project.toml`
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+    Updating `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/Manifest.toml`
+  [2a0f44e3] + Base64 v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [ac6e5ff7] + JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [9a3f8284] ~ Random ⇒ v1.11.0
+  [ea8e919c] ~ SHA ⇒ v1.13.0
+  [9e88b42a] + Serialization v1.11.0
+  [f489334b] + StyledStrings v1.13.0
+  [8dfed614] ~ Test ⇒ v1.11.0
+     Testing RegressionTestSelector
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_o8J1mn/Project.toml`
+  [aea7be01] PrecompileTools v1.4.0
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/RegressionTestSelectorCLI`
+  [8dfed614] Test v1.11.0
+      Status `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_o8J1mn/Manifest.toml`
+  [c7e460c6] ArgParse v1.2.0
+  [aea7be01] PrecompileTools v1.4.0
+  [21216c6a] Preferences v1.6.1
+  [968770ce] RegressionTestSelector v0.1.0-DEV `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/`
+  [297ca5b3] RegressionTestSelectorCLI v0.1.0-DEV `/private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/RegressionTestSelectorCLI`
+  [b718987f] TextWrap v1.0.2
+  [2a0f44e3] Base64 v1.11.0
+  [ade2ca70] Dates v1.11.0
+  [b77e0a4c] InteractiveUtils v1.11.0
+  [ac6e5ff7] JuliaSyntaxHighlighting v1.13.0
+  [56ddb016] Logging v1.11.0
+  [d6f4376e] Markdown v1.11.0
+  [de0858da] Printf v1.11.0
+  [9a3f8284] Random v1.11.0
+  [ea8e919c] SHA v1.13.0
+  [9e88b42a] Serialization v1.11.0
+  [f489334b] StyledStrings v1.13.0
+  [fa267f1f] TOML v1.0.3
+  [8dfed614] Test v1.11.0
+  [4ec0a83e] Unicode v1.11.0
+Precompiling for configuration --code-coverage=none --color=no --warn-overwrite=yes --depwarn=yes --inline=yes --startup-file=no --track-allocation=none
+   0.6 s  ✓ RegressionTestSelector
+   0.7 s  ✓ RegressionTestSelectorCLI
+  2 dependencies successfully precompiled in 1 seconds. 16 already precompiled.
+     Testing Running tests...
+
+a type: the test items that may touch it: Test Failed at /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/test/selection.jl:130
+  Expression: runs(SRC => ("    a::Float64" => "    a::Float64\n    b::Int")) == ["generated", "perimeter", "square", "unit"]
+   Evaluated: ["box", "circle", "closure of a macro", "constant", "describe", "generated", "macro", "perimeter", "plain", "square", "unit"] == ["generated", "perimeter", "square", "unit"]
+  Stacktrace:
+   [1] (::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#11#12")(dir::String)
+     @ Main.var"@testitem a change of each kind runs the test items that it can affect" /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/test/selection.jl:0
+   [2] mktempdir(fn::Main.var"@testitem a change of each kind runs the test items that it can affect".var"#11#12", parent::String; prefix::String)
+     @ Base.Filesystem file.jl:1002
+   [3] mktempdir(fn::Function, parent::String)
+     @ Base.Filesystem file.jl:998
+   [4] macro expansion
+     @ /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/test/selection.jl:94 [inlined]
+   [5] top-level scope
+     @ /private/var/folders/y0/1c97l9ts1rsbbnj_zmh04nl80000gn/T/jl_r2PL9t/test/selection.jl:0
+Test Summary:                                                                                                             | Pass  Fail  Total      Time
+RegressionTestSelector                                                                                                    | 1168     1   1169  10m60.0s
+  the text of code leaves out where it is                                                                                 |    3            3      0.0s
+  the kinds of definitions                                                                                                |   19           19      0.2s
+  method definitions are not definitions                                                                                  |   18           18      0.0s
+  a statement defines only methods when its lowered code says so                                                          |   31           31      0.0s
+  a statement in a module of the package is lowered in that module                                                        |    3            3      0.0s
+  the names that a statement uses are those it is written with and those of its lowered code                              |    7            7      0.0s
+  the shape of a type leaves out its inner constructors and field docstrings                                              |   10           10      0.0s
+  a string before the last statement of a block is left out as a docstring                                                |    2            2      0.0s
+  docstrings are left out, also inside a definition                                                                       |    5            5      0.0s
+  the modules that hold a definition are kept with it                                                                     |    3            3      0.1s
+  the conditions of the if blocks of imports are code that runs                                                           |   13           13      0.0s
+  the names that top-level code and the code that methods build use                                                       |    4            4      0.0s
+  supertypes are compared with their parameters                                                                           |    9            9      0.0s
+  the files of a precompiled package come from its cache file, with their modules                                         |    7            7      0.4s
+  a selection in a process that loaded the package without a cache file selects as with one                               |    3            3     10.5s
+  without a cache file, the files are those of src and ext, in sorted order                                               |    4            4      0.1s
+  without a cache file, a file is in the module that its literal include names                                            |    2            2      0.3s
+  a syntax tree in code is its nodes, not where it is                                                                     |    6            6      0.1s
+  a syntax tree in code is its hygiene: its contexts and scope layers                                                     |    5            5      0.0s
+  a generated function has a digest                                                                                       |    1            1      0.0s
+  the text of a type qualifies every name, also of a function in it                                                       |    2            2      0.0s
+  a type reads back from its text as itself                                                                               |   27           27      0.1s
+  a type with a part that cannot be read reads back as a type above it                                                    |   17           17      0.0s
+  a value of an immutable type that a macro left in code is in the digest by its fields                                   |    2            2      0.0s
+  the names that the code of a test item means                                                                            |   16           16      0.3s
+  the names that a type names                                                                                             |    3            3      0.0s
+  a qualified name is its module's path and its name                                                                      |    4            4      0.0s
+  the constant that top-level code defines                                                                                |    6            6      0.0s
+  a type definition names the types of its modules                                                                        |   10           10      0.0s
+  a constant computed from a changed name is found by the names that its code uses                                        |    5            5      0.0s
+  the names whose export changed                                                                                          |   10           10      0.2s
+  the names that the modules of the package declare public are read from their bindings                                   |   12           12      0.1s
+  a supertype that moves is one that the type leaves and one that it joins                                                |    6            6      0.0s
+  a definition whose printed text is no syntax changes as code that runs                                                  |    3            3      0.0s
+  fields and lists keep tabs, newlines, spaces and backslashes                                                            |   40           40      0.0s
+  a recording reads back as it was written                                                                                |   22           22      1.1s
+  a recording of another version is refused                                                                               |    5            5      0.0s
+  the code of a test item is its snippets, then its body                                                                  |    3            3      0.0s
+  the records of the handlers and of the trace have distinct tags                                                         |    2            2      0.0s
+  @testitem declares a name, the snippets and a body                                                                      |    7            7      0.0s
+  @noskip marks a test item that runs every time                                                                          |    2            2      0.0s
+  @testsnippet declares named setup code                                                                                  |    3            3      0.0s
+  wrong declarations are errors that say what is wrong                                                                    |    7            7      0.0s
+  two test items or snippets of one name are errors                                                                       |    4            4      0.0s
+  a test item runs in a module of its own, after its snippets                                                             |    2            2      0.1s
+  the outcome counts passes, failures, errors and broken tests                                                            |    6            6      0.1s
+  an error in a snippet is an error of the test item                                                                      |    1            1      0.1s
+  a test item draws the same random numbers, whichever test items ran before                                              |    2            2      0.1s
+  a test item runs where the package or a snippet makes Test mean another module                                          |    2            2      1.7s
+  the variables of the test process are read into what they ask for                                                       |    8            8      0.0s
+  a variable of the test process that asks for nothing says what it may be                                                |    7            7      0.0s
+  the order of the test items, with the seed of a random one                                                              |   13           13      0.0s
+  the variables that ask another process for the same                                                                     |    7            7      0.0s
+  the assumptions of a recording, each once, and what they may be                                                         |    8            8      0.0s
+  a seed shuffles the test items, the same way every time                                                                 |    8            8      0.0s
+  the test items run in the order of the seed, and a selection in the same order                                          |   10           10     10.8s
+  the definitions that every test item depends on                                                                         |    1            1      0.0s
+  why a test item runs, in order                                                                                          |   32           32      0.5s
+  a selection that runs everything says why for every test item                                                           |    7            7      0.1s
+  the report of a selection                                                                                               |    7            7      0.1s
+  no method of the package takes a call of a function of the code of the tests                                            |    7            7      0.0s
+  a recorded method of an extension is known by its file, else by the names in its signature                              |    8            8      0.0s
+  a method of a function or type of the package is known from its signature                                               |    6            6      0.0s
+  a changed type touches the methods and calls whose signatures name it                                                   |    4            4      0.0s
+  a signature written as a call                                                                                           |   21           21      0.0s
+  paths are written relative to the directory of every recorded file                                                      |   13           13      0.1s
+  the outcome of a test item in words                                                                                     |    3            3      0.0s
+  a recording shows what each test item used                                                                              |   12           12      0.2s
+  the methods of a test item are a tree over the edges                                                                    |   11           11      0.0s
+  an explanation marks the way from the run to what a change reaches                                                      |    9            9      0.4s
+  an explanation marks what a change reaches                                                                              |   11           11      0.0s
+  a changed method is gone, or its code changed, or its code cannot be compared                                           |    4            4      0.0s
+  an explanation of a change that runs every test item says why                                                           |    4            4      0.0s
+  an explanation says what changed in the code of a test item                                                             |    6            6      0.1s
+  the module of a test item names it                                                                                      |    5            5      0.0s
+  the globals that hold state                                                                                             |    3            3      0.0s
+  the globals that lowered code reads and writes                                                                          |   10           10      0.1s
+  flows read back as they were written, and read as a person reads them                                                   |    8            8      0.1s
+  the flows between test items, from what they reached, read, wrote and left                                              |    1            1      0.3s
+  a recording finds and writes the flows between the test items                                                           |    5            5      4.5s
+  the patterns of ignored files                                                                                           |   14           14      0.0s
+  the files that the test process follows                                                                                 |   26           26      0.0s
+  the code of a test file besides its declarations                                                                        |   10           10      0.0s
+  the files of a package, as paths relative to it                                                                         |    6            6      0.1s
+  the digests of the files that the test process does not follow                                                          |    7            7      0.1s
+  the test files that hold only declarations                                                                              |    2            2      0.0s
+  an include of a file of helpers is compared, also when it is removed                                                    |    3            3      0.1s
+  the first file that differs                                                                                             |    5            5      0.0s
+  the digests of files read back as they were written                                                                     |    2            2      0.0s
+  the project file of a package is JuliaProject.toml before Project.toml                                                  |    3            3      0.0s
+  the options of a job                                                                                                    |    9            9      0.2s
+  a wrong command line says what is wrong                                                                                 |   13           13      0.1s
+  a job records on the default branch and in scheduled runs                                                               |    7            7      0.0s
+  why a job records                                                                                                       |   11           11      0.1s
+  the report of a selection, read by the job                                                                              |    4            4      0.1s
+  a recording of another version of the selector is warned of                                                             |    5            5      0.0s
+  the key under which a job keeps its recordings                                                                          |   10           10      0.1s
+  what a job tells GitHub Actions and prints                                                                              |    8            8      0.1s
+  the module that the GitHub Action runs is the app, with an entry point                                                  |    5            5      0.0s
+  what GitHub Actions tells a step                                                                                        |    9            9      0.0s
+  a change of each kind runs the test items that it can affect                                                            |   51     1     52     58.6s
+    nothing changed                                                                                                       |    6            6      6.6s
+    the body of a method                                                                                                  |    4            4      4.5s
+    a method that is gone                                                                                                 |    2            2      2.4s
+    an added method, by the calls that it may take over                                                                   |    4            4      4.5s
+    a docstring is not code                                                                                               |    2            2      2.2s
+    a macro: the test items that call it, which dispatch it                                                               |    4            4      4.5s
+    a generated function                                                                                                  |    2            2      2.2s
+    a type: the test items that may touch it                                                                              |    9     1     10     11.4s
+    imports and exports                                                                                                   |    4            4      4.5s
+    a constant runs what reads it                                                                                         |    5            5      4.3s
+    the code of the test items                                                                                            |    7            7      6.5s
+  a recording keeps how the edges reached each method, and an explanation draws it                                        |   12           12      7.2s
+  the test items run when the process exits, in the mode of its variables                                                 |   13           13     16.0s
+  the example package Shapes                                                                                              |   18           18     24.8s
+  a changed type reaches constants through other constants                                                                |    6            6     11.0s
+  types of one name in two modules stay apart                                                                             |    6            6     11.1s
+  export changed to public changes what using brings in                                                                   |    6            6     11.0s
+  a submodule's export does not hide a removed export                                                                     |    6            6     11.0s
+  an export runs the test items whose modules use its module                                                              |    4            4      8.9s
+  a changed parameter of a supertype changes its subtypes                                                                 |    6            6     11.1s
+  the condition of an import can change a global                                                                          |    6            6     10.9s
+  the module that the GitHub Action runs loads                                                                            |    3            3      0.8s
+  a generator of another package counts for every test item that uses it                                                  |    6            6     11.1s
+  a package that is no longer loaded changes the environment                                                              |    7            7     10.6s
+  an array in the code of a method is compared with its shape                                                             |    6            6     11.0s
+  a macro of another module is not known by its name alone                                                                |    6            6     10.9s
+  a macro of the package with a known name is code that runs                                                              |    6            6     10.9s
+  a test item that uses its line runs when it moves                                                                       |    6            6     10.9s
+  a constant that a macro computes from a type changes with the type                                                      |    6            6     11.0s
+  what an import makes the name of a macro mean is recorded                                                               |    6            6     10.7s
+  what a macro of the package does while it expands is followed                                                           |    6            6     10.9s
+  reading the code does not expand a macro of the package again                                                           |    4            4      6.5s
+  a file of src that the package includes while it runs is read                                                           |    6            6     10.8s
+  the code of a package of the environment changes with the same version                                                  |   18           18     27.7s
+  a method added to a function that the package extends changes an abstract call                                          |    8            8     11.1s
+  a method added to a function that the package did not extend runs every test item                                       |    7            7     10.9s
+  a method added for a call that ran when the package loaded runs every test item                                         |    5            5      9.2s
+  a method added for a call of __init__ runs every test item                                                              |    3            3      7.1s
+  a changed method that ran when the package loaded runs every test item                                                  |    3            3      7.1s
+  assuming workloads leave nothing behind, a method that only a workload ran is followed as any other                     |    5            5      9.5s
+  assuming workloads, what the code of the tests called outside the test items still ran when the package loaded          |    5            5     10.5s
+  without the assumption, a method that a workload ran runs every test item when it changes                               |    4            4      7.4s
+  top-level code beside a workload still runs every test item when it changes                                             |    3            3      8.3s
+  a change of a method runs every test item when the tests load a package that depends on the package                     |    7            7     14.9s
+  a change of a method that can be called without a type of the package runs every test item                              |    4            4      8.2s
+  the removal of a method that can be called without a type of the package runs every test item                           |    4            4      8.7s
+  a test item that calls a method of the package with invoke uses it                                                      |    3            3      6.6s
+  a test item that asks what the methods are runs when a method is added or gone                                          |   16           16     35.1s
+  a test of the ambiguities of the package runs when a method is added                                                    |    4            4      8.4s
+  a test item that lists the names of the package through other code runs when an export changes                          |    3            3      6.8s
+  a recording names the types of a package that a test item loaded                                                        |    2            2      5.2s
+  a function of an extension that is not loaded when the selection is made is no type piracy                              |    5            5      9.0s
+  a change of the package runs what uses an extension whose code ran when it was precompiled                              |    4            4      8.9s
+  a changed constant that a macro or a type of the package reads runs every test item                                     |    6            6     12.9s
+  a statement that a macro of the package makes methods of is followed by them when macros are assumed to do nothing else |    7            7     15.2s
+  code that holds a cache that the test items fill is the code as the package loaded                                      |    3            3      8.7s
+  an import that renames another function changes the methods that call it                                                |    4            4     13.2s
+  printing a type asks whether its name is visible, which an export of another name does not change                       |    5            5     10.5s
+  an include that was added runs its file, whose definitions are followed; one that is gone runs every test item          |    4            4      8.5s
+  a job of CI records, selects, and records again when a file that it does not follow changes                             |   20           20     36.6s
+RNG of the outermost testset: Random.Xoshiro(0xd611d4333d6f3198, 0xe47b1d1b46d12a78, 0x085b4dbd59ddcc84, 0x44f5cbe33da79840, 0x9004436e82ccd954)
+ERROR: Package RegressionTestSelector errored during testing
+Stacktrace:
+ [1] pkgerror(msg::String)
+   @ Pkg.Types ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/Types.jl:79:28
+ [2] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, julia_args::Cmd, test_args::Cmd, test_fn::Nothing, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool)
+   @ Pkg.Operations ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/Operations.jl:4284:13
+ [3] test(ctx::Pkg.Types.Context, pkgs::Vector{PackageSpec}; coverage::Bool, test_fn::Nothing, julia_args::Cmd, test_args::Cmd, force_latest_compatible_version::Bool, allow_earlier_backwards_compatible_versions::Bool, allow_reresolve::Bool, kwargs::@Kwargs{io::IOContext{IO}})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:733:5
+ [4] test(pkgs::Vector{PackageSpec}; io::IOContext{IO}, kwargs::@Kwargs{})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:173:19
+ [5] test(pkgs::Vector{PackageSpec})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:161:9
+ [6] test(; name::Nothing, uuid::Nothing, version::Nothing, url::Nothing, rev::Nothing, path::Nothing, mode::PackageMode, subdir::Nothing, kwargs::@Kwargs{})
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:191:17
+ [7] test()
+   @ Pkg.API ~/.julia/juliaup/julia-1.14.0-beta2+0.aarch64.apple.darwin14/Julia-1.14.app/Contents/Resources/julia/share/julia/stdlib/v1.14/Pkg/src/API.jl:180:9
+ [8] top-level scope
+   @ none:1
+VERSION = 1.14.0-beta2
+Julia Version 1.14.0-beta2
+Build Info:
+  Official https://julialang.org release
+  Commit ae67d51790a (2026-11-30 12:30 UTC)
+  GC: Built with stock GC
+Platform Info:
+  OS: macOS (arm64-apple-darwin27.2.0)
+  CPU: 10 × Apple M4 (apple-m4)
+  WORD_SIZE: 64
+  LLVM: libLLVM-23.1.4 (ORCJIT, apple-m4)
+Threads: 1 default, 1 interactive, 1 GC (on 10 virtual cores)
