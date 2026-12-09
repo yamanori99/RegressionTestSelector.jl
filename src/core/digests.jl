@@ -63,7 +63,7 @@ function code_text(io::IO, names::Names, @nospecialize(x), gensyms::Union{Nothin
     elseif x isa QuoteNode
         print(io, QUOTE_MARK)
         code_text(io, names, x.value, gensyms)
-    elseif x isa Base.Syntax
+    elseif x isa Syntax
         syntax_text(io, names, x, SyntaxNumbers(), gensyms)
     elseif x isa LineNumberNode
     elseif x isa UInt && haskey(names.type_hashes, x)
@@ -134,7 +134,7 @@ function code_text(io::IO, names::Names, @nospecialize(x), gensyms::Union{Nothin
     return
 end
 
-# JuliaLowering keeps syntax trees (`Base.Syntax`) in code, such as the
+# JuliaLowering keeps syntax trees (`Syntax`) in code, such as the
 # body of a generated function in its generator.  A node is its head, its
 # context, its flags, its module, its value, its metadata and its children.
 # Where it is in the source (`source`, `jl_source`) and what its context
@@ -142,13 +142,13 @@ end
 # scope layers apart by identity, so each is numbered by its first
 # appearance in the tree and written out in full there.
 struct SyntaxNumbers
-    contexts::IdDict{Base.SyntaxContext,Int}
-    layers::IdDict{Base.ScopeLayer,Int}
+    contexts::IdDict{SyntaxContext,Int}
+    layers::IdDict{ScopeLayer,Int}
 end
 
-SyntaxNumbers() = SyntaxNumbers(IdDict{Base.SyntaxContext,Int}(), IdDict{Base.ScopeLayer,Int}())
+SyntaxNumbers() = SyntaxNumbers(IdDict{SyntaxContext,Int}(), IdDict{ScopeLayer,Int}())
 
-function layer_text(io::IO, names::Names, layer::Union{Nothing,Base.ScopeLayer}, numbers::SyntaxNumbers)
+function layer_text(io::IO, names::Names, layer::Union{Nothing,ScopeLayer}, numbers::SyntaxNumbers)
     layer === nothing && return print(io, LAYER_MARK, 0)
     id = get(numbers.layers, layer, 0)
     id == 0 || return print(io, LAYER_MARK, id)
@@ -161,7 +161,7 @@ function layer_text(io::IO, names::Names, layer::Union{Nothing,Base.ScopeLayer},
     return
 end
 
-function context_text(io::IO, names::Names, context::Base.SyntaxContext, numbers::SyntaxNumbers)
+function context_text(io::IO, names::Names, context::SyntaxContext, numbers::SyntaxNumbers)
     id = get(numbers.contexts, context, 0)
     id == 0 || return print(io, CONTEXT_MARK, id)
     id = numbers.contexts[context] = length(numbers.contexts) + 1
@@ -173,11 +173,11 @@ end
 
 function syntax_value_text(io::IO, names::Names, @nospecialize(x), numbers::SyntaxNumbers,
                            gensyms::Union{Nothing,Dict{Symbol,String}})
-    x isa Base.Syntax ? syntax_text(io, names, x, numbers, gensyms) : code_text(io, names, x, gensyms)
+    x isa Syntax ? syntax_text(io, names, x, numbers, gensyms) : code_text(io, names, x, gensyms)
     return
 end
 
-function syntax_text(io::IO, names::Names, s::Base.Syntax, numbers::SyntaxNumbers,
+function syntax_text(io::IO, names::Names, s::Syntax, numbers::SyntaxNumbers,
                      gensyms::Union{Nothing,Dict{Symbol,String}})
     print(io, SYNTAX_MARK, '(', s.head, ' ')
     context_text(io, names, s.context, numbers)
